@@ -1,0 +1,752 @@
+{
+  "H1": [
+    {
+      "architecture": "lift-cruise",
+      "complete_pairs": 2,
+      "conclusion": "conditional reduction exceeds 5% in complete modeled pairs",
+      "effect": {
+        "interval": [
+          -0.3927046679235167,
+          -0.3927046679235167
+        ],
+        "mean": -0.3927046679235167,
+        "semantics": "95% world-cluster bootstrap of authored parameter samples; no empirical confidence claim",
+        "synthetic_worlds": 1
+      },
+      "route_m": 20000,
+      "scheduled_pairs": 2
+    },
+    {
+      "architecture": "lift-cruise",
+      "complete_pairs": 0,
+      "conclusion": "insufficient for preregistered 5% reduction",
+      "effect": {
+        "interval": null,
+        "mean": null,
+        "synthetic_worlds": 0
+      },
+      "route_m": 50000,
+      "scheduled_pairs": 2
+    },
+    {
+      "architecture": "lift-cruise",
+      "complete_pairs": 0,
+      "conclusion": "insufficient for preregistered 5% reduction",
+      "effect": {
+        "interval": null,
+        "mean": null,
+        "synthetic_worlds": 0
+      },
+      "route_m": 100000,
+      "scheduled_pairs": 2
+    },
+    {
+      "architecture": "tilt",
+      "complete_pairs": 2,
+      "conclusion": "conditional reduction exceeds 5% in complete modeled pairs",
+      "effect": {
+        "interval": [
+          -0.387866409182426,
+          -0.387866409182426
+        ],
+        "mean": -0.387866409182426,
+        "semantics": "95% world-cluster bootstrap of authored parameter samples; no empirical confidence claim",
+        "synthetic_worlds": 1
+      },
+      "route_m": 20000,
+      "scheduled_pairs": 2
+    },
+    {
+      "architecture": "tilt",
+      "complete_pairs": 0,
+      "conclusion": "insufficient for preregistered 5% reduction",
+      "effect": {
+        "interval": null,
+        "mean": null,
+        "synthetic_worlds": 0
+      },
+      "route_m": 50000,
+      "scheduled_pairs": 2
+    },
+    {
+      "architecture": "tilt",
+      "complete_pairs": 0,
+      "conclusion": "insufficient for preregistered 5% reduction",
+      "effect": {
+        "interval": null,
+        "mean": null,
+        "synthetic_worlds": 0
+      },
+      "route_m": 100000,
+      "scheduled_pairs": 2
+    }
+  ],
+  "H2": {
+    "architecture_changed": 0,
+    "both_available": 2,
+    "conclusion": "no demonstrated architecture change; missing selections remain counted",
+    "missing_joint": 4,
+    "missing_sequential": 4,
+    "scheduled_missions": 6
+  },
+  "H3": {
+    "conclusion": "access provisions reduce nominal saving in this authored model; no empirical material inference",
+    "matched_contrasts": 432,
+    "mean_benefit_lost_kg": 60.0,
+    "mean_saving_with_access_kg": 157.52971911567712,
+    "mean_saving_without_access_kg": 217.52971911567712
+  },
+  "ablations": [
+    {
+      "ablation": "full",
+      "architecture_counts": {
+        "lift-cruise": 2
+      },
+      "conditional_energy_mean_Wh": 91804.63601855177,
+      "conditional_mass_mean_kg": 2634.1034564322795,
+      "scheduled": 6,
+      "selected": 2,
+      "warning": "conditional means may have different feasible membership; not paired causal effects"
+    },
+    {
+      "ablation": "no-thermal",
+      "architecture_counts": {
+        "lift-cruise": 2
+      },
+      "conditional_energy_mean_Wh": 87951.06342228767,
+      "conditional_mass_mean_kg": 2546.903456432279,
+      "scheduled": 6,
+      "selected": 2,
+      "warning": "conditional means may have different feasible membership; not paired causal effects"
+    },
+    {
+      "ablation": "no-maintenance",
+      "architecture_counts": {
+        "lift-cruise": 2
+      },
+      "conditional_energy_mean_Wh": 88047.7708633645,
+      "conditional_mass_mean_kg": 2549.1034564322795,
+      "scheduled": 6,
+      "selected": 2,
+      "warning": "conditional means may have different feasible membership; not paired causal effects"
+    },
+    {
+      "ablation": "no-redundancy",
+      "architecture_counts": {
+        "lift-cruise": 2
+      },
+      "conditional_energy_mean_Wh": 89810.75677698693,
+      "conditional_mass_mean_kg": 2589.1034564322795,
+      "scheduled": 6,
+      "selected": 2,
+      "warning": "conditional means may have different feasible membership; not paired causal effects"
+    },
+    {
+      "ablation": "no-coupling",
+      "architecture_counts": {
+        "lift-cruise": 2
+      },
+      "conditional_energy_mean_Wh": 91804.63601855177,
+      "conditional_mass_mean_kg": 2634.1034564322795,
+      "scheduled": 6,
+      "selected": 2,
+      "warning": "conditional means may have different feasible membership; not paired causal effects"
+    }
+  ],
+  "architecture_pairs": [
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w0-r20000-p0-v0",
+      "relative_energy_change": -0.39353690475809466,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 0
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w0-r20000-p0-v0",
+      "relative_energy_change": -0.34902631797307904,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 0
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w0-r20000-p85-v0",
+      "relative_energy_change": -0.39187243108893877,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 0
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w0-r20000-p85-v0",
+      "relative_energy_change": -0.42670650039177294,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 0
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w0-r50000-p0-v0",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 0
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w0-r50000-p0-v0",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 0
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w0-r50000-p85-v0",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 0
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w0-r50000-p85-v0",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 0
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w0-r100000-p0-v0",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 0
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w0-r100000-p0-v0",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 0
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w0-r100000-p85-v0",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 0
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w0-r100000-p85-v0",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 0
+    }
+  ],
+  "candidate_evaluations": 4320,
+  "candidate_statuses": {
+    "fail": 4090,
+    "pass": 230
+  },
+  "globally_feasible_aircraft": 0,
+  "outcome_statuses": {
+    "fail": 56,
+    "pass": 24,
+    "unattempted": 208,
+    "unsupported": 24
+  },
+  "outcomes_by_case": [
+    {
+      "arm": "mass",
+      "case": "adverse-wind",
+      "counts": {
+        "unattempted": 4,
+        "unsupported": 2
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "mass",
+      "case": "combined-corner",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "mass",
+      "case": "cooling-limited",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "mass",
+      "case": "degraded-pack",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "mass",
+      "case": "heavy-payload",
+      "counts": {
+        "fail": 1,
+        "pass": 1,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "mass",
+      "case": "high-transition",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "mass",
+      "case": "long-reserve",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "mass",
+      "case": "lost-channel",
+      "counts": {
+        "unattempted": 4,
+        "unsupported": 2
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "mass",
+      "case": "low-pack-energy",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "mass",
+      "case": "low-power-density",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "mass",
+      "case": "nominal",
+      "counts": {
+        "pass": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "mass",
+      "case": "shifted-CG",
+      "counts": {
+        "unattempted": 4,
+        "unsupported": 2
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "mass",
+      "case": "weak-allowable",
+      "counts": {
+        "pass": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "energy",
+      "case": "adverse-wind",
+      "counts": {
+        "unattempted": 4,
+        "unsupported": 2
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "energy",
+      "case": "combined-corner",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "energy",
+      "case": "cooling-limited",
+      "counts": {
+        "fail": 1,
+        "pass": 1,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "energy",
+      "case": "degraded-pack",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "energy",
+      "case": "heavy-payload",
+      "counts": {
+        "pass": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "energy",
+      "case": "high-transition",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "energy",
+      "case": "long-reserve",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "energy",
+      "case": "lost-channel",
+      "counts": {
+        "unattempted": 4,
+        "unsupported": 2
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "energy",
+      "case": "low-pack-energy",
+      "counts": {
+        "pass": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "energy",
+      "case": "low-power-density",
+      "counts": {
+        "pass": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "energy",
+      "case": "nominal",
+      "counts": {
+        "pass": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "energy",
+      "case": "shifted-CG",
+      "counts": {
+        "unattempted": 4,
+        "unsupported": 2
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "energy",
+      "case": "weak-allowable",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "joint",
+      "case": "adverse-wind",
+      "counts": {
+        "unattempted": 4,
+        "unsupported": 2
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "joint",
+      "case": "combined-corner",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "joint",
+      "case": "cooling-limited",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "joint",
+      "case": "degraded-pack",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "joint",
+      "case": "heavy-payload",
+      "counts": {
+        "fail": 1,
+        "pass": 1,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "joint",
+      "case": "high-transition",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "joint",
+      "case": "long-reserve",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "joint",
+      "case": "lost-channel",
+      "counts": {
+        "unattempted": 4,
+        "unsupported": 2
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "joint",
+      "case": "low-pack-energy",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "joint",
+      "case": "low-power-density",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "joint",
+      "case": "nominal",
+      "counts": {
+        "pass": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "joint",
+      "case": "shifted-CG",
+      "counts": {
+        "unattempted": 4,
+        "unsupported": 2
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "joint",
+      "case": "weak-allowable",
+      "counts": {
+        "pass": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "sequential",
+      "case": "adverse-wind",
+      "counts": {
+        "unattempted": 4,
+        "unsupported": 2
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "sequential",
+      "case": "combined-corner",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "sequential",
+      "case": "cooling-limited",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "sequential",
+      "case": "degraded-pack",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "sequential",
+      "case": "heavy-payload",
+      "counts": {
+        "fail": 1,
+        "pass": 1,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "sequential",
+      "case": "high-transition",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "sequential",
+      "case": "long-reserve",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "sequential",
+      "case": "lost-channel",
+      "counts": {
+        "unattempted": 4,
+        "unsupported": 2
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "sequential",
+      "case": "low-pack-energy",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "sequential",
+      "case": "low-power-density",
+      "counts": {
+        "fail": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "sequential",
+      "case": "nominal",
+      "counts": {
+        "pass": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "sequential",
+      "case": "shifted-CG",
+      "counts": {
+        "unattempted": 4,
+        "unsupported": 2
+      },
+      "scheduled": 6
+    },
+    {
+      "arm": "sequential",
+      "case": "weak-allowable",
+      "counts": {
+        "pass": 2,
+        "unattempted": 4
+      },
+      "scheduled": 6
+    }
+  ],
+  "physical_evidence": false,
+  "robust_screen_counts": {
+    "energy": 0,
+    "joint": 0,
+    "mass": 0,
+    "sequential": 0
+  },
+  "scheduled_missions": 6,
+  "scheduled_outcomes": 312,
+  "schema": "ae02-analysis-v1",
+  "stage": "pilot",
+  "synthetic_worlds": 1
+}

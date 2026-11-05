@@ -1,0 +1,20 @@
+{
+  "protocol_id": "ae02-main-v1",
+  "stage": "frozen hypothetical sensitivity census; not empirical confirmation",
+  "pilot_evidence": "results/pilot/execution.json and reports/pilot/analysis.json",
+  "pilot_findings": "Six missions, 4320 candidate evaluations in 0.814 s; two full-model selections. Longer routes may have no modeled-pass design. One pilot world cannot estimate population variance; no powered or physical inference is promised. No model/card parameters changed after pilot.",
+  "sample_size": "Eight disjoint authored parameter worlds, three held-out winds, three routes, two pilot options: 144 main missions; grid of 144 designs and five ablations: 103680 candidate evaluations; 7488 scheduled arm/stress outcomes. A finite sensitivity census chosen under a five-minute execution ceiling, not a statistically powered aircraft study.",
+  "worlds": [1, 2, 3, 4, 5, 6, 7, 8],
+  "weather_m_s": [4, 8, 12],
+  "splits": "Pilot world 0 at wind 0. Main whole worlds 1..8 and winds 4/8/12 are disjoint. All route/pilot variants remain within their world cluster. No surrogate training or main-driven retuning.",
+  "primary_endpoint": "Relative required energy change for joint-selected wing concepts versus joint-selected multicopter at each route; retain all non-pairable cases in scheduled denominators",
+  "minimum_effect": "5% reduction; conditional interval upper bound below -0.05; physical usefulness remains unknown",
+  "analysis": "Report complete-pair fraction, by-route world-cluster bootstrap (2000 fixed draws) and effect; six contrasts are descriptive sensitivity screens, no familywise confirmatory significance. Report H2 architecture changes with missing selections counted, H3 matched material savings with/without access, nominal Pareto sets, all ablations reoptimized, all uncertainty/stress cases with no reoptimization. Do not infer robust aircraft or calibration from finite corners. Means with differing feasible membership explicitly conditional.",
+  "uncertainty": "Common payload and pack-energy samples for all candidates. Fixed selected-design stresses: pack health, cooling, allowables, pack energy, power density, reserve, transition, heavy payload, wind, CG, lost channel and combined adverse corner. No probability coverage claim for corner set.",
+  "tolerances": {"mass_energy_relative": 0.001, "beam_relative": 0.01, "replay_normalized": 2e-12},
+  "beam_tolerance_justification": "1% arithmetic agreement against independent Decimal ideal-beam benchmark; cannot establish physical structural accuracy. SDK test is stricter than this gate.",
+  "failure_policy": "Retain every infeasible/unsupported candidate. No modeled-pass design means all stress slots remain scheduled/unattempted with reason. Execution exceptions abort with original artifacts retained; no exclusion, silent retry or success-only mean.",
+  "stopping": "Exactly 144 missions, 144 designs each, five ablations, four arms and thirteen outcomes per arm; 300 s runner ceiling, zero external calls/spend; preserve incomplete/failure receipt if interrupted",
+  "evidence": "Hypothetical T2 cards and assumptions only; human scientific review deferred by user. No empirical validation, full OpenConcept execution, fresh dependency installation, hosted CI or aircraft qualification.",
+  "spend_EUR": 0
+}

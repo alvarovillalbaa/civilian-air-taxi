@@ -1,0 +1,10 @@
+{
+  "candidate_evaluations": 4320,
+  "human_labeling_s": 0,
+  "measured_energy_kWh": null,
+  "numerical_results": "results/pilot/study.json.gz",
+  "provider_calls": 0,
+  "scheduled_outcomes": 312,
+  "spend_EUR": 0,
+  "wall_s": 0.8130302909994498
+}

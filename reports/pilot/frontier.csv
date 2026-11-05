@@ -1,0 +1,5 @@
+mission_id,design_id,architecture,material,mass_kg,required_Wh,footprint_m,screen_status
+w0-r20000-p0-v0,d072,lift-cruise,composite,2619.1034564322795,91138.16204272481,12,pass
+w0-r20000-p0-v0,d074,lift-cruise,composite,2695.4827515071906,85043.03993388651,14.000000000000004,pass
+w0-r20000-p85-v0,d072,lift-cruise,composite,2649.1034564322795,92471.10999437874,12,pass
+w0-r20000-p85-v0,d074,lift-cruise,composite,2725.4827515071906,86229.38594085614,14.000000000000004,pass
