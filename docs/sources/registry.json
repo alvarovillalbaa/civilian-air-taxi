@@ -1,0 +1,36 @@
+{
+  "accessed_on": "2026-11-05",
+  "spec_archive": "eng-research-specs-2026-10-28.zip",
+  "rights": "Links and authored numerical summaries only; source document copyrights retained. Authored hypothetical cards permit private research/replay; no public redistribution license assigned.",
+  "sources": [
+    {
+      "id": "easa-vtol-hub",
+      "url": "https://www.easa.europa.eu/en/document-library/product-certification-consultations/special-condition-vtol",
+      "document_set": "SC-VTOL Issue 2; MOC-1 Issue 2; MOC-2 Issue 3; MOC-3 Issue 2; MOC-4 Issue 2 FINAL; MOC-5 Issue 1 PROPOSED",
+      "observed_status": "Hub updated July 2025; MOC-4 final 11 July 2025; MOC-5 proposed 18 July 2025, consultation closed. Proposed status is preserved.",
+      "use": "Dated document-status mapping only. Individual technical clauses not audited; no certification basis or compliance determination. No exhaustive current-document claim."
+    },
+    {
+      "id": "easa-payload",
+      "url": "https://www.easa.europa.eu/en/document-library/easy-access-rules/online-publications/easy-access-rules-air-operations?erules-id=ERULES-1963177438-13434",
+      "document": "Easy Access Rules Air Operations Revision 24 March 2026, NCC.POL.105 Table 2",
+      "numerical_anchor_kg": [86, 104],
+      "use": "1-5-seat standard passenger values, including hand baggage, anchor a hypothetical equal-weight mixture. Not a measured distribution or an applicability/compliance claim for eVTOL. Checked baggage 8-18 kg and pilot 85 kg are configurable research assumptions."
+    },
+    {
+      "id": "openconcept-example",
+      "url": "https://github.com/mdolab/openconcept/blob/6351bf43591c7e680418d349eafbaca747baaee1/openconcept/propulsion/tests/test_simple_comps.py",
+      "revision": "6351bf43591c7e680418d349eafbaca747baaee1",
+      "blob_sha": "1df7832f8c64be55cc80992eac00d12aeafc6be7",
+      "case": "SimpleMotorTestCase.test_nondefault_settings",
+      "inputs": {"electrical_rating_W": 100000, "throttle": 0.9, "efficiency": 0.95, "specific_power_W_kg": 3000, "base_mass_kg": 2},
+      "expected": {"electrical_W": 90000, "shaft_W": 85500, "heat_W": 4500, "mass_kg": 35.33333333333333},
+      "use": "Inspected through GitHub connector; reimplement analytical component benchmark only; numerical model evidence, no hardware qualification. No third-party code vendored."
+    },
+    {
+      "id": "nasa-theory",
+      "url": "https://ntrs.nasa.gov/api/citations/20160012474/downloads/20160012474.pdf",
+      "use": "NDARC ideal momentum-theory context only; no NDARC solver execution or independent aircraft comparison. Analytic hover fixture is authored."
+    }
+  ]
+}
