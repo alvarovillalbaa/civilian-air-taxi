@@ -38,7 +38,7 @@
     "no physical or certification qualification"
   ],
   "protocol_scope": "R1-R6 and T1-T5 complete for declared computational workbench; see acceptance map",
-  "publication": "pending exact-tree publication and guarded merge",
+  "publication": "Private PR #1 merged; merge tree equals the accepted source tree. See docs/publication.json",
   "source_revision": "b3edb75fe5d4ceb3afa3287cb4f295883dc9fba7",
   "spec": "AE-02"
 }

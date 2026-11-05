@@ -1,7 +1,11 @@
 {
   "spec": "AE-02",
   "version": "0.1.0",
-  "development_delivery": "verified; publication pending",
+  "development_delivery": "complete_and_integrated",
+  "repository": "alvarovillalbaa/civilian-air-taxi",
+  "visibility": "private",
+  "pr_url": "https://github.com/alvarovillalbaa/civilian-air-taxi/pull/1",
+  "merge_sha": "53dcee91b69f04da5787b8c4dcd0b359af676191",
   "acceptance_map": "docs/references/acceptance.md",
   "verification": "docs/results/2026/11-05/verification.json",
   "source_export": "docs/results/2026/11-05/source-export.json",
@@ -12,7 +16,5 @@
   "fresh_installation": false,
   "hosted_CI": false,
   "aircraft_or_certification_qualification": false,
-  "required_remaining_development_actions": [
-    "guarded PR merge and final remote verification"
-  ]
+  "required_remaining_development_actions": []
 }

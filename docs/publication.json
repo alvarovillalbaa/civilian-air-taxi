@@ -2,8 +2,16 @@
   "spec": "AE-02",
   "repository": "alvarovillalbaa/civilian-air-taxi",
   "visibility": "private",
-  "state": "verified_source_published; PR integration pending",
-  "transport": "GitHub connector; local Git transport DNS unavailable",
+  "state": "merged",
+  "pr_url": "https://github.com/alvarovillalbaa/civilian-air-taxi/pull/1",
+  "pr_state": "closed",
+  "merged": true,
+  "merged_at": "2026-11-05T08:59:43Z",
+  "merge_sha": "53dcee91b69f04da5787b8c4dcd0b359af676191",
+  "accepted_head": "69812fc8d039352d9713bec0a3336ed30f9a817f",
+  "accepted_tree": "6c7c22f18b0635c0a72fa04bc6f1b5d6a4c155e7",
+  "merged_tree": "6c7c22f18b0635c0a72fa04bc6f1b5d6a4c155e7",
+  "exact_tree_identity": "PASS: merge tree equals accepted source tree; published source snapshots equal original local trees",
   "source_commit_mapping": [
     {
       "local": "88f9f139faade979c9594c0a99c999aab0fbab92",
@@ -30,7 +38,18 @@
       "message": "test(ae02): record independent accounting and isolated offline replay"
     }
   ],
-  "source_tree_identity": "PASS: each remote tree equals the corresponding original local tree; original local history preserved",
+  "transport": "GitHub connector; local Git DNS unavailable; original local source history retained",
+  "premerge": {
+    "mergeable": true,
+    "mergeable_state": "clean",
+    "branch_protected": false,
+    "check_runs": 0,
+    "commit_statuses": 0,
+    "reviews": 0,
+    "inline_review_comments": 0,
+    "hosted_CI_claim": false
+  },
   "human_review": "deferred_by_user",
-  "hosted_CI": false
+  "source_export": "docs/results/2026/11-05/source-export.json",
+  "local_main_sync": "PASS: exact GitHub merge commit, tree and parents imported and hash-verified through read-only Git APIs; original local branches preserved"
 }
