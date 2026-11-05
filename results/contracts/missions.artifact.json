@@ -1,0 +1,31 @@
+{
+  "artifact_id": "ae02-missions",
+  "artifact_type": "concept-missions",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Hypothetical concept sensitivity only; no measured aircraft or material allowables.",
+    "Unknown transition, fatigue, faulted flight and certification prevent global feasibility.",
+    "No physical operation, passenger demonstration or lifecycle environmental comparison."
+  ],
+  "payload_path": "missions/main.json",
+  "payload_schema": "urn:ae02:missions:v1",
+  "payload_sha256": "ff8dc95c2be688f87384583de49f2ebaf2c01b6c06abdd3badd0a7a45f1af0e2",
+  "producer_version": "0.1.0",
+  "project_id": "AE-02",
+  "provenance": {
+    "created_at": "2026-11-05T08:45:55.206321+00:00",
+    "parent_artifact_ids": [],
+    "producer_revision": "0a5292ba69bb421d8bb7190da8ae23101abc31c9",
+    "source_refs": [
+      "docs/sources/AE-02-civilian-air-taxi.md",
+      "docs/sources/registry.json"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "length_m": "m",
+    "mass_kg": "kg",
+    "power_W": "W",
+    "required_Wh": "Wh"
+  }
+}

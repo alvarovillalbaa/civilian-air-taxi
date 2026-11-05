@@ -1,0 +1,6 @@
+{
+  "runtime": "CPython >=3.11",
+  "dependencies": [],
+  "dependency_policy": "standard library; no installation",
+  "evidence": "offline source replay; fresh installation and hosted CI unverified"
+}

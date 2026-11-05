@@ -1,0 +1,127 @@
+{
+  "commands": [
+    {
+      "command": [
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests/unit"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "stderr_tail": "..................\n----------------------------------------------------------------------\nRan 18 tests in 0.006s\n\nOK\n",
+      "stdout_tail": ""
+    },
+    {
+      "command": [
+        "-m",
+        "civilian_air_taxi",
+        "evaluate",
+        "examples/mission.json",
+        "architectures/catalog.json",
+        "d000"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "   },\n    {\n      \"duration_s\": 400.0,\n      \"energy_Wh\": 56404.37918127456,\n      \"name\": \"cruise\",\n      \"power_W\": 507639.4126314711,\n      \"reserve\": false\n    },\n    {\n      \"duration_s\": 0,\n      \"energy_Wh\": 0.0,\n      \"name\": \"transition_proxy\",\n      \"power_W\": 645148.4205261405,\n      \"reserve\": false\n    },\n    {\n      \"duration_s\": 400.0,\n      \"energy_Wh\": 56404.37918127456,\n      \"name\": \"reserve_cruise\",\n      \"power_W\": 507639.4126314711,\n      \"reserve\": true\n    },\n    {\n      \"duration_s\": 60,\n      \"energy_Wh\": 8271.13359648898,\n      \"name\": \"reserve_hover\",\n      \"power_W\": 496268.01578933885,\n      \"reserve\": true\n    }\n  ],\n  \"structure\": {\n    \"area_m2\": 0.0058307959650626615,\n    \"deflection_m\": 0.14866035764661167,\n    \"inertia_m4\": 3.927624162066207e-05,\n    \"stress_Pa\": 137156073.58238667,\n    \"stress_margin\": 0.48735666362934804\n  },\n  \"unknown_constraints\": [\n    \"fatigue\",\n    \"damage_tolerance\",\n    \"aeroelasticity\",\n    \"acoustics\",\n    \"crashworthiness\",\n    \"faulted_flight\",\n    \"certification_basis\",\n    \"forward_rotor_map\",\n    \"autonomy_assurance\"\n  ],\n  \"unsupported\": [],\n  \"usable_Wh\": 97933.95715406077,\n  \"violations\": [\n    \"energy\"\n  ]\n}\n"
+    },
+    {
+      "command": [
+        "-m",
+        "civilian_air_taxi",
+        "lta",
+        "--payload-kg",
+        "500",
+        "--distance-m",
+        "20000"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\n  \"airspeed_assumption_m_s\": 15,\n  \"duration_lower_bound_s\": 1333.3333333333333,\n  \"equivalent_sphere_diameter_m\": 9.670208126816949,\n  \"evidence\": \"hypothetical lower bound; no comparison of global feasibility\",\n  \"minimum_gas_volume_m3\": 473.48484848484844,\n  \"schema\": \"ae02-lta-screen-v1\",\n  \"status\": \"insufficiently_modeled\",\n  \"unknowns\": [\n    \"envelope_mass\",\n    \"mooring\",\n    \"wind_loads\",\n    \"gas_management\",\n    \"ground_footprint\",\n    \"airworthiness_basis\"\n  ]\n}\n"
+    },
+    {
+      "command": [
+        "scripts/study.py",
+        "replay",
+        "pilot"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "replay pilot 4320 312\n"
+    },
+    {
+      "command": [
+        "scripts/study.py",
+        "replay",
+        "main"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "replay main 103680 7488\n"
+    },
+    {
+      "command": [
+        "scripts/analyze.py",
+        "pilot",
+        "--check"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "analysis pilot reproduced\n"
+    },
+    {
+      "command": [
+        "scripts/analyze.py",
+        "main",
+        "--check"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "analysis main reproduced\n"
+    },
+    {
+      "command": [
+        "scripts/export.py",
+        "--check"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "FND-01 handoffs reproduced\n"
+    },
+    {
+      "command": [
+        "scripts/verify.py"
+      ],
+      "exit_code": 0,
+      "expected_exit_code": 0,
+      "stderr_tail": "",
+      "stdout_tail": "{\n  \"stage\": \"main\",\n  \"candidate_evaluations\": 103680,\n  \"scheduled_outcomes\": 7488,\n  \"maximum_normalized_decimal_residual\": 3.684687927421312e-16,\n  \"independent_accounting\": \"PASS\",\n  \"frontier_audit\": \"PASS\",\n  \"unsupported_region_audit\": \"PASS\",\n  \"disjoint_groups_and_weather\": true\n}\n"
+    },
+    {
+      "command": [
+        "-c",
+        "import socket; socket.socket()"
+      ],
+      "exit_code": 1,
+      "expected_exit_code": 1,
+      "stderr_tail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n  File \"/var/folders/km/3jyzf1ld1qldxnwks1mv2skr0000gn/T/ae02-source-sifi1qan/block/sitecustomize.py\", line 3, in __init__\n    def __init__(self,*a,**k): raise RuntimeError('AE02 network disabled')\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nRuntimeError: AE02 network disabled\n",
+      "stdout_tail": ""
+    }
+  ],
+  "empirical_validation": false,
+  "fresh_installation": false,
+  "hosted_CI": false,
+  "network": "socket type-compatible denial and DNS denied; explicit negative probe",
+  "python": "Python 3.11.16",
+  "source_revision": "b3edb75fe5d4ceb3afa3287cb4f295883dc9fba7",
+  "status": "PASS",
+  "temporary_export": "removed on context exit"
+}

@@ -1,0 +1,24 @@
+{
+  "code_revision": "88f9f139faade979c9594c0a99c999aab0fbab92",
+  "files": {
+    "architectures/catalog.json": "a6ee2f72116f71a4d9f44dc32a4a63671a49e004d35d72b258cd9929264d29b1",
+    "docs/sources/01-research-method.md": "4b81599ed7548e9200e8efd3319737c00a8a6ad8f9478b28cfb0787c1cd59d8e",
+    "docs/sources/02-interface-contracts.md": "0f63455ea2dc622dcb3ea37f90b3dc419acb79120f09c9a920577dc908d68499",
+    "docs/sources/AE-02-civilian-air-taxi.md": "5448a409002d1e6596aefca24ff5219efcc600a14299d39af89a09c3ff8265bb",
+    "docs/sources/registry.json": "140fa4abe452773784ea18ef194aa4783ea8b98b1db07c333a5d256b47ae0bf3",
+    "environment.json": "20fd821593c55f796e80cebd720fb42216b900c22bc0009fa599b9dd9a63ade2",
+    "experiments/pilot-protocol.json": "31abb3e34db4511b52a0bf005312f6c65ed64ca71e1f6522c47efe1f9b204c10",
+    "missions/pilot.json": "a79b5614b1441c42ceb8a5811e6a6ce469ba278e82214c562bb8fdf8bd34ac13",
+    "scripts/analyze.py": "ae339c32aa46ee80dd9f4e4ab97d5ea9f72c6079e6e2cc348fe80b97900e0556",
+    "scripts/check_contracts.py": "83f6e173169fab17b68d019766d4ece56a76a613750b04cc8d21b2191fca8d52",
+    "scripts/export.py": "67182fcd8a34e9bb1bdcd955174215f84e4892cf8562253698efc59d6b953146",
+    "scripts/source_export.py": "d8e7b4fa4b7ffac42cde8e815f41b18706a4adc1c29f65559ed902e49cc709b4",
+    "scripts/study.py": "1b5e703196e7147f8360e0a8d3b79defd05d396ac96d4c44c22db54011b3db63",
+    "scripts/verify.py": "97f2f9a681cf22cc929cd8bc8e8c30a8e22437a210ef2df69193a076c89696d0",
+    "src/civilian_air_taxi/__init__.py": "e966c374b3f70ca822949df59414b887aa8a00356bfcab5655087b532722cd4d",
+    "src/civilian_air_taxi/__main__.py": "0fe6b77eae2081974900dbb735bd7cb6f06f3192ceb93d77c7415580c518747a",
+    "src/civilian_air_taxi/model.py": "f3bd6485fcdc88430fe4e47ad0281fac6b7251d963c3d184138f124781e485b1",
+    "tests/unit/test_invariants.py": "8c2ace9ea6615ede8ea04306fd7c05ab6cca847661ff2f133c166e0f150f85c8"
+  },
+  "frozen_at": "2026-11-05T08:44:28.643223+00:00"
+}

@@ -1,0 +1,1382 @@
+{
+  "architectures": [
+    {
+      "domain": "steady hover/cruise and transition penalty only",
+      "drag_area_m2": 1.2,
+      "evidence": "hypothetical",
+      "geometry": "coplanar rotor ring plus separate wing screen",
+      "id": "multicopter",
+      "lift_drag": 1,
+      "lift_mechanism": "rotor",
+      "lift_rotors": 8,
+      "redundancy": "mass allowance only; no faulted-flight claim",
+      "schema": "ae02-architecture-v1",
+      "span_m": 0,
+      "transition_s": 0,
+      "wing_area_m2": 0,
+      "wing_tilt_kg": 0
+    },
+    {
+      "domain": "steady hover/cruise and transition penalty only",
+      "drag_area_m2": 1.3,
+      "evidence": "hypothetical",
+      "geometry": "coplanar rotor ring plus separate wing screen",
+      "id": "lift-cruise",
+      "lift_drag": 10,
+      "lift_mechanism": "wing",
+      "lift_rotors": 6,
+      "redundancy": "mass allowance only; no faulted-flight claim",
+      "schema": "ae02-architecture-v1",
+      "span_m": 12,
+      "transition_s": 60,
+      "wing_area_m2": 16,
+      "wing_tilt_kg": 200
+    },
+    {
+      "domain": "steady hover/cruise and transition penalty only",
+      "drag_area_m2": 1.3,
+      "evidence": "hypothetical",
+      "geometry": "coplanar rotor ring plus separate wing screen",
+      "id": "tilt",
+      "lift_drag": 12,
+      "lift_mechanism": "wing",
+      "lift_rotors": 6,
+      "redundancy": "mass allowance only; no faulted-flight claim",
+      "schema": "ae02-architecture-v1",
+      "span_m": 12,
+      "transition_s": 90,
+      "wing_area_m2": 16,
+      "wing_tilt_kg": 270
+    }
+  ],
+  "designs": [
+    {
+      "architecture": "multicopter",
+      "battery_kg": 600,
+      "id": "d000",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 600,
+      "id": "d001",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 600,
+      "id": "d002",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 600,
+      "id": "d003",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 600,
+      "id": "d004",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 600,
+      "id": "d005",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 600,
+      "id": "d006",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 600,
+      "id": "d007",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1000,
+      "id": "d008",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1000,
+      "id": "d009",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1000,
+      "id": "d010",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1000,
+      "id": "d011",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1000,
+      "id": "d012",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1000,
+      "id": "d013",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1000,
+      "id": "d014",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1000,
+      "id": "d015",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1400,
+      "id": "d016",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1400,
+      "id": "d017",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1400,
+      "id": "d018",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1400,
+      "id": "d019",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1400,
+      "id": "d020",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1400,
+      "id": "d021",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1400,
+      "id": "d022",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1400,
+      "id": "d023",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 600,
+      "id": "d024",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 600,
+      "id": "d025",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 600,
+      "id": "d026",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 600,
+      "id": "d027",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 600,
+      "id": "d028",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 600,
+      "id": "d029",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 600,
+      "id": "d030",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 600,
+      "id": "d031",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1000,
+      "id": "d032",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1000,
+      "id": "d033",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1000,
+      "id": "d034",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1000,
+      "id": "d035",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1000,
+      "id": "d036",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1000,
+      "id": "d037",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1000,
+      "id": "d038",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1000,
+      "id": "d039",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1400,
+      "id": "d040",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1400,
+      "id": "d041",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1400,
+      "id": "d042",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1400,
+      "id": "d043",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1400,
+      "id": "d044",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1400,
+      "id": "d045",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1400,
+      "id": "d046",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "multicopter",
+      "battery_kg": 1400,
+      "id": "d047",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 600,
+      "id": "d048",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 600,
+      "id": "d049",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 600,
+      "id": "d050",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 600,
+      "id": "d051",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 600,
+      "id": "d052",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 600,
+      "id": "d053",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 600,
+      "id": "d054",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 600,
+      "id": "d055",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1000,
+      "id": "d056",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1000,
+      "id": "d057",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1000,
+      "id": "d058",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1000,
+      "id": "d059",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1000,
+      "id": "d060",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1000,
+      "id": "d061",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1000,
+      "id": "d062",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1000,
+      "id": "d063",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1400,
+      "id": "d064",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1400,
+      "id": "d065",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1400,
+      "id": "d066",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1400,
+      "id": "d067",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1400,
+      "id": "d068",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1400,
+      "id": "d069",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1400,
+      "id": "d070",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1400,
+      "id": "d071",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 600,
+      "id": "d072",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 600,
+      "id": "d073",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 600,
+      "id": "d074",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 600,
+      "id": "d075",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 600,
+      "id": "d076",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 600,
+      "id": "d077",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 600,
+      "id": "d078",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 600,
+      "id": "d079",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1000,
+      "id": "d080",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1000,
+      "id": "d081",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1000,
+      "id": "d082",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1000,
+      "id": "d083",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1000,
+      "id": "d084",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1000,
+      "id": "d085",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1000,
+      "id": "d086",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1000,
+      "id": "d087",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1400,
+      "id": "d088",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1400,
+      "id": "d089",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1400,
+      "id": "d090",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1400,
+      "id": "d091",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1400,
+      "id": "d092",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1400,
+      "id": "d093",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1400,
+      "id": "d094",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "lift-cruise",
+      "battery_kg": 1400,
+      "id": "d095",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 600,
+      "id": "d096",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 600,
+      "id": "d097",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 600,
+      "id": "d098",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 600,
+      "id": "d099",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 600,
+      "id": "d100",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 600,
+      "id": "d101",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 600,
+      "id": "d102",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 600,
+      "id": "d103",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1000,
+      "id": "d104",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1000,
+      "id": "d105",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1000,
+      "id": "d106",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1000,
+      "id": "d107",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1000,
+      "id": "d108",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1000,
+      "id": "d109",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1000,
+      "id": "d110",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1000,
+      "id": "d111",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1400,
+      "id": "d112",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1400,
+      "id": "d113",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1400,
+      "id": "d114",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1400,
+      "id": "d115",
+      "material": "metal",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1400,
+      "id": "d116",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1400,
+      "id": "d117",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1400,
+      "id": "d118",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1400,
+      "id": "d119",
+      "material": "metal",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 600,
+      "id": "d120",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 600,
+      "id": "d121",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 600,
+      "id": "d122",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 600,
+      "id": "d123",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 600,
+      "id": "d124",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 600,
+      "id": "d125",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 600,
+      "id": "d126",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 600,
+      "id": "d127",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1000,
+      "id": "d128",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1000,
+      "id": "d129",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1000,
+      "id": "d130",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1000,
+      "id": "d131",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1000,
+      "id": "d132",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1000,
+      "id": "d133",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1000,
+      "id": "d134",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1000,
+      "id": "d135",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1400,
+      "id": "d136",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1400,
+      "id": "d137",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1400,
+      "id": "d138",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1400,
+      "id": "d139",
+      "material": "composite",
+      "power_W": 700000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1400,
+      "id": "d140",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1400,
+      "id": "d141",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 1.8,
+      "wall_m": 0.012
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1400,
+      "id": "d142",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.008
+    },
+    {
+      "architecture": "tilt",
+      "battery_kg": 1400,
+      "id": "d143",
+      "material": "composite",
+      "power_W": 1000000,
+      "rotor_radius_m": 2.2,
+      "wall_m": 0.012
+    }
+  ],
+  "materials": [
+    {
+      "access_kg": 25,
+      "allowable_Pa": 240000000.0,
+      "density_kg_m3": 2700,
+      "evidence": "hypothetical",
+      "id": "metal",
+      "joint_factor": 0.85,
+      "joint_kg": 45,
+      "manufacturing": "ideal circular tube; no laminate or process qualification",
+      "modulus_Pa": 70000000000.0,
+      "property_source": "authored sensitivity values v1; no design allowables",
+      "schema": "ae02-material-v1",
+      "uncertainty": "allowable_scale and explicit access/joint provisions"
+    },
+    {
+      "access_kg": 85,
+      "allowable_Pa": 280000000.0,
+      "density_kg_m3": 1700,
+      "evidence": "hypothetical",
+      "id": "composite",
+      "joint_factor": 0.7,
+      "joint_kg": 65,
+      "manufacturing": "ideal circular tube; no laminate or process qualification",
+      "modulus_Pa": 90000000000.0,
+      "property_source": "authored sensitivity values v1; no design allowables",
+      "schema": "ae02-material-v1",
+      "uncertainty": "allowable_scale and explicit access/joint provisions"
+    }
+  ],
+  "rights": "Authored hypothetical fixtures, private research and reproduction; external source rights separate",
+  "schema": "ae02-catalog-v1"
+}

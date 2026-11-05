@@ -1,0 +1,14 @@
+{
+  "protocol_id": "ae02-pilot-v1",
+  "stage": "pilot synthetic sensitivity",
+  "worlds": [0],
+  "weather_m_s": [0],
+  "routes_m": [20000, 50000, 100000],
+  "pilot_kg": [0, 85],
+  "primary": "Check modeled feasibility, invariants and resource budget; no population hypothesis inference",
+  "tolerances": {"mass_energy_relative": 0.001, "beam_relative": 0.01, "replay_normalized": 2e-12},
+  "beam_tolerance_justification": "Analytic circular cantilever; 1% code-arithmetic agreement only. Does not measure structural accuracy.",
+  "stopping": "Exactly six missions; no retries or omissions; abort on execution error and preserve receipt",
+  "rights": "authored hypothetical T2 fixtures",
+  "spend_EUR": 0
+}

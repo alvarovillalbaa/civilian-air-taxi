@@ -1,0 +1,4247 @@
+{
+  "catalog": {
+    "artifact_id": "ae02-catalog",
+    "hash_scope": "payload",
+    "locator": "architectures/catalog.json",
+    "sha256": "a6ee2f72116f71a4d9f44dc32a4a63671a49e004d35d72b258cd9929264d29b1"
+  },
+  "evidence_class": "synthetic_fixture",
+  "frontiers": [
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w1-r20000-p0-v4"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w1-r20000-p0-v8"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074",
+        "d122"
+      ],
+      "mission_id": "w1-r20000-p0-v12"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w1-r20000-p85-v4"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w1-r20000-p85-v8"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074",
+        "d122"
+      ],
+      "mission_id": "w1-r20000-p85-v12"
+    },
+    {
+      "design_ids": [
+        "d122"
+      ],
+      "mission_id": "w1-r50000-p0-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w1-r50000-p0-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w1-r50000-p0-v12"
+    },
+    {
+      "design_ids": [
+        "d122"
+      ],
+      "mission_id": "w1-r50000-p85-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w1-r50000-p85-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w1-r50000-p85-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w1-r100000-p0-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w1-r100000-p0-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w1-r100000-p0-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w1-r100000-p85-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w1-r100000-p85-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w1-r100000-p85-v12"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w2-r20000-p0-v4"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w2-r20000-p0-v8"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074",
+        "d122"
+      ],
+      "mission_id": "w2-r20000-p0-v12"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w2-r20000-p85-v4"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w2-r20000-p85-v8"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074",
+        "d122"
+      ],
+      "mission_id": "w2-r20000-p85-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w2-r50000-p0-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w2-r50000-p0-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w2-r50000-p0-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w2-r50000-p85-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w2-r50000-p85-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w2-r50000-p85-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w2-r100000-p0-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w2-r100000-p0-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w2-r100000-p0-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w2-r100000-p85-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w2-r100000-p85-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w2-r100000-p85-v12"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w3-r20000-p0-v4"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w3-r20000-p0-v8"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074",
+        "d122"
+      ],
+      "mission_id": "w3-r20000-p0-v12"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w3-r20000-p85-v4"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w3-r20000-p85-v8"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074",
+        "d122"
+      ],
+      "mission_id": "w3-r20000-p85-v12"
+    },
+    {
+      "design_ids": [
+        "d074",
+        "d120",
+        "d122"
+      ],
+      "mission_id": "w3-r50000-p0-v4"
+    },
+    {
+      "design_ids": [
+        "d122"
+      ],
+      "mission_id": "w3-r50000-p0-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w3-r50000-p0-v12"
+    },
+    {
+      "design_ids": [
+        "d074",
+        "d122"
+      ],
+      "mission_id": "w3-r50000-p85-v4"
+    },
+    {
+      "design_ids": [
+        "d122"
+      ],
+      "mission_id": "w3-r50000-p85-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w3-r50000-p85-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w3-r100000-p0-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w3-r100000-p0-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w3-r100000-p0-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w3-r100000-p85-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w3-r100000-p85-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w3-r100000-p85-v12"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w4-r20000-p0-v4"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w4-r20000-p0-v8"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074",
+        "d122"
+      ],
+      "mission_id": "w4-r20000-p0-v12"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w4-r20000-p85-v4"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w4-r20000-p85-v8"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074",
+        "d122"
+      ],
+      "mission_id": "w4-r20000-p85-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w4-r50000-p0-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w4-r50000-p0-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w4-r50000-p0-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w4-r50000-p85-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w4-r50000-p85-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w4-r50000-p85-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w4-r100000-p0-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w4-r100000-p0-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w4-r100000-p0-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w4-r100000-p85-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w4-r100000-p85-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w4-r100000-p85-v12"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w5-r20000-p0-v4"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w5-r20000-p0-v8"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074",
+        "d122"
+      ],
+      "mission_id": "w5-r20000-p0-v12"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w5-r20000-p85-v4"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w5-r20000-p85-v8"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074",
+        "d122"
+      ],
+      "mission_id": "w5-r20000-p85-v12"
+    },
+    {
+      "design_ids": [
+        "d122"
+      ],
+      "mission_id": "w5-r50000-p0-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w5-r50000-p0-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w5-r50000-p0-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w5-r50000-p85-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w5-r50000-p85-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w5-r50000-p85-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w5-r100000-p0-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w5-r100000-p0-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w5-r100000-p0-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w5-r100000-p85-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w5-r100000-p85-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w5-r100000-p85-v12"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w6-r20000-p0-v4"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w6-r20000-p0-v8"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074",
+        "d122"
+      ],
+      "mission_id": "w6-r20000-p0-v12"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w6-r20000-p85-v4"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w6-r20000-p85-v8"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074",
+        "d122"
+      ],
+      "mission_id": "w6-r20000-p85-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w6-r50000-p0-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w6-r50000-p0-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w6-r50000-p0-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w6-r50000-p85-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w6-r50000-p85-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w6-r50000-p85-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w6-r100000-p0-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w6-r100000-p0-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w6-r100000-p0-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w6-r100000-p85-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w6-r100000-p85-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w6-r100000-p85-v12"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w7-r20000-p0-v4"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w7-r20000-p0-v8"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074",
+        "d122"
+      ],
+      "mission_id": "w7-r20000-p0-v12"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w7-r20000-p85-v4"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w7-r20000-p85-v8"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074",
+        "d122"
+      ],
+      "mission_id": "w7-r20000-p85-v12"
+    },
+    {
+      "design_ids": [
+        "d074",
+        "d120",
+        "d122"
+      ],
+      "mission_id": "w7-r50000-p0-v4"
+    },
+    {
+      "design_ids": [
+        "d122"
+      ],
+      "mission_id": "w7-r50000-p0-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w7-r50000-p0-v12"
+    },
+    {
+      "design_ids": [
+        "d074",
+        "d122"
+      ],
+      "mission_id": "w7-r50000-p85-v4"
+    },
+    {
+      "design_ids": [
+        "d122"
+      ],
+      "mission_id": "w7-r50000-p85-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w7-r50000-p85-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w7-r100000-p0-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w7-r100000-p0-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w7-r100000-p0-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w7-r100000-p85-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w7-r100000-p85-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w7-r100000-p85-v12"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w8-r20000-p0-v4"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w8-r20000-p0-v8"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074",
+        "d122"
+      ],
+      "mission_id": "w8-r20000-p0-v12"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w8-r20000-p85-v4"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074"
+      ],
+      "mission_id": "w8-r20000-p85-v8"
+    },
+    {
+      "design_ids": [
+        "d072",
+        "d074",
+        "d122"
+      ],
+      "mission_id": "w8-r20000-p85-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w8-r50000-p0-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w8-r50000-p0-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w8-r50000-p0-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w8-r50000-p85-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w8-r50000-p85-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w8-r50000-p85-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w8-r100000-p0-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w8-r100000-p0-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w8-r100000-p0-v12"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w8-r100000-p85-v4"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w8-r100000-p85-v8"
+    },
+    {
+      "design_ids": [],
+      "mission_id": "w8-r100000-p85-v12"
+    }
+  ],
+  "globally_feasible_aircraft": 0,
+  "limitations": [
+    "Hypothetical concept sensitivity only; no measured aircraft or material allowables.",
+    "Unknown transition, fatigue, faulted flight and certification prevent global feasibility.",
+    "No physical operation, passenger demonstration or lifecycle environmental comparison."
+  ],
+  "mission_payload": {
+    "artifact_id": "ae02-missions",
+    "hash_scope": "payload",
+    "locator": "missions/main.json",
+    "sha256": "ff8dc95c2be688f87384583de49f2ebaf2c01b6c06abdd3badd0a7a45f1af0e2"
+  },
+  "requirements": "docs/references/requirements.md",
+  "schema": "ae02-dossier-v1",
+  "selections": [
+    {
+      "arm": "mass",
+      "mission_id": "w1-r20000-p0-v4",
+      "selected": "d072",
+      "world_id": 1
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w1-r20000-p0-v4",
+      "selected": "d074",
+      "world_id": 1
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w1-r20000-p0-v4",
+      "selected": "d072",
+      "world_id": 1
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w1-r20000-p0-v4",
+      "selected": "d072",
+      "world_id": 1
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w1-r20000-p0-v8",
+      "selected": "d072",
+      "world_id": 1
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w1-r20000-p0-v8",
+      "selected": "d074",
+      "world_id": 1
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w1-r20000-p0-v8",
+      "selected": "d072",
+      "world_id": 1
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w1-r20000-p0-v8",
+      "selected": "d072",
+      "world_id": 1
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w1-r20000-p0-v12",
+      "selected": "d072",
+      "world_id": 1
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w1-r20000-p0-v12",
+      "selected": "d122",
+      "world_id": 1
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w1-r20000-p0-v12",
+      "selected": "d072",
+      "world_id": 1
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w1-r20000-p0-v12",
+      "selected": "d072",
+      "world_id": 1
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w1-r20000-p85-v4",
+      "selected": "d072",
+      "world_id": 1
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w1-r20000-p85-v4",
+      "selected": "d074",
+      "world_id": 1
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w1-r20000-p85-v4",
+      "selected": "d072",
+      "world_id": 1
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w1-r20000-p85-v4",
+      "selected": "d072",
+      "world_id": 1
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w1-r20000-p85-v8",
+      "selected": "d072",
+      "world_id": 1
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w1-r20000-p85-v8",
+      "selected": "d074",
+      "world_id": 1
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w1-r20000-p85-v8",
+      "selected": "d072",
+      "world_id": 1
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w1-r20000-p85-v8",
+      "selected": "d072",
+      "world_id": 1
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w1-r20000-p85-v12",
+      "selected": "d072",
+      "world_id": 1
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w1-r20000-p85-v12",
+      "selected": "d122",
+      "world_id": 1
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w1-r20000-p85-v12",
+      "selected": "d072",
+      "world_id": 1
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w1-r20000-p85-v12",
+      "selected": "d072",
+      "world_id": 1
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w1-r50000-p0-v4",
+      "selected": "d122",
+      "world_id": 1
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w1-r50000-p0-v4",
+      "selected": "d122",
+      "world_id": 1
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w1-r50000-p0-v4",
+      "selected": "d122",
+      "world_id": 1
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w1-r50000-p0-v4",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w1-r50000-p0-v8",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w1-r50000-p0-v8",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w1-r50000-p0-v8",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w1-r50000-p0-v8",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w1-r50000-p0-v12",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w1-r50000-p0-v12",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w1-r50000-p0-v12",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w1-r50000-p0-v12",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w1-r50000-p85-v4",
+      "selected": "d122",
+      "world_id": 1
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w1-r50000-p85-v4",
+      "selected": "d122",
+      "world_id": 1
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w1-r50000-p85-v4",
+      "selected": "d122",
+      "world_id": 1
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w1-r50000-p85-v4",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w1-r50000-p85-v8",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w1-r50000-p85-v8",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w1-r50000-p85-v8",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w1-r50000-p85-v8",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w1-r50000-p85-v12",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w1-r50000-p85-v12",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w1-r50000-p85-v12",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w1-r50000-p85-v12",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w1-r100000-p0-v4",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w1-r100000-p0-v4",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w1-r100000-p0-v4",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w1-r100000-p0-v4",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w1-r100000-p0-v8",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w1-r100000-p0-v8",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w1-r100000-p0-v8",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w1-r100000-p0-v8",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w1-r100000-p0-v12",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w1-r100000-p0-v12",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w1-r100000-p0-v12",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w1-r100000-p0-v12",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w1-r100000-p85-v4",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w1-r100000-p85-v4",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w1-r100000-p85-v4",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w1-r100000-p85-v4",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w1-r100000-p85-v8",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w1-r100000-p85-v8",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w1-r100000-p85-v8",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w1-r100000-p85-v8",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w1-r100000-p85-v12",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w1-r100000-p85-v12",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w1-r100000-p85-v12",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w1-r100000-p85-v12",
+      "selected": null,
+      "world_id": 1
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w2-r20000-p0-v4",
+      "selected": "d072",
+      "world_id": 2
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w2-r20000-p0-v4",
+      "selected": "d074",
+      "world_id": 2
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w2-r20000-p0-v4",
+      "selected": "d072",
+      "world_id": 2
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w2-r20000-p0-v4",
+      "selected": "d072",
+      "world_id": 2
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w2-r20000-p0-v8",
+      "selected": "d072",
+      "world_id": 2
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w2-r20000-p0-v8",
+      "selected": "d074",
+      "world_id": 2
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w2-r20000-p0-v8",
+      "selected": "d072",
+      "world_id": 2
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w2-r20000-p0-v8",
+      "selected": "d072",
+      "world_id": 2
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w2-r20000-p0-v12",
+      "selected": "d072",
+      "world_id": 2
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w2-r20000-p0-v12",
+      "selected": "d122",
+      "world_id": 2
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w2-r20000-p0-v12",
+      "selected": "d072",
+      "world_id": 2
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w2-r20000-p0-v12",
+      "selected": "d072",
+      "world_id": 2
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w2-r20000-p85-v4",
+      "selected": "d072",
+      "world_id": 2
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w2-r20000-p85-v4",
+      "selected": "d074",
+      "world_id": 2
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w2-r20000-p85-v4",
+      "selected": "d072",
+      "world_id": 2
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w2-r20000-p85-v4",
+      "selected": "d072",
+      "world_id": 2
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w2-r20000-p85-v8",
+      "selected": "d072",
+      "world_id": 2
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w2-r20000-p85-v8",
+      "selected": "d074",
+      "world_id": 2
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w2-r20000-p85-v8",
+      "selected": "d072",
+      "world_id": 2
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w2-r20000-p85-v8",
+      "selected": "d072",
+      "world_id": 2
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w2-r20000-p85-v12",
+      "selected": "d072",
+      "world_id": 2
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w2-r20000-p85-v12",
+      "selected": "d122",
+      "world_id": 2
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w2-r20000-p85-v12",
+      "selected": "d072",
+      "world_id": 2
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w2-r20000-p85-v12",
+      "selected": "d072",
+      "world_id": 2
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w2-r50000-p0-v4",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w2-r50000-p0-v4",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w2-r50000-p0-v4",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w2-r50000-p0-v4",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w2-r50000-p0-v8",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w2-r50000-p0-v8",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w2-r50000-p0-v8",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w2-r50000-p0-v8",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w2-r50000-p0-v12",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w2-r50000-p0-v12",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w2-r50000-p0-v12",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w2-r50000-p0-v12",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w2-r50000-p85-v4",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w2-r50000-p85-v4",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w2-r50000-p85-v4",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w2-r50000-p85-v4",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w2-r50000-p85-v8",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w2-r50000-p85-v8",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w2-r50000-p85-v8",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w2-r50000-p85-v8",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w2-r50000-p85-v12",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w2-r50000-p85-v12",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w2-r50000-p85-v12",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w2-r50000-p85-v12",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w2-r100000-p0-v4",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w2-r100000-p0-v4",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w2-r100000-p0-v4",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w2-r100000-p0-v4",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w2-r100000-p0-v8",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w2-r100000-p0-v8",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w2-r100000-p0-v8",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w2-r100000-p0-v8",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w2-r100000-p0-v12",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w2-r100000-p0-v12",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w2-r100000-p0-v12",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w2-r100000-p0-v12",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w2-r100000-p85-v4",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w2-r100000-p85-v4",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w2-r100000-p85-v4",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w2-r100000-p85-v4",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w2-r100000-p85-v8",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w2-r100000-p85-v8",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w2-r100000-p85-v8",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w2-r100000-p85-v8",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w2-r100000-p85-v12",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w2-r100000-p85-v12",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w2-r100000-p85-v12",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w2-r100000-p85-v12",
+      "selected": null,
+      "world_id": 2
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w3-r20000-p0-v4",
+      "selected": "d072",
+      "world_id": 3
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w3-r20000-p0-v4",
+      "selected": "d074",
+      "world_id": 3
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w3-r20000-p0-v4",
+      "selected": "d072",
+      "world_id": 3
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w3-r20000-p0-v4",
+      "selected": "d072",
+      "world_id": 3
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w3-r20000-p0-v8",
+      "selected": "d072",
+      "world_id": 3
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w3-r20000-p0-v8",
+      "selected": "d074",
+      "world_id": 3
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w3-r20000-p0-v8",
+      "selected": "d072",
+      "world_id": 3
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w3-r20000-p0-v8",
+      "selected": "d072",
+      "world_id": 3
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w3-r20000-p0-v12",
+      "selected": "d072",
+      "world_id": 3
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w3-r20000-p0-v12",
+      "selected": "d122",
+      "world_id": 3
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w3-r20000-p0-v12",
+      "selected": "d072",
+      "world_id": 3
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w3-r20000-p0-v12",
+      "selected": "d072",
+      "world_id": 3
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w3-r20000-p85-v4",
+      "selected": "d072",
+      "world_id": 3
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w3-r20000-p85-v4",
+      "selected": "d074",
+      "world_id": 3
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w3-r20000-p85-v4",
+      "selected": "d072",
+      "world_id": 3
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w3-r20000-p85-v4",
+      "selected": "d072",
+      "world_id": 3
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w3-r20000-p85-v8",
+      "selected": "d072",
+      "world_id": 3
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w3-r20000-p85-v8",
+      "selected": "d074",
+      "world_id": 3
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w3-r20000-p85-v8",
+      "selected": "d072",
+      "world_id": 3
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w3-r20000-p85-v8",
+      "selected": "d072",
+      "world_id": 3
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w3-r20000-p85-v12",
+      "selected": "d072",
+      "world_id": 3
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w3-r20000-p85-v12",
+      "selected": "d122",
+      "world_id": 3
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w3-r20000-p85-v12",
+      "selected": "d072",
+      "world_id": 3
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w3-r20000-p85-v12",
+      "selected": "d072",
+      "world_id": 3
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w3-r50000-p0-v4",
+      "selected": "d120",
+      "world_id": 3
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w3-r50000-p0-v4",
+      "selected": "d122",
+      "world_id": 3
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w3-r50000-p0-v4",
+      "selected": "d120",
+      "world_id": 3
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w3-r50000-p0-v4",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w3-r50000-p0-v8",
+      "selected": "d122",
+      "world_id": 3
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w3-r50000-p0-v8",
+      "selected": "d122",
+      "world_id": 3
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w3-r50000-p0-v8",
+      "selected": "d122",
+      "world_id": 3
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w3-r50000-p0-v8",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w3-r50000-p0-v12",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w3-r50000-p0-v12",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w3-r50000-p0-v12",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w3-r50000-p0-v12",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w3-r50000-p85-v4",
+      "selected": "d074",
+      "world_id": 3
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w3-r50000-p85-v4",
+      "selected": "d122",
+      "world_id": 3
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w3-r50000-p85-v4",
+      "selected": "d074",
+      "world_id": 3
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w3-r50000-p85-v4",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w3-r50000-p85-v8",
+      "selected": "d122",
+      "world_id": 3
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w3-r50000-p85-v8",
+      "selected": "d122",
+      "world_id": 3
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w3-r50000-p85-v8",
+      "selected": "d122",
+      "world_id": 3
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w3-r50000-p85-v8",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w3-r50000-p85-v12",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w3-r50000-p85-v12",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w3-r50000-p85-v12",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w3-r50000-p85-v12",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w3-r100000-p0-v4",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w3-r100000-p0-v4",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w3-r100000-p0-v4",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w3-r100000-p0-v4",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w3-r100000-p0-v8",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w3-r100000-p0-v8",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w3-r100000-p0-v8",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w3-r100000-p0-v8",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w3-r100000-p0-v12",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w3-r100000-p0-v12",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w3-r100000-p0-v12",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w3-r100000-p0-v12",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w3-r100000-p85-v4",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w3-r100000-p85-v4",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w3-r100000-p85-v4",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w3-r100000-p85-v4",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w3-r100000-p85-v8",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w3-r100000-p85-v8",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w3-r100000-p85-v8",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w3-r100000-p85-v8",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w3-r100000-p85-v12",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w3-r100000-p85-v12",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w3-r100000-p85-v12",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w3-r100000-p85-v12",
+      "selected": null,
+      "world_id": 3
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w4-r20000-p0-v4",
+      "selected": "d072",
+      "world_id": 4
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w4-r20000-p0-v4",
+      "selected": "d074",
+      "world_id": 4
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w4-r20000-p0-v4",
+      "selected": "d072",
+      "world_id": 4
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w4-r20000-p0-v4",
+      "selected": "d072",
+      "world_id": 4
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w4-r20000-p0-v8",
+      "selected": "d072",
+      "world_id": 4
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w4-r20000-p0-v8",
+      "selected": "d074",
+      "world_id": 4
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w4-r20000-p0-v8",
+      "selected": "d072",
+      "world_id": 4
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w4-r20000-p0-v8",
+      "selected": "d072",
+      "world_id": 4
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w4-r20000-p0-v12",
+      "selected": "d072",
+      "world_id": 4
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w4-r20000-p0-v12",
+      "selected": "d122",
+      "world_id": 4
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w4-r20000-p0-v12",
+      "selected": "d072",
+      "world_id": 4
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w4-r20000-p0-v12",
+      "selected": "d072",
+      "world_id": 4
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w4-r20000-p85-v4",
+      "selected": "d072",
+      "world_id": 4
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w4-r20000-p85-v4",
+      "selected": "d074",
+      "world_id": 4
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w4-r20000-p85-v4",
+      "selected": "d072",
+      "world_id": 4
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w4-r20000-p85-v4",
+      "selected": "d072",
+      "world_id": 4
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w4-r20000-p85-v8",
+      "selected": "d072",
+      "world_id": 4
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w4-r20000-p85-v8",
+      "selected": "d074",
+      "world_id": 4
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w4-r20000-p85-v8",
+      "selected": "d072",
+      "world_id": 4
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w4-r20000-p85-v8",
+      "selected": "d072",
+      "world_id": 4
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w4-r20000-p85-v12",
+      "selected": "d072",
+      "world_id": 4
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w4-r20000-p85-v12",
+      "selected": "d122",
+      "world_id": 4
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w4-r20000-p85-v12",
+      "selected": "d072",
+      "world_id": 4
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w4-r20000-p85-v12",
+      "selected": "d072",
+      "world_id": 4
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w4-r50000-p0-v4",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w4-r50000-p0-v4",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w4-r50000-p0-v4",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w4-r50000-p0-v4",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w4-r50000-p0-v8",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w4-r50000-p0-v8",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w4-r50000-p0-v8",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w4-r50000-p0-v8",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w4-r50000-p0-v12",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w4-r50000-p0-v12",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w4-r50000-p0-v12",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w4-r50000-p0-v12",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w4-r50000-p85-v4",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w4-r50000-p85-v4",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w4-r50000-p85-v4",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w4-r50000-p85-v4",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w4-r50000-p85-v8",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w4-r50000-p85-v8",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w4-r50000-p85-v8",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w4-r50000-p85-v8",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w4-r50000-p85-v12",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w4-r50000-p85-v12",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w4-r50000-p85-v12",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w4-r50000-p85-v12",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w4-r100000-p0-v4",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w4-r100000-p0-v4",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w4-r100000-p0-v4",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w4-r100000-p0-v4",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w4-r100000-p0-v8",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w4-r100000-p0-v8",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w4-r100000-p0-v8",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w4-r100000-p0-v8",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w4-r100000-p0-v12",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w4-r100000-p0-v12",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w4-r100000-p0-v12",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w4-r100000-p0-v12",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w4-r100000-p85-v4",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w4-r100000-p85-v4",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w4-r100000-p85-v4",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w4-r100000-p85-v4",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w4-r100000-p85-v8",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w4-r100000-p85-v8",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w4-r100000-p85-v8",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w4-r100000-p85-v8",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w4-r100000-p85-v12",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w4-r100000-p85-v12",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w4-r100000-p85-v12",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w4-r100000-p85-v12",
+      "selected": null,
+      "world_id": 4
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w5-r20000-p0-v4",
+      "selected": "d072",
+      "world_id": 5
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w5-r20000-p0-v4",
+      "selected": "d074",
+      "world_id": 5
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w5-r20000-p0-v4",
+      "selected": "d072",
+      "world_id": 5
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w5-r20000-p0-v4",
+      "selected": "d072",
+      "world_id": 5
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w5-r20000-p0-v8",
+      "selected": "d072",
+      "world_id": 5
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w5-r20000-p0-v8",
+      "selected": "d074",
+      "world_id": 5
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w5-r20000-p0-v8",
+      "selected": "d072",
+      "world_id": 5
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w5-r20000-p0-v8",
+      "selected": "d072",
+      "world_id": 5
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w5-r20000-p0-v12",
+      "selected": "d072",
+      "world_id": 5
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w5-r20000-p0-v12",
+      "selected": "d122",
+      "world_id": 5
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w5-r20000-p0-v12",
+      "selected": "d072",
+      "world_id": 5
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w5-r20000-p0-v12",
+      "selected": "d072",
+      "world_id": 5
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w5-r20000-p85-v4",
+      "selected": "d072",
+      "world_id": 5
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w5-r20000-p85-v4",
+      "selected": "d074",
+      "world_id": 5
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w5-r20000-p85-v4",
+      "selected": "d072",
+      "world_id": 5
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w5-r20000-p85-v4",
+      "selected": "d072",
+      "world_id": 5
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w5-r20000-p85-v8",
+      "selected": "d072",
+      "world_id": 5
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w5-r20000-p85-v8",
+      "selected": "d074",
+      "world_id": 5
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w5-r20000-p85-v8",
+      "selected": "d072",
+      "world_id": 5
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w5-r20000-p85-v8",
+      "selected": "d072",
+      "world_id": 5
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w5-r20000-p85-v12",
+      "selected": "d072",
+      "world_id": 5
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w5-r20000-p85-v12",
+      "selected": "d122",
+      "world_id": 5
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w5-r20000-p85-v12",
+      "selected": "d072",
+      "world_id": 5
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w5-r20000-p85-v12",
+      "selected": "d072",
+      "world_id": 5
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w5-r50000-p0-v4",
+      "selected": "d122",
+      "world_id": 5
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w5-r50000-p0-v4",
+      "selected": "d122",
+      "world_id": 5
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w5-r50000-p0-v4",
+      "selected": "d122",
+      "world_id": 5
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w5-r50000-p0-v4",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w5-r50000-p0-v8",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w5-r50000-p0-v8",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w5-r50000-p0-v8",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w5-r50000-p0-v8",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w5-r50000-p0-v12",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w5-r50000-p0-v12",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w5-r50000-p0-v12",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w5-r50000-p0-v12",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w5-r50000-p85-v4",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w5-r50000-p85-v4",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w5-r50000-p85-v4",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w5-r50000-p85-v4",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w5-r50000-p85-v8",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w5-r50000-p85-v8",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w5-r50000-p85-v8",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w5-r50000-p85-v8",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w5-r50000-p85-v12",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w5-r50000-p85-v12",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w5-r50000-p85-v12",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w5-r50000-p85-v12",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w5-r100000-p0-v4",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w5-r100000-p0-v4",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w5-r100000-p0-v4",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w5-r100000-p0-v4",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w5-r100000-p0-v8",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w5-r100000-p0-v8",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w5-r100000-p0-v8",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w5-r100000-p0-v8",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w5-r100000-p0-v12",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w5-r100000-p0-v12",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w5-r100000-p0-v12",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w5-r100000-p0-v12",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w5-r100000-p85-v4",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w5-r100000-p85-v4",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w5-r100000-p85-v4",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w5-r100000-p85-v4",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w5-r100000-p85-v8",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w5-r100000-p85-v8",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w5-r100000-p85-v8",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w5-r100000-p85-v8",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w5-r100000-p85-v12",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w5-r100000-p85-v12",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w5-r100000-p85-v12",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w5-r100000-p85-v12",
+      "selected": null,
+      "world_id": 5
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w6-r20000-p0-v4",
+      "selected": "d072",
+      "world_id": 6
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w6-r20000-p0-v4",
+      "selected": "d074",
+      "world_id": 6
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w6-r20000-p0-v4",
+      "selected": "d072",
+      "world_id": 6
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w6-r20000-p0-v4",
+      "selected": "d072",
+      "world_id": 6
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w6-r20000-p0-v8",
+      "selected": "d072",
+      "world_id": 6
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w6-r20000-p0-v8",
+      "selected": "d074",
+      "world_id": 6
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w6-r20000-p0-v8",
+      "selected": "d072",
+      "world_id": 6
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w6-r20000-p0-v8",
+      "selected": "d072",
+      "world_id": 6
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w6-r20000-p0-v12",
+      "selected": "d072",
+      "world_id": 6
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w6-r20000-p0-v12",
+      "selected": "d122",
+      "world_id": 6
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w6-r20000-p0-v12",
+      "selected": "d072",
+      "world_id": 6
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w6-r20000-p0-v12",
+      "selected": "d072",
+      "world_id": 6
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w6-r20000-p85-v4",
+      "selected": "d072",
+      "world_id": 6
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w6-r20000-p85-v4",
+      "selected": "d074",
+      "world_id": 6
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w6-r20000-p85-v4",
+      "selected": "d072",
+      "world_id": 6
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w6-r20000-p85-v4",
+      "selected": "d072",
+      "world_id": 6
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w6-r20000-p85-v8",
+      "selected": "d072",
+      "world_id": 6
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w6-r20000-p85-v8",
+      "selected": "d074",
+      "world_id": 6
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w6-r20000-p85-v8",
+      "selected": "d072",
+      "world_id": 6
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w6-r20000-p85-v8",
+      "selected": "d072",
+      "world_id": 6
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w6-r20000-p85-v12",
+      "selected": "d072",
+      "world_id": 6
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w6-r20000-p85-v12",
+      "selected": "d122",
+      "world_id": 6
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w6-r20000-p85-v12",
+      "selected": "d072",
+      "world_id": 6
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w6-r20000-p85-v12",
+      "selected": "d072",
+      "world_id": 6
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w6-r50000-p0-v4",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w6-r50000-p0-v4",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w6-r50000-p0-v4",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w6-r50000-p0-v4",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w6-r50000-p0-v8",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w6-r50000-p0-v8",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w6-r50000-p0-v8",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w6-r50000-p0-v8",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w6-r50000-p0-v12",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w6-r50000-p0-v12",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w6-r50000-p0-v12",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w6-r50000-p0-v12",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w6-r50000-p85-v4",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w6-r50000-p85-v4",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w6-r50000-p85-v4",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w6-r50000-p85-v4",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w6-r50000-p85-v8",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w6-r50000-p85-v8",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w6-r50000-p85-v8",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w6-r50000-p85-v8",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w6-r50000-p85-v12",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w6-r50000-p85-v12",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w6-r50000-p85-v12",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w6-r50000-p85-v12",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w6-r100000-p0-v4",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w6-r100000-p0-v4",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w6-r100000-p0-v4",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w6-r100000-p0-v4",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w6-r100000-p0-v8",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w6-r100000-p0-v8",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w6-r100000-p0-v8",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w6-r100000-p0-v8",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w6-r100000-p0-v12",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w6-r100000-p0-v12",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w6-r100000-p0-v12",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w6-r100000-p0-v12",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w6-r100000-p85-v4",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w6-r100000-p85-v4",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w6-r100000-p85-v4",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w6-r100000-p85-v4",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w6-r100000-p85-v8",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w6-r100000-p85-v8",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w6-r100000-p85-v8",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w6-r100000-p85-v8",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w6-r100000-p85-v12",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w6-r100000-p85-v12",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w6-r100000-p85-v12",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w6-r100000-p85-v12",
+      "selected": null,
+      "world_id": 6
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w7-r20000-p0-v4",
+      "selected": "d072",
+      "world_id": 7
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w7-r20000-p0-v4",
+      "selected": "d074",
+      "world_id": 7
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w7-r20000-p0-v4",
+      "selected": "d072",
+      "world_id": 7
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w7-r20000-p0-v4",
+      "selected": "d072",
+      "world_id": 7
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w7-r20000-p0-v8",
+      "selected": "d072",
+      "world_id": 7
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w7-r20000-p0-v8",
+      "selected": "d074",
+      "world_id": 7
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w7-r20000-p0-v8",
+      "selected": "d072",
+      "world_id": 7
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w7-r20000-p0-v8",
+      "selected": "d072",
+      "world_id": 7
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w7-r20000-p0-v12",
+      "selected": "d072",
+      "world_id": 7
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w7-r20000-p0-v12",
+      "selected": "d122",
+      "world_id": 7
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w7-r20000-p0-v12",
+      "selected": "d072",
+      "world_id": 7
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w7-r20000-p0-v12",
+      "selected": "d072",
+      "world_id": 7
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w7-r20000-p85-v4",
+      "selected": "d072",
+      "world_id": 7
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w7-r20000-p85-v4",
+      "selected": "d074",
+      "world_id": 7
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w7-r20000-p85-v4",
+      "selected": "d072",
+      "world_id": 7
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w7-r20000-p85-v4",
+      "selected": "d072",
+      "world_id": 7
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w7-r20000-p85-v8",
+      "selected": "d072",
+      "world_id": 7
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w7-r20000-p85-v8",
+      "selected": "d074",
+      "world_id": 7
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w7-r20000-p85-v8",
+      "selected": "d072",
+      "world_id": 7
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w7-r20000-p85-v8",
+      "selected": "d072",
+      "world_id": 7
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w7-r20000-p85-v12",
+      "selected": "d072",
+      "world_id": 7
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w7-r20000-p85-v12",
+      "selected": "d122",
+      "world_id": 7
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w7-r20000-p85-v12",
+      "selected": "d072",
+      "world_id": 7
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w7-r20000-p85-v12",
+      "selected": "d072",
+      "world_id": 7
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w7-r50000-p0-v4",
+      "selected": "d120",
+      "world_id": 7
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w7-r50000-p0-v4",
+      "selected": "d122",
+      "world_id": 7
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w7-r50000-p0-v4",
+      "selected": "d120",
+      "world_id": 7
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w7-r50000-p0-v4",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w7-r50000-p0-v8",
+      "selected": "d122",
+      "world_id": 7
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w7-r50000-p0-v8",
+      "selected": "d122",
+      "world_id": 7
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w7-r50000-p0-v8",
+      "selected": "d122",
+      "world_id": 7
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w7-r50000-p0-v8",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w7-r50000-p0-v12",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w7-r50000-p0-v12",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w7-r50000-p0-v12",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w7-r50000-p0-v12",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w7-r50000-p85-v4",
+      "selected": "d074",
+      "world_id": 7
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w7-r50000-p85-v4",
+      "selected": "d122",
+      "world_id": 7
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w7-r50000-p85-v4",
+      "selected": "d074",
+      "world_id": 7
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w7-r50000-p85-v4",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w7-r50000-p85-v8",
+      "selected": "d122",
+      "world_id": 7
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w7-r50000-p85-v8",
+      "selected": "d122",
+      "world_id": 7
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w7-r50000-p85-v8",
+      "selected": "d122",
+      "world_id": 7
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w7-r50000-p85-v8",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w7-r50000-p85-v12",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w7-r50000-p85-v12",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w7-r50000-p85-v12",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w7-r50000-p85-v12",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w7-r100000-p0-v4",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w7-r100000-p0-v4",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w7-r100000-p0-v4",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w7-r100000-p0-v4",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w7-r100000-p0-v8",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w7-r100000-p0-v8",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w7-r100000-p0-v8",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w7-r100000-p0-v8",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w7-r100000-p0-v12",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w7-r100000-p0-v12",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w7-r100000-p0-v12",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w7-r100000-p0-v12",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w7-r100000-p85-v4",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w7-r100000-p85-v4",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w7-r100000-p85-v4",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w7-r100000-p85-v4",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w7-r100000-p85-v8",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w7-r100000-p85-v8",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w7-r100000-p85-v8",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w7-r100000-p85-v8",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w7-r100000-p85-v12",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w7-r100000-p85-v12",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w7-r100000-p85-v12",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w7-r100000-p85-v12",
+      "selected": null,
+      "world_id": 7
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w8-r20000-p0-v4",
+      "selected": "d072",
+      "world_id": 8
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w8-r20000-p0-v4",
+      "selected": "d074",
+      "world_id": 8
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w8-r20000-p0-v4",
+      "selected": "d072",
+      "world_id": 8
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w8-r20000-p0-v4",
+      "selected": "d072",
+      "world_id": 8
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w8-r20000-p0-v8",
+      "selected": "d072",
+      "world_id": 8
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w8-r20000-p0-v8",
+      "selected": "d074",
+      "world_id": 8
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w8-r20000-p0-v8",
+      "selected": "d072",
+      "world_id": 8
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w8-r20000-p0-v8",
+      "selected": "d072",
+      "world_id": 8
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w8-r20000-p0-v12",
+      "selected": "d072",
+      "world_id": 8
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w8-r20000-p0-v12",
+      "selected": "d122",
+      "world_id": 8
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w8-r20000-p0-v12",
+      "selected": "d072",
+      "world_id": 8
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w8-r20000-p0-v12",
+      "selected": "d072",
+      "world_id": 8
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w8-r20000-p85-v4",
+      "selected": "d072",
+      "world_id": 8
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w8-r20000-p85-v4",
+      "selected": "d074",
+      "world_id": 8
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w8-r20000-p85-v4",
+      "selected": "d072",
+      "world_id": 8
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w8-r20000-p85-v4",
+      "selected": "d072",
+      "world_id": 8
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w8-r20000-p85-v8",
+      "selected": "d072",
+      "world_id": 8
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w8-r20000-p85-v8",
+      "selected": "d074",
+      "world_id": 8
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w8-r20000-p85-v8",
+      "selected": "d072",
+      "world_id": 8
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w8-r20000-p85-v8",
+      "selected": "d072",
+      "world_id": 8
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w8-r20000-p85-v12",
+      "selected": "d072",
+      "world_id": 8
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w8-r20000-p85-v12",
+      "selected": "d122",
+      "world_id": 8
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w8-r20000-p85-v12",
+      "selected": "d072",
+      "world_id": 8
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w8-r20000-p85-v12",
+      "selected": "d072",
+      "world_id": 8
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w8-r50000-p0-v4",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w8-r50000-p0-v4",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w8-r50000-p0-v4",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w8-r50000-p0-v4",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w8-r50000-p0-v8",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w8-r50000-p0-v8",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w8-r50000-p0-v8",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w8-r50000-p0-v8",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w8-r50000-p0-v12",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w8-r50000-p0-v12",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w8-r50000-p0-v12",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w8-r50000-p0-v12",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w8-r50000-p85-v4",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w8-r50000-p85-v4",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w8-r50000-p85-v4",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w8-r50000-p85-v4",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w8-r50000-p85-v8",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w8-r50000-p85-v8",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w8-r50000-p85-v8",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w8-r50000-p85-v8",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w8-r50000-p85-v12",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w8-r50000-p85-v12",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w8-r50000-p85-v12",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w8-r50000-p85-v12",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w8-r100000-p0-v4",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w8-r100000-p0-v4",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w8-r100000-p0-v4",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w8-r100000-p0-v4",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w8-r100000-p0-v8",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w8-r100000-p0-v8",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w8-r100000-p0-v8",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w8-r100000-p0-v8",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w8-r100000-p0-v12",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w8-r100000-p0-v12",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w8-r100000-p0-v12",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w8-r100000-p0-v12",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w8-r100000-p85-v4",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w8-r100000-p85-v4",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w8-r100000-p85-v4",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w8-r100000-p85-v4",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w8-r100000-p85-v8",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w8-r100000-p85-v8",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w8-r100000-p85-v8",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w8-r100000-p85-v8",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "mass",
+      "mission_id": "w8-r100000-p85-v12",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "energy",
+      "mission_id": "w8-r100000-p85-v12",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "joint",
+      "mission_id": "w8-r100000-p85-v12",
+      "selected": null,
+      "world_id": 8
+    },
+    {
+      "arm": "sequential",
+      "mission_id": "w8-r100000-p85-v12",
+      "selected": null,
+      "world_id": 8
+    }
+  ]
+}

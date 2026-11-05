@@ -1,0 +1,18 @@
+{
+  "spec": "AE-02",
+  "version": "0.1.0",
+  "development_delivery": "verified; publication pending",
+  "acceptance_map": "docs/references/acceptance.md",
+  "verification": "docs/results/2026/11-05/verification.json",
+  "source_export": "docs/results/2026/11-05/source-export.json",
+  "publication_receipt": "docs/publication.json",
+  "thesis": "reports/thesis.md",
+  "human_research_review": "deferred_by_user",
+  "empirical_validation": false,
+  "fresh_installation": false,
+  "hosted_CI": false,
+  "aircraft_or_certification_qualification": false,
+  "required_remaining_development_actions": [
+    "guarded PR merge and final remote verification"
+  ]
+}

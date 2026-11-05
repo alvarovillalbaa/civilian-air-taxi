@@ -1,0 +1,36 @@
+{
+  "spec": "AE-02",
+  "repository": "alvarovillalbaa/civilian-air-taxi",
+  "visibility": "private",
+  "state": "verified_source_published; PR integration pending",
+  "transport": "GitHub connector; local Git transport DNS unavailable",
+  "source_commit_mapping": [
+    {
+      "local": "88f9f139faade979c9594c0a99c999aab0fbab92",
+      "remote": "4f3030ea9d1661a48431504b13205c6e8cd0fbb9",
+      "tree": "a724b208669ee15164da69c942a9fe0c971d8d32",
+      "message": "chore(ae02): record isolated concept workbench baseline"
+    },
+    {
+      "local": "0a5292ba69bb421d8bb7190da8ae23101abc31c9",
+      "remote": "8a86912bf7fdea9ec9b81795df2480dfc44fc5d4",
+      "tree": "aeeaae63ea271c8582d201cf2d98141e22949ceb",
+      "message": "research(ae02): retain pilot and preregister disjoint main sensitivity census"
+    },
+    {
+      "local": "b3edb75fe5d4ceb3afa3287cb4f295883dc9fba7",
+      "remote": "a40a9c39f764bde7da021ac1a6f83ffccc21b94f",
+      "tree": "3cebe14a64cfbfbecc0cb54791b8e76227f3ad53",
+      "message": "research(ae02): publish complete concept census and evidence-bounded dossier"
+    },
+    {
+      "local": "87eb599996ffc088a686e93813b26552d21a1813",
+      "remote": "57e1158ded1c5903745023204214aa6f616f61f6",
+      "tree": "685753383b8c87a687e803010fe911bdca9af164",
+      "message": "test(ae02): record independent accounting and isolated offline replay"
+    }
+  ],
+  "source_tree_identity": "PASS: each remote tree equals the corresponding original local tree; original local history preserved",
+  "human_review": "deferred_by_user",
+  "hosted_CI": false
+}

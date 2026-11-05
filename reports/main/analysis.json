@@ -1,0 +1,2980 @@
+{
+  "H1": [
+    {
+      "architecture": "lift-cruise",
+      "complete_pairs": 48,
+      "conclusion": "conditional reduction exceeds 5% in complete modeled pairs",
+      "effect": {
+        "interval": [
+          -0.4719331364611312,
+          -0.4438915980110149
+        ],
+        "mean": -0.4581272030973079,
+        "semantics": "95% world-cluster bootstrap of authored parameter samples; no empirical confidence claim",
+        "synthetic_worlds": 8
+      },
+      "route_m": 20000,
+      "scheduled_pairs": 48
+    },
+    {
+      "architecture": "lift-cruise",
+      "complete_pairs": 0,
+      "conclusion": "insufficient for preregistered 5% reduction",
+      "effect": {
+        "interval": null,
+        "mean": null,
+        "synthetic_worlds": 0
+      },
+      "route_m": 50000,
+      "scheduled_pairs": 48
+    },
+    {
+      "architecture": "lift-cruise",
+      "complete_pairs": 0,
+      "conclusion": "insufficient for preregistered 5% reduction",
+      "effect": {
+        "interval": null,
+        "mean": null,
+        "synthetic_worlds": 0
+      },
+      "route_m": 100000,
+      "scheduled_pairs": 48
+    },
+    {
+      "architecture": "tilt",
+      "complete_pairs": 48,
+      "conclusion": "conditional reduction exceeds 5% in complete modeled pairs",
+      "effect": {
+        "interval": [
+          -0.46015452422155834,
+          -0.4309172749285986
+        ],
+        "mean": -0.44572684356810965,
+        "semantics": "95% world-cluster bootstrap of authored parameter samples; no empirical confidence claim",
+        "synthetic_worlds": 8
+      },
+      "route_m": 20000,
+      "scheduled_pairs": 48
+    },
+    {
+      "architecture": "tilt",
+      "complete_pairs": 0,
+      "conclusion": "insufficient for preregistered 5% reduction",
+      "effect": {
+        "interval": null,
+        "mean": null,
+        "synthetic_worlds": 0
+      },
+      "route_m": 50000,
+      "scheduled_pairs": 48
+    },
+    {
+      "architecture": "tilt",
+      "complete_pairs": 0,
+      "conclusion": "insufficient for preregistered 5% reduction",
+      "effect": {
+        "interval": null,
+        "mean": null,
+        "synthetic_worlds": 0
+      },
+      "route_m": 100000,
+      "scheduled_pairs": 48
+    }
+  ],
+  "H2": {
+    "architecture_changed": 0,
+    "both_available": 48,
+    "conclusion": "no demonstrated architecture change; missing selections remain counted",
+    "missing_joint": 85,
+    "missing_sequential": 96,
+    "scheduled_missions": 144
+  },
+  "H3": {
+    "conclusion": "access provisions reduce nominal saving in this authored model; no empirical material inference",
+    "matched_contrasts": 10368,
+    "mean_benefit_lost_kg": 60.0,
+    "mean_saving_with_access_kg": 157.52971911567727,
+    "mean_saving_without_access_kg": 217.52971911567727
+  },
+  "ablations": [
+    {
+      "ablation": "full",
+      "architecture_counts": {
+        "lift-cruise": 50,
+        "tilt": 9
+      },
+      "conditional_energy_mean_Wh": 99050.68089578541,
+      "conditional_mass_mean_kg": 2614.959711832987,
+      "scheduled": 144,
+      "selected": 59,
+      "warning": "conditional means may have different feasible membership; not paired causal effects"
+    },
+    {
+      "ablation": "no-thermal",
+      "architecture_counts": {
+        "lift-cruise": 54,
+        "tilt": 13
+      },
+      "conditional_energy_mean_Wh": 98261.52753556025,
+      "conditional_mass_mean_kg": 2531.8784753338273,
+      "scheduled": 144,
+      "selected": 67,
+      "warning": "conditional means may have different feasible membership; not paired causal effects"
+    },
+    {
+      "ablation": "no-maintenance",
+      "architecture_counts": {
+        "lift-cruise": 54,
+        "tilt": 13
+      },
+      "conditional_energy_mean_Wh": 98275.5021522652,
+      "conditional_mass_mean_kg": 2535.218464812557,
+      "scheduled": 144,
+      "selected": 67,
+      "warning": "conditional means may have different feasible membership; not paired causal effects"
+    },
+    {
+      "ablation": "no-redundancy",
+      "architecture_counts": {
+        "lift-cruise": 51,
+        "tilt": 9
+      },
+      "conditional_energy_mean_Wh": 97421.45392813008,
+      "conditional_mass_mean_kg": 2568.562107052277,
+      "scheduled": 144,
+      "selected": 60,
+      "warning": "conditional means may have different feasible membership; not paired causal effects"
+    },
+    {
+      "ablation": "no-coupling",
+      "architecture_counts": {
+        "lift-cruise": 50,
+        "tilt": 9
+      },
+      "conditional_energy_mean_Wh": 99050.68089578541,
+      "conditional_mass_mean_kg": 2614.959711832987,
+      "scheduled": 144,
+      "selected": 59,
+      "warning": "conditional means may have different feasible membership; not paired causal effects"
+    }
+  ],
+  "architecture_pairs": [
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w1-r20000-p0-v4",
+      "relative_energy_change": -0.47073724085684976,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 1
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w1-r20000-p0-v4",
+      "relative_energy_change": -0.45932875554256913,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 1
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w1-r20000-p0-v8",
+      "relative_energy_change": -0.4802324447492222,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 1
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w1-r20000-p0-v8",
+      "relative_energy_change": -0.4712932263077375,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 1
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w1-r20000-p0-v12",
+      "relative_energy_change": -0.49067020144514384,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 1
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w1-r20000-p0-v12",
+      "relative_energy_change": -0.48444536461438414,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 1
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w1-r20000-p85-v4",
+      "relative_energy_change": -0.46965612104868015,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 1
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w1-r20000-p85-v4",
+      "relative_energy_change": -0.45821609920639106,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 1
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w1-r20000-p85-v8",
+      "relative_energy_change": -0.4791975460356954,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 1
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w1-r20000-p85-v8",
+      "relative_energy_change": -0.4702293819394354,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 1
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w1-r20000-p85-v12",
+      "relative_energy_change": -0.489686770779696,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 1
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w1-r20000-p85-v12",
+      "relative_energy_change": -0.48343600701604694,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 1
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w1-r50000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 1
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w1-r50000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 1
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w1-r50000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 1
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w1-r50000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 1
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w1-r50000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 1
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w1-r50000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 1
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w1-r50000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 1
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w1-r50000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 1
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w1-r50000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 1
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w1-r50000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 1
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w1-r50000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 1
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w1-r50000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 1
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w1-r100000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 1
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w1-r100000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 1
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w1-r100000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 1
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w1-r100000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 1
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w1-r100000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 1
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w1-r100000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 1
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w1-r100000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 1
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w1-r100000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 1
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w1-r100000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 1
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w1-r100000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 1
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w1-r100000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 1
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w1-r100000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 1
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w2-r20000-p0-v4",
+      "relative_energy_change": -0.4067779609037617,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 2
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w2-r20000-p0-v4",
+      "relative_energy_change": -0.3939948723313277,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 2
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w2-r20000-p0-v8",
+      "relative_energy_change": -0.41752150209288286,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 2
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w2-r20000-p0-v8",
+      "relative_energy_change": -0.4075096054940598,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 2
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w2-r20000-p0-v12",
+      "relative_energy_change": -0.42932612123201375,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 2
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w2-r20000-p0-v12",
+      "relative_energy_change": -0.4223591113454992,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 2
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w2-r20000-p85-v4",
+      "relative_energy_change": -0.40508597007985614,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 2
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w2-r20000-p85-v4",
+      "relative_energy_change": -0.39225836708302964,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 2
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w2-r20000-p85-v8",
+      "relative_energy_change": -0.4158893360584771,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 2
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w2-r20000-p85-v8",
+      "relative_energy_change": -0.40583802679026426,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 2
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w2-r20000-p85-v12",
+      "relative_energy_change": -0.5807627995962359,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 2
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w2-r20000-p85-v12",
+      "relative_energy_change": -0.575633973392444,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 2
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w2-r50000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 2
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w2-r50000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 2
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w2-r50000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 2
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w2-r50000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 2
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w2-r50000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 2
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w2-r50000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 2
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w2-r50000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 2
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w2-r50000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 2
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w2-r50000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 2
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w2-r50000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 2
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w2-r50000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 2
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w2-r50000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 2
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w2-r100000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 2
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w2-r100000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 2
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w2-r100000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 2
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w2-r100000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 2
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w2-r100000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 2
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w2-r100000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 2
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w2-r100000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 2
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w2-r100000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 2
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w2-r100000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 2
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w2-r100000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 2
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w2-r100000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 2
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w2-r100000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 2
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w3-r20000-p0-v4",
+      "relative_energy_change": -0.4697338619052267,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 3
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w3-r20000-p0-v4",
+      "relative_energy_change": -0.45829618151164997,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 3
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w3-r20000-p0-v8",
+      "relative_energy_change": -0.4792719389233333,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 3
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w3-r20000-p0-v8",
+      "relative_energy_change": -0.470305930788093,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 3
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w3-r20000-p0-v12",
+      "relative_energy_change": -0.48975743559473683,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 3
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w3-r20000-p0-v12",
+      "relative_energy_change": -0.48350861156153147,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 3
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w3-r20000-p85-v4",
+      "relative_energy_change": -0.468681762794681,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 3
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w3-r20000-p85-v4",
+      "relative_energy_change": -0.43206187204856616,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 3
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w3-r20000-p85-v8",
+      "relative_energy_change": -0.4782654788562517,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 3
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w3-r20000-p85-v8",
+      "relative_energy_change": -0.444807169978217,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 3
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w3-r20000-p85-v12",
+      "relative_energy_change": -0.48880179669971446,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 3
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w3-r20000-p85-v12",
+      "relative_energy_change": -0.45881932446335516,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 3
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w3-r50000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 3
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w3-r50000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 3
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w3-r50000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 3
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w3-r50000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 3
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w3-r50000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 3
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w3-r50000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 3
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w3-r50000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 3
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w3-r50000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 3
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w3-r50000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 3
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w3-r50000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 3
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w3-r50000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 3
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w3-r50000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 3
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w3-r100000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 3
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w3-r100000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 3
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w3-r100000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 3
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w3-r100000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 3
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w3-r100000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 3
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w3-r100000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 3
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w3-r100000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 3
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w3-r100000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 3
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w3-r100000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 3
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w3-r100000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 3
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w3-r100000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 3
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w3-r100000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 3
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w4-r20000-p0-v4",
+      "relative_energy_change": -0.46991440558865627,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 4
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w4-r20000-p0-v4",
+      "relative_energy_change": -0.4584821183228883,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 4
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w4-r20000-p0-v8",
+      "relative_energy_change": -0.41540947720552224,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 4
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w4-r20000-p0-v8",
+      "relative_energy_change": -0.40534610267476123,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 4
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w4-r20000-p0-v12",
+      "relative_energy_change": -0.4273003390020894,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 4
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w4-r20000-p0-v12",
+      "relative_energy_change": -0.4202893668234078,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 4
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w4-r20000-p85-v4",
+      "relative_energy_change": -0.468857088724945,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 4
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w4-r20000-p85-v4",
+      "relative_energy_change": -0.4322059432827289,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 4
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w4-r20000-p85-v8",
+      "relative_energy_change": -0.4138293411137616,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 4
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w4-r20000-p85-v8",
+      "relative_energy_change": -0.37619209838736756,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 4
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w4-r20000-p85-v12",
+      "relative_energy_change": -0.4257856170969896,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 4
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w4-r20000-p85-v12",
+      "relative_energy_change": -0.392062565172166,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 4
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w4-r50000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 4
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w4-r50000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 4
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w4-r50000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 4
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w4-r50000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 4
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w4-r50000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 4
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w4-r50000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 4
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w4-r50000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 4
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w4-r50000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 4
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w4-r50000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 4
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w4-r50000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 4
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w4-r50000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 4
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w4-r50000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 4
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w4-r100000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 4
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w4-r100000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 4
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w4-r100000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 4
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w4-r100000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 4
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w4-r100000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 4
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w4-r100000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 4
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w4-r100000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 4
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w4-r100000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 4
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w4-r100000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 4
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w4-r100000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 4
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w4-r100000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 4
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w4-r100000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 4
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w5-r20000-p0-v4",
+      "relative_energy_change": -0.47067675788527275,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 5
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w5-r20000-p0-v4",
+      "relative_energy_change": -0.45926656582973857,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 5
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w5-r20000-p0-v8",
+      "relative_energy_change": -0.4801745286293323,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 5
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w5-r20000-p0-v8",
+      "relative_energy_change": -0.47123374902992377,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 5
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w5-r20000-p0-v12",
+      "relative_energy_change": -0.49061514352502344,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 5
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w5-r20000-p0-v12",
+      "relative_energy_change": -0.48438891507322546,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 5
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w5-r20000-p85-v4",
+      "relative_energy_change": -0.46959738900941306,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 5
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w5-r20000-p85-v4",
+      "relative_energy_change": -0.4581555905360766,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 5
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w5-r20000-p85-v8",
+      "relative_energy_change": -0.47914134587759005,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 5
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w5-r20000-p85-v8",
+      "relative_energy_change": -0.47017154519824644,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 5
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w5-r20000-p85-v12",
+      "relative_energy_change": -0.4268468008424957,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 5
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w5-r20000-p85-v12",
+      "relative_energy_change": -0.41982539777431427,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 5
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w5-r50000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 5
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w5-r50000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 5
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w5-r50000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 5
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w5-r50000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 5
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w5-r50000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 5
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w5-r50000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 5
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w5-r50000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 5
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w5-r50000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 5
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w5-r50000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 5
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w5-r50000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 5
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w5-r50000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 5
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w5-r50000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 5
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w5-r100000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 5
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w5-r100000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 5
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w5-r100000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 5
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w5-r100000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 5
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w5-r100000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 5
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w5-r100000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 5
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w5-r100000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 5
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w5-r100000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 5
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w5-r100000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 5
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w5-r100000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 5
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w5-r100000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 5
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w5-r100000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 5
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w6-r20000-p0-v4",
+      "relative_energy_change": -0.4709499649976917,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 6
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w6-r20000-p0-v4",
+      "relative_energy_change": -0.45954742925001346,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 6
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w6-r20000-p0-v8",
+      "relative_energy_change": -0.4169504203414195,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 6
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w6-r20000-p0-v8",
+      "relative_energy_change": -0.4069250160892711,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 6
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w6-r20000-p0-v12",
+      "relative_energy_change": -0.42877822800624454,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 6
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w6-r20000-p0-v12",
+      "relative_energy_change": -0.4217997453351705,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 6
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w6-r20000-p85-v4",
+      "relative_energy_change": -0.4698626853708908,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 6
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w6-r20000-p85-v4",
+      "relative_energy_change": -0.4584288594933421,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 6
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w6-r20000-p85-v8",
+      "relative_energy_change": -0.41533234481949455,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 6
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w6-r20000-p85-v8",
+      "relative_energy_change": -0.40526701033494583,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 6
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w6-r20000-p85-v12",
+      "relative_energy_change": -0.42722638172212113,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 6
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w6-r20000-p85-v12",
+      "relative_energy_change": -0.42021372354633046,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 6
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w6-r50000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 6
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w6-r50000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 6
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w6-r50000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 6
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w6-r50000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 6
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w6-r50000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 6
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w6-r50000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 6
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w6-r50000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 6
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w6-r50000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 6
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w6-r50000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 6
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w6-r50000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 6
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w6-r50000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 6
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w6-r50000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 6
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w6-r100000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 6
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w6-r100000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 6
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w6-r100000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 6
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w6-r100000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 6
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w6-r100000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 6
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w6-r100000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 6
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w6-r100000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 6
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w6-r100000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 6
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w6-r100000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 6
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w6-r100000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 6
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w6-r100000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 6
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w6-r100000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 6
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w7-r20000-p0-v4",
+      "relative_energy_change": -0.4711542560805291,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 7
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w7-r20000-p0-v4",
+      "relative_energy_change": -0.4597573565817098,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 7
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w7-r20000-p0-v8",
+      "relative_energy_change": -0.48063182203475596,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 7
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w7-r20000-p0-v8",
+      "relative_energy_change": -0.47170318363206487,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 7
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w7-r20000-p0-v12",
+      "relative_energy_change": -0.49104993893673365,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 7
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w7-r20000-p0-v12",
+      "relative_energy_change": -0.48483451115882314,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 7
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w7-r20000-p85-v4",
+      "relative_energy_change": -0.4700610584332602,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 7
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w7-r20000-p85-v4",
+      "relative_energy_change": -0.45863310629561704,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 7
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w7-r20000-p85-v8",
+      "relative_energy_change": -0.4795850862026555,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 7
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w7-r20000-p85-v8",
+      "relative_energy_change": -0.4706280242417984,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 7
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w7-r20000-p85-v12",
+      "relative_energy_change": -0.4900549386563383,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 7
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w7-r20000-p85-v12",
+      "relative_energy_change": -0.48381414928588007,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 7
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w7-r50000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 7
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w7-r50000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 7
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w7-r50000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 7
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w7-r50000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 7
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w7-r50000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 7
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w7-r50000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 7
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w7-r50000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 7
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w7-r50000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 7
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w7-r50000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 7
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w7-r50000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 7
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w7-r50000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 7
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w7-r50000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 7
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w7-r100000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 7
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w7-r100000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 7
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w7-r100000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 7
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w7-r100000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 7
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w7-r100000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 7
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w7-r100000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 7
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w7-r100000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 7
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w7-r100000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 7
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w7-r100000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 7
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w7-r100000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 7
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w7-r100000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 7
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w7-r100000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 7
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w8-r20000-p0-v4",
+      "relative_energy_change": -0.47110083450018825,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 8
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w8-r20000-p0-v4",
+      "relative_energy_change": -0.4597024684276837,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 8
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w8-r20000-p0-v8",
+      "relative_energy_change": -0.41717438163747766,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 8
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w8-r20000-p0-v8",
+      "relative_energy_change": -0.4071543105935249,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 8
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w8-r20000-p0-v12",
+      "relative_energy_change": -0.428993084028757,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 8
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w8-r20000-p0-v12",
+      "relative_energy_change": -0.4220191367842683,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 8
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w8-r20000-p85-v4",
+      "relative_energy_change": -0.4700091846269685,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 8
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w8-r20000-p85-v4",
+      "relative_energy_change": -0.4585797037311229,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 8
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w8-r20000-p85-v8",
+      "relative_energy_change": -0.4155507821629303,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 8
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w8-r20000-p85-v8",
+      "relative_energy_change": -0.4054909833997552,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 8
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w8-r20000-p85-v12",
+      "relative_energy_change": -0.42743583195877166,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 8
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w8-r20000-p85-v12",
+      "relative_energy_change": -0.42042793356849595,
+      "route_m": 20000,
+      "status": "paired",
+      "world_id": 8
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w8-r50000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 8
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w8-r50000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 8
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w8-r50000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 8
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w8-r50000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 8
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w8-r50000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 8
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w8-r50000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 8
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w8-r50000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 8
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w8-r50000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 8
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w8-r50000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 8
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w8-r50000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 8
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w8-r50000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 8
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w8-r50000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 50000,
+      "status": "no_common_modeled_pass",
+      "world_id": 8
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w8-r100000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 8
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w8-r100000-p0-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 8
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w8-r100000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 8
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w8-r100000-p0-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 8
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w8-r100000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 8
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w8-r100000-p0-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 8
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w8-r100000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 8
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w8-r100000-p85-v4",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 8
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w8-r100000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 8
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w8-r100000-p85-v8",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 8
+    },
+    {
+      "architecture": "lift-cruise",
+      "mission_id": "w8-r100000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 8
+    },
+    {
+      "architecture": "tilt",
+      "mission_id": "w8-r100000-p85-v12",
+      "relative_energy_change": null,
+      "route_m": 100000,
+      "status": "no_common_modeled_pass",
+      "world_id": 8
+    }
+  ],
+  "candidate_evaluations": 103680,
+  "candidate_statuses": {
+    "fail": 95679,
+    "pass": 8001
+  },
+  "globally_feasible_aircraft": 0,
+  "outcome_statuses": {
+    "fail": 1384,
+    "pass": 866,
+    "unattempted": 4563,
+    "unsupported": 675
+  },
+  "outcomes_by_case": [
+    {
+      "arm": "mass",
+      "case": "adverse-wind",
+      "counts": {
+        "unattempted": 85,
+        "unsupported": 59
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "mass",
+      "case": "combined-corner",
+      "counts": {
+        "fail": 59,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "mass",
+      "case": "cooling-limited",
+      "counts": {
+        "fail": 59,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "mass",
+      "case": "degraded-pack",
+      "counts": {
+        "fail": 47,
+        "pass": 12,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "mass",
+      "case": "heavy-payload",
+      "counts": {
+        "fail": 35,
+        "pass": 24,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "mass",
+      "case": "high-transition",
+      "counts": {
+        "fail": 59,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "mass",
+      "case": "long-reserve",
+      "counts": {
+        "fail": 33,
+        "pass": 26,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "mass",
+      "case": "lost-channel",
+      "counts": {
+        "unattempted": 85,
+        "unsupported": 59
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "mass",
+      "case": "low-pack-energy",
+      "counts": {
+        "fail": 59,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "mass",
+      "case": "low-power-density",
+      "counts": {
+        "fail": 17,
+        "pass": 42,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "mass",
+      "case": "nominal",
+      "counts": {
+        "pass": 59,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "mass",
+      "case": "shifted-CG",
+      "counts": {
+        "unattempted": 85,
+        "unsupported": 59
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "mass",
+      "case": "weak-allowable",
+      "counts": {
+        "fail": 9,
+        "pass": 50,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "energy",
+      "case": "adverse-wind",
+      "counts": {
+        "unattempted": 85,
+        "unsupported": 59
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "energy",
+      "case": "combined-corner",
+      "counts": {
+        "fail": 59,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "energy",
+      "case": "cooling-limited",
+      "counts": {
+        "fail": 59,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "energy",
+      "case": "degraded-pack",
+      "counts": {
+        "fail": 36,
+        "pass": 23,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "energy",
+      "case": "heavy-payload",
+      "counts": {
+        "fail": 7,
+        "pass": 52,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "energy",
+      "case": "high-transition",
+      "counts": {
+        "fail": 59,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "energy",
+      "case": "long-reserve",
+      "counts": {
+        "fail": 15,
+        "pass": 44,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "energy",
+      "case": "lost-channel",
+      "counts": {
+        "unattempted": 85,
+        "unsupported": 59
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "energy",
+      "case": "low-pack-energy",
+      "counts": {
+        "fail": 49,
+        "pass": 10,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "energy",
+      "case": "low-power-density",
+      "counts": {
+        "fail": 7,
+        "pass": 52,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "energy",
+      "case": "nominal",
+      "counts": {
+        "pass": 59,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "energy",
+      "case": "shifted-CG",
+      "counts": {
+        "unattempted": 85,
+        "unsupported": 59
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "energy",
+      "case": "weak-allowable",
+      "counts": {
+        "fail": 59,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "joint",
+      "case": "adverse-wind",
+      "counts": {
+        "unattempted": 85,
+        "unsupported": 59
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "joint",
+      "case": "combined-corner",
+      "counts": {
+        "fail": 59,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "joint",
+      "case": "cooling-limited",
+      "counts": {
+        "fail": 59,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "joint",
+      "case": "degraded-pack",
+      "counts": {
+        "fail": 47,
+        "pass": 12,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "joint",
+      "case": "heavy-payload",
+      "counts": {
+        "fail": 35,
+        "pass": 24,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "joint",
+      "case": "high-transition",
+      "counts": {
+        "fail": 59,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "joint",
+      "case": "long-reserve",
+      "counts": {
+        "fail": 33,
+        "pass": 26,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "joint",
+      "case": "lost-channel",
+      "counts": {
+        "unattempted": 85,
+        "unsupported": 59
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "joint",
+      "case": "low-pack-energy",
+      "counts": {
+        "fail": 59,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "joint",
+      "case": "low-power-density",
+      "counts": {
+        "fail": 17,
+        "pass": 42,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "joint",
+      "case": "nominal",
+      "counts": {
+        "pass": 59,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "joint",
+      "case": "shifted-CG",
+      "counts": {
+        "unattempted": 85,
+        "unsupported": 59
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "joint",
+      "case": "weak-allowable",
+      "counts": {
+        "fail": 9,
+        "pass": 50,
+        "unattempted": 85
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "sequential",
+      "case": "adverse-wind",
+      "counts": {
+        "unattempted": 96,
+        "unsupported": 48
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "sequential",
+      "case": "combined-corner",
+      "counts": {
+        "fail": 48,
+        "unattempted": 96
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "sequential",
+      "case": "cooling-limited",
+      "counts": {
+        "fail": 48,
+        "unattempted": 96
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "sequential",
+      "case": "degraded-pack",
+      "counts": {
+        "fail": 36,
+        "pass": 12,
+        "unattempted": 96
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "sequential",
+      "case": "heavy-payload",
+      "counts": {
+        "fail": 24,
+        "pass": 24,
+        "unattempted": 96
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "sequential",
+      "case": "high-transition",
+      "counts": {
+        "fail": 48,
+        "unattempted": 96
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "sequential",
+      "case": "long-reserve",
+      "counts": {
+        "fail": 22,
+        "pass": 26,
+        "unattempted": 96
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "sequential",
+      "case": "lost-channel",
+      "counts": {
+        "unattempted": 96,
+        "unsupported": 48
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "sequential",
+      "case": "low-pack-energy",
+      "counts": {
+        "fail": 48,
+        "unattempted": 96
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "sequential",
+      "case": "low-power-density",
+      "counts": {
+        "fail": 6,
+        "pass": 42,
+        "unattempted": 96
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "sequential",
+      "case": "nominal",
+      "counts": {
+        "pass": 48,
+        "unattempted": 96
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "sequential",
+      "case": "shifted-CG",
+      "counts": {
+        "unattempted": 96,
+        "unsupported": 48
+      },
+      "scheduled": 144
+    },
+    {
+      "arm": "sequential",
+      "case": "weak-allowable",
+      "counts": {
+        "pass": 48,
+        "unattempted": 96
+      },
+      "scheduled": 144
+    }
+  ],
+  "physical_evidence": false,
+  "robust_screen_counts": {
+    "energy": 0,
+    "joint": 0,
+    "mass": 0,
+    "sequential": 0
+  },
+  "scheduled_missions": 144,
+  "scheduled_outcomes": 7488,
+  "schema": "ae02-analysis-v1",
+  "stage": "main",
+  "synthetic_worlds": 8
+}

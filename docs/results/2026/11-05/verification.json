@@ -1,0 +1,44 @@
+{
+  "FND01_validator_revision": "0060f9af3a4158136b546f2b8ca195c49182d498",
+  "checks": {
+    "FND01_envelopes": 12,
+    "FND01_linked_bundle": "PASS",
+    "SVG_XML": "PASS",
+    "copied_ZIP_sources": "byte-identical",
+    "gitless_network_disabled_second_interpreter": "PASS",
+    "main": {
+      "candidate_evaluations": 103680,
+      "disjoint_groups_and_weather": true,
+      "frontier_audit": "PASS",
+      "independent_accounting": "PASS",
+      "maximum_normalized_decimal_residual": 3.684687927421312e-16,
+      "scheduled_outcomes": 7488,
+      "stage": "main",
+      "unsupported_region_audit": "PASS"
+    },
+    "pilot": {
+      "candidate_evaluations": 4320,
+      "disjoint_groups_and_weather": true,
+      "frontier_audit": "PASS",
+      "independent_accounting": "PASS",
+      "maximum_normalized_decimal_residual": 3.123064568650786e-16,
+      "scheduled_outcomes": 312,
+      "stage": "pilot",
+      "unsupported_region_audit": "PASS"
+    },
+    "source_export_sha256": "6bf26a92dd6a118b30c7c3251b3e0b10de036ca8c64b69f0e9fa6834f94dafd5",
+    "tamper_rejections": 3,
+    "unit_tests": 18
+  },
+  "limits": [
+    "fresh installation unverified",
+    "hosted CI unverified",
+    "human scientific review deferred by user",
+    "hypothetical model only",
+    "no physical or certification qualification"
+  ],
+  "protocol_scope": "R1-R6 and T1-T5 complete for declared computational workbench; see acceptance map",
+  "publication": "pending exact-tree publication and guarded merge",
+  "source_revision": "b3edb75fe5d4ceb3afa3287cb4f295883dc9fba7",
+  "spec": "AE-02"
+}
