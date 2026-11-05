@@ -1,0 +1,39 @@
+{
+  "analysis_artifact": {
+    "artifact_id": "ae02-analysis",
+    "hash_scope": "payload",
+    "locator": "reports/main/analysis.json",
+    "sha256": "0a8489b8731e53469b25ec8963edd1251bb9db0129ab3fdfdbd946aa8b6a33f6"
+  },
+  "arm_id": "sequential",
+  "attempted_count": 48,
+  "estimate": {
+    "method": "All-scheduled nominal modeled pass fraction; no flight feasibility implication",
+    "status": "reported",
+    "unit": "1",
+    "value": 0.3333333333333333
+  },
+  "evidence_class": "synthetic_fixture",
+  "experiment_id": "ae02-main-v1",
+  "failed_count": 0,
+  "failures": [],
+  "independent_unit_count": 8,
+  "limitations": [
+    "Hypothetical concept sensitivity only; no measured aircraft or material allowables.",
+    "Unknown transition, fatigue, faulted flight and certification prevent global feasibility.",
+    "No physical operation, passenger demonstration or lifecycle environmental comparison."
+  ],
+  "metric_id": "modeled-pass-fraction",
+  "project_id": "AE-02",
+  "result_id": "ae02-sequential",
+  "scheduled_count": 144,
+  "schema_version": "0.1.0",
+  "unattempted_count": 96,
+  "unattempted_reasons": [
+    {
+      "count": 96,
+      "reason": "no_modeled_pass_design"
+    }
+  ],
+  "valid_count": 48
+}
