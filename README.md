@@ -1,5 +1,9 @@
 # Civilian air-taxi concept workbench
 
+<!-- project-family:start -->
+> **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Aerospace
+<!-- project-family:end -->
+
 Last updated: 2026-11-05
 
 AE-02 is an offline concept-comparison SDK for three hypothetical eVTOL
