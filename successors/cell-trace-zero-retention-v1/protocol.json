@@ -1,0 +1,7 @@
+{
+  "study": "ae02/cell-trace-zero-retention/1.0.0",
+  "mission_verification_sha256": "4fa7815b3aac6fbe94c41f607a4c89674e208ebb8ab8e73682615a403f3d71f0",
+  "tail_start_s": 900,
+  "expected_cases": 193,
+  "expected_paths": 1206
+}

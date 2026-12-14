@@ -1,0 +1,11 @@
+{
+  "study": "ae02/cell-trace-mission-2c/1.0.0",
+  "previous_consumer_receipt_sha256": "8c13ab031394c67a9a356b436b3bb8c7207a907e142292347161cb6c628c913e",
+  "producer_2c_receipt_sha256": "4079ebe9e2953b8756b3cd6b9601e8365b3a4f6a50cc419f8608fa20cec3b39f",
+  "producer_thermal_receipt_sha256": "6a69af76b02c7772860d0f1fd062f926e1891344d8da32c581ab1432c525156a",
+  "surface_rise_allowance_K": "5",
+  "independent_surface_sensor_halfwidth_K": "0.25",
+  "cohort": "Keep all 253 inherited primary compliance windows, 69 missions, two chamber labels, three commercial models and 18 archived specimens. Admit 36 extra traces at the measured 2C label. Preserve the source owner and producer-controlled trace identifiers. Replay every archived electrical choice before adding 2C.",
+  "comparison": "For both clock arms and all model and chamber cases, bound the largest supported power fraction on the frozen continuous mass domain under the original electrical requirements and the separate 5 K surface-rise sensitivity. Retain single-specimen and all-six comparators, the rate choices, eligible counts, full-demand certificates and exclusions.",
+  "thermal": "At the adverse corner use -25 mV and +0.5 K relative surface shift at every sample after the opening. At the favorable corner use +25 mV and -0.5 K. The opening rise is zero because its error cancels in comparison to itself. Interpolate each channel linearly and stop at the first at-or-beyond surface allowance. These two corners cover the inherited independent reading error box by monotonicity. Stay within the record, no steady transfer or core-temperature model."
+}

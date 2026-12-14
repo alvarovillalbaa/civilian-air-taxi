@@ -1,0 +1,88 @@
+{
+  "scope": "Local source comparison. No assertion of physical validation or a complete independent historical replay.",
+  "remote_base": "f1a526d2d83b5c6b1fbfabd9341953871ba5090b",
+  "local_parent": "48e7fbd01370c4b0af3c45c50f07110d75351243",
+  "review": "Retain authored methods, protocols and evidence. External source bodies require documented reuse. Exclude machine-specific content. Keep failed attempts. Original frozen receipts remain at their historical paths.",
+  "omissions": {
+    "docs/results/2026/11-18/continuous-pack-first-phases.json": {
+      "sha256": "9276b54c82f3f3352ed9fa25b7376b2cae10b210d93a86016583a9af2373dbfe",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-pack-native-baseline.json": {
+      "sha256": "91ba54b4472505def559cd40d6f639d1ab39eda1e26ade075e2982c02a76384a",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-pack-native-final.json": {
+      "sha256": "f080e230502bf66753f1e018950c7e5b428bd906652f12c7492190f24a85dd23",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-pack-replay-python312.json": {
+      "sha256": "30c51f7c6692239721bc04a69a215c749cb3ec81f66a38495190ebcd4fb43372",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-18/continuous-pack-verification.json": {
+      "sha256": "adad093959a89ed1627490ee0a20e55da897dc7e837f256160214f8baefb2f5e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/pack-load-development-controls.json": {
+      "sha256": "add47b7afabff00d3dc6111080b639412327fa76445afb73ed78f8411c8729ab",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/pack-load-first-phases.json": {
+      "sha256": "b28f00af0256b7015298be1bb720ace298a711c95bc82d536c786c6663d0454e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/pack-load-native-baseline.json": {
+      "sha256": "e2d7121b5b1772b84cb24b1f2e7522a18e41730429eb4a2a40b6a62ee2f73b15",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/pack-load-replay-python311.json": {
+      "sha256": "8b0fd9da284caef12a80f78ddb1dfe1bd93eb0404008064fe3aa48be1ccb0e06",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/pack-load-replay-python312.json": {
+      "sha256": "759f6d234184fe584c4469c3db64f0b0c8a367f8b28f2e5e6c22a34c0f76a83e",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-19/pack-load-runtime-readbacks.json": {
+      "sha256": "0b818d3e1eb4b6e47014642f385339c0e7f68010b7e21468e85afa8e5b91fbbb",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/pack-loss-development.json": {
+      "sha256": "69f361bd1005e5291a5d268e8f3d3e8de1d5d965f416b3a5f3ba0eea400f5291",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/pack-loss-exact-readback.json": {
+      "sha256": "d6e17fd50dfd1904cca1272e2398e9cd24f61e10b102a5f29a505cd8c3e00b23",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/pack-loss-first.json": {
+      "sha256": "e1380c9648b096ea751074a61d55b80de183f24270da02b83bded82914dcbd61",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/pack-loss-native.json": {
+      "sha256": "a875ed43e80fb1ac5f21d3fea7097232eab623a2acd085c81135b5c1dfbe75d6",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/pack-loss-python311.json": {
+      "sha256": "db58652289bf3e9f8ac6e7ef8683c877a5dbfb63483ef167687c5c752ea68b4d",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/pack-loss-python312.json": {
+      "sha256": "c3ab52005b1be8798ec93b2001136f3bab7dd9340b22671d768d9c2970382d54",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/pack-loss-readbacks.json": {
+      "sha256": "b1a127f2485f1ce0947f3ec896a6c7c81d1b92be6adc8c0978ddffce7269bafd",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/pack-loss-supporting.json": {
+      "sha256": "8af45ef68d6804c4b89fa6c5dec3e5227e36d6f19569cde3979aa41cf4d79445",
+      "reason": "host or secret pattern"
+    },
+    "docs/results/2026/11-21/pack-loss-verification.json": {
+      "sha256": "31917764db4f1004c9992a20c123068f9fc55e7a1ad4e9e93d55f22d3921bc93",
+      "reason": "host or secret pattern"
+    }
+  }
+}

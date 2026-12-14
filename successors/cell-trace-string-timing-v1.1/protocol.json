@@ -1,0 +1,9 @@
+{
+  "study": "ae02/cell-trace-string-timing/1.1.0",
+  "parent_timing_freeze_sha256": "6a39b2882940d31bde6ebf706e8631900d78725fbf493b722575f796dac737b5",
+  "parent_timing_study_sha256": "522c3ff74be4d90aba224c25a6eeb14840d0f73ac65a5ab0a347b365ebcd3633",
+  "cases": 18,
+  "integration_step_s": 1,
+  "event_ticks_per_second": 10,
+  "flow_units_per_SI": 1000
+}

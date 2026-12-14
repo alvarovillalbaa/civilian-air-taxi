@@ -1,0 +1,10 @@
+{
+  "study": "ae02/cell-trace-event-mission/1.0.0",
+  "early_window_verification_sha256": "6d8c6cbf2778edafa0e7b0b817ddd26d601ed450ac1c76bc0ab638df047a31bc",
+  "late_window_checkpoints_s": [300,600,900],
+  "retained_percent": [0,25,50,75,80,85,90,95,100],
+  "target_retention_width": "1/2000",
+  "maximum_depth_per_cell": 12,
+  "expected_cases": 193,
+  "expected_paths": 1206
+}

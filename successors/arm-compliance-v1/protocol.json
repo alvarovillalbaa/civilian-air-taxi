@@ -1,0 +1,27 @@
+{
+  "study": "ae02/arm-compliance/1.0.0",
+  "question": "Which existing electrical and thermal battery mass windows survive the addition of transverse shear and root rotation under the original static deflection limit?",
+  "registration": "All baseline models and classifications are exposed. Freeze extension, parameter grid, primary arm, classifications and independent reconstruction before running any new intersection.",
+  "parent_receipt_sha256": "31917764db4f1004c9992a20c123068f9fc55e7a1ad4e9e93d55f22d3921bc93",
+  "source_files_sha256": {
+    "successors/continuous-pack-loss-v1/results/study.json": "a9d7e1bdb8a631b01bd396ae4bca45b0dffe624f47d25e9c115aab09a5cf43e7",
+    "successors/continuous-pack-loss-v1/results/audit.json": "fb4e2881bdb945be8f1f8bdec2357ad5586279642d42b28fe56d69204b3de805",
+    "successors/continuous-pack-loss-v1/profiles.json": "c37ec3d64e62ef7d3e50088ea4095655559c961e06dcd558a41ed8c968f5091c",
+    "successors/continuous-pack-v1/results/study.json": "8a5efb56e2f9d0f175126f4bf44c014bda303ee9e32308d6b92a4dba4ccd2a09",
+    "architectures/catalog.json": "a6ee2f72116f71a4d9f44dc32a4a63671a49e004d35d72b258cd9929264d29b1",
+    "missions/main.json": "ff8dc95c2be688f87384583de49f2ebaf2c01b6c06abdd3badd0a7a45f1af0e2"
+  },
+  "shear_ratio_kappaG_over_E": [null, "1/4", "1/10", "1/20"],
+  "root_ratio_KthetaL_over_EI": [null, "12", "6", "3"],
+  "primary_shear_ratio": "1/10",
+  "primary_root_ratio": "12",
+  "outer_diameter_m": "0.24",
+  "gravity_m_s2": "9.80665",
+  "inputs": "All 261 INTERVAL_CERTIFIED windows from the 5652-role coupled loss study. Preserve the other 5391 exclusions by monotonicity. The 5028 already excluded or unresolved native rows retain their historical status. Take each gross-mass bound from exact dyadic s^2 and the dry mass from the frozen binary64 hex. Read the original deflection slope b [m/kg] and limit d [m] from the matched native cap, then set L_eff=20*d and Mflex=d/b. Use declared decimal diameter and wall to evaluate I/A. Keep every original strength and other limit through the parent interval.",
+  "extension": "Let q=kappa*G/E and j=Ktheta*L/(E*I). Under the linear static tip-force model, shear/flexural deflection = 3*(Do^2+Di^2)/(16*L_eff^2*q) and root/flexural deflection = 3/j. A null ratio means unbounded stiffness in that mechanism. Nonnegative additional compliance f is their sum. The same tip limit admits gross mass M<=Mflex/(1+f), and battery mass m<=Mflex/(1+f)-dry. This is an exact continuation of the archived coefficients for the added assumptions.",
+  "classification": "Intersect each parent inner and outer mass interval with m<=cap, including equality. BASELINE is exact identity because the native source already enforces the same flexural bound. PRESERVED admits the entire parent outer interval. TRUNCATED certifies a nonempty intersection and removal of a positive part of the parent inner interval. NONEMPTY_EFFECT_UNRESOLVED certifies a nonempty interval but the effect near the outer right endpoint is uncertain. EXCLUDED certifies that the cap lies strictly below the outer lower endpoint. EXISTENCE_UNRESOLVED retains an outer intersection without an inner witness. Point intersections stay identified by coincident endpoints.",
+  "primary": "At q=0.1 and j=12, count retained and excluded conditions, identifiable truncations, unresolveds and surviving original mission IDs. Compare with isolated shear and isolated root at the same ratios. Record loss of guaranteed inner width and the full/any-mass added-compliance thresholds as intervals using parent inner and outer endpoints.",
+  "audit": "Reconstruct the native flexural coefficients independently from mission load, circular section and ring geometry using Decimal. Verify the native precision tolerance and independently recompute rational structural caps from static deflection inequality, endpoint membership, interval classes, threshold brackets, and all grid aggregates.",
+  "native_geometry_relative_tolerance": "2e-12",
+  "limits": "Civilian concept screening with unchanged installed mass and idealized linear elastic members. No measured shear or joint stiffness, stiffness-mass tradeoff, anisotropic layup, dynamics, aeroelasticity, fault handling, physical flight assessment or regulatory claim."
+}

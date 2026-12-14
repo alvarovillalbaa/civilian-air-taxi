@@ -1,0 +1,102 @@
+{
+  "status": "PASS",
+  "study": "ae02/cell-trace-partial-order/1.0.0",
+  "date": "2026-11-28",
+  "checkout_head": "48e7fbd01370c4b0af3c45c50f07110d75351243",
+  "freeze_sha256": "3cefeb67f251947061aced02bad2d7158edc4fe191790ca5340c88f4b1f2bd6e",
+  "study_sha256": "4f65c912ecdc6a2722a893286cba9dcecf43f81cec5e5d186bd3583541b9a411",
+  "source": {
+    "stanford_doi": "10.17632/kxsbr4x3j2.2",
+    "model": "LG M50",
+    "cutoff_V": [
+      3,
+      3.1,
+      3.2
+    ],
+    "ambient_C": [
+      5,
+      25
+    ],
+    "earlier_discharge_s": [
+      0,
+      300
+    ],
+    "matched_traces": 36,
+    "structural_windows": 253
+  },
+  "primary": {
+    "cutoff_3V_25C_no_prior_best_cell_maximum_bp": {
+      "every_order": [
+        7300,
+        7301
+      ],
+      "reserve_last": [
+        7913,
+        7914
+      ],
+      "launch_first": [
+        8388,
+        8389
+      ],
+      "both": [
+        8388,
+        8389
+      ],
+      "listed": [
+        8464,
+        8465
+      ]
+    },
+    "cutoff_3V_25C_no_prior_both_strict_gains_over_arbitrary": 253,
+    "cutoff_3V_25C_no_prior_both_same_bracket_as_listed": 204,
+    "cutoff_3V_25C_no_prior_both_strict_gap_to_listed": 49,
+    "cutoff_3_2V_25C_no_prior_both_same_bracket_as_listed": 253,
+    "cutoff_3_2V_5C_300s_all_six_supported_windows": 0,
+    "active_hold_roster": {
+      "five": 187,
+      "six": 66
+    },
+    "permitted_orders_with_both": {
+      "five": 2,
+      "six": 4
+    }
+  },
+  "checks": {
+    "owner_unit_tests_passed": 18,
+    "workspace_unit_tests_passed": 23,
+    "focused_tests_per_interpreter": 2,
+    "native_verification": {
+      "candidate_evaluations": 103680,
+      "scheduled_outcomes": 7488,
+      "independent_accounting": "PASS"
+    },
+    "independent_audit": {
+      "cubic_exclusions_checked": 84918,
+      "explicit_order_domains_checked": 108,
+      "measured_traces": 36,
+      "power_brackets_checked": 36432,
+      "status": "PASS",
+      "structural_windows": 253,
+      "study_sha256": "4f65c912ecdc6a2722a893286cba9dcecf43f81cec5e5d186bd3583541b9a411",
+      "unique_duration_templates": 9
+    },
+    "export_files": 86,
+    "replay_python": "Python 3.11.16",
+    "audit_python": "Python 3.12.14",
+    "incorrect_pin_refusals": 2
+  },
+  "evidence_scope": "Order sensitivity of synthetic load and mass windows under continuations of measured fixed-current cell traces. Installed cooling, variable-current operation and actual flight remain open.",
+  "files_sha256": {
+    "successors/cell-trace-partial-order-v1/README.md": "003f7939d01374778e81b76453ccdd64fb0de3b4951d96c7a75cb4523c19da5f",
+    "successors/cell-trace-partial-order-v1/audit_partial_order.py": "fd5b65ac70e7d23421f8d817ea04b1c4842a541b339f03fb011d700439dfc51f",
+    "successors/cell-trace-partial-order-v1/freeze.json": "3cefeb67f251947061aced02bad2d7158edc4fe191790ca5340c88f4b1f2bd6e",
+    "successors/cell-trace-partial-order-v1/protocol.json": "a90f28fd8b4a41d3679d9ce8ff0a9e6ee25b624744772af1604d177cc3c76e25",
+    "successors/cell-trace-partial-order-v1/results/audit.json": "298c74c013594c7ad815def062e9c079febabb499f42a7540ec2eff69f7e2b74",
+    "successors/cell-trace-partial-order-v1/results/export-manifest.json": "3b9de72ce435cb5c7ee0da61f213617c2b2812a0271fdabd539d4c27fb635e1d",
+    "successors/cell-trace-partial-order-v1/results/first-attempt.json": "265a3e26148877a08361f65b2e30e395ad0244a7ba4f009e3da8c9ebd7b5d645",
+    "successors/cell-trace-partial-order-v1/results/study.json": "4f65c912ecdc6a2722a893286cba9dcecf43f81cec5e5d186bd3583541b9a411",
+    "successors/cell-trace-partial-order-v1/run_partial_order.py": "ea1ab1ebc7768eace4d7257c63616ab76b3b227a22a800c10e2b82760eb210b8",
+    "successors/cell-trace-partial-order-v1/tests/test_partial_order.py": "b878daf9210dfe1e426ff979a9536985637095ac6546aca9ee78ff6bdaaed843",
+    "docs/results/2026/11-28/cell-trace-partial-order-findings.md": "21031ab75e28b93047d7133c222ca86d61567baf39fcb117ceb9e1b51531767b"
+  }
+}

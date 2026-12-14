@@ -1,0 +1,4 @@
+r_ohm_kg,fixed_witnesses,no_stable_branch,voltage_pass,chemical_pass,all_order_temperature_pass,joint_pass,listed_peak_pass_but_worst_peak_fail,listed_final_pass_but_listed_peak_fail,joint_pass_mission_count,joint_pass_missions
+20,1884,0,1884,910,28,24,110,0,16,w1-r20000-p0-v4|w2-r20000-p0-v4|w2-r20000-p0-v8|w2-r20000-p85-v4|w2-r20000-p85-v8|w4-r20000-p0-v4|w4-r20000-p85-v4|w5-r20000-p0-v4|w6-r20000-p0-v4|w6-r20000-p0-v8|w6-r20000-p85-v4|w6-r50000-p0-v4|w8-r20000-p0-v4|w8-r20000-p0-v8|w8-r20000-p85-v4|w8-r50000-p0-v4
+40,1884,1035,566,126,0,0,0,0,0,
+80,1884,1884,0,0,0,0,0,0,0,

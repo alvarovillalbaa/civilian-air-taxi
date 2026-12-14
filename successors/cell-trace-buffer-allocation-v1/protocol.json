@@ -1,0 +1,9 @@
+{
+  "study": "ae02/cell-trace-buffer-allocation/1.0.0",
+  "parent_receipt_sha256": "5eb1182e27db72253cb4ed5a4b7ec20165ea68e7da00001fe55fd1ff1d788a31",
+  "expected_indeterminate_comparisons": 2142,
+  "minimum_interval_width_bp": 1,
+  "endpoint": "Reclassify every previously indeterminate comparison using exact converter output constraints, an inherited lossless causal bound, and adaptive resource enclosures over the surviving continuous mass intervals.",
+  "comparison": "Keep the same installed mass, trace, order, load target, charge limit, efficiencies and buffer ratings",
+  "audit": "Independently reconstruct instantaneous constraints for the full cohort and all allocation decisions from their witnesses and interval traces. Independently recompute a measured-flow certificate at the first and last probed case in each target, rating and outcome subgroup."
+}

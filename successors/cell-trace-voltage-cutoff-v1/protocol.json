@@ -1,0 +1,11 @@
+{
+  "study": "ae02/cell-trace-voltage-cutoff/1.0.0",
+  "parent_receipt_sha256": "f04fae099c5a957ccab4ee0292bce82461f009115f20bb0e6a1aa7ee77fd31ef",
+  "producer_band_receipt_sha256": "544bf920c6f9db94992fed8154bc124aa2a364a317abc299945ac11e848774c5",
+  "cohort": "The six Stanford LG M50 specimens at 5 and 25 C, fixed measured 1C, 2C and 3C records, and all 253 inherited continuous structural mass windows.",
+  "voltage_cutoffs_V": ["3", "31/10", "16/5"],
+  "earlier_fixed_rate_budgets_s": [0, 300],
+  "primary": "Compare the greatest certified demand fraction across every ledger order at each cutoff. Keep the all-six and best-cell comparators and the 5 K joint screen. Retain listed order for comparison.",
+  "secondary": "Give the exact duration-only cutoff ceiling for each comparator and window, including whether a contact at the ceiling occurs at the final time or earlier. Classify lost duration separately from reduced power fraction among surviving options.",
+  "limits": "Same authored load, mass, voltage offset, measured surface error, active mass and converter assumptions. Thresholds are diagnostic. No corrected EN-02 voltage model or lab-fitted parameter is used as a cell trace."
+}

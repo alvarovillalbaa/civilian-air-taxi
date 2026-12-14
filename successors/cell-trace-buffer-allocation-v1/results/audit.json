@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "comparisons": 2142,
+    "continuous_exclusions": 1443,
+    "independent_flow_cells": 3066,
+    "independent_resource_certificates": 8,
+    "resource_probes": 1751,
+    "unresolved_leaves": 192
+  },
+  "freeze_sha256": "7f7588d211c022f249e5f29009d46c0c6a8e621c54685f9e632770ab0e7891ae",
+  "status": "PASS",
+  "study": "ae02/cell-trace-buffer-allocation/1.0.0",
+  "study_sha256": "a5179a502c51714e15dfefe0fd40b7699773bffccdb36de2ccf88891dd0a2e78"
+}

@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "eligible": 2544,
+    "panels": 4048,
+    "prefix_intervals": 2394118,
+    "specimen_order_checks": 18776,
+    "windows": 253
+  },
+  "freeze_sha256": "ef05255ba63c1e9e91159457d1cbaa49caa7643ef5dd868b72807ef5bc400ef6",
+  "status": "PASS",
+  "study": "ae02/cell-trace-energy-buffer/1.0.0",
+  "study_sha256": "a05ab2e860448db727ce03b0aae5892f18060b13811bec8a64ebca321ff2d9b6"
+}

@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "continuous_exclusions": 4402,
+    "eligible": 2544,
+    "independent_flow_cells": 456,
+    "independent_witnesses": 2,
+    "integer_certificates": 97154,
+    "nominal_from_offline": 26874,
+    "panels": 4048,
+    "stock_probes": 40647
+  },
+  "freeze_sha256": "8acdc05d761909d4f1509908b795965fdaddc66ac86c796366117cc60a1b784f",
+  "status": "PASS",
+  "study": "ae02/cell-trace-common-series/1.0.0",
+  "study_sha256": "d800c63aaa8edc896ae4701dea32e981e2523c81473dd95210e5c4c9d8dfd7d9"
+}

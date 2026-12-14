@@ -1,0 +1,230 @@
+{
+  "Decimal80_comparisons": 315228,
+  "all_modeled_screen_counts": {
+    "EMPTY": 5028,
+    "INTERVAL": 1884
+  },
+  "by_architecture_route": [
+    {
+      "all_screens_empty": 167,
+      "architecture": "lift-cruise",
+      "conditions": 768,
+      "continuous_interval": 601,
+      "continuous_interval_missed_by_grid": 113,
+      "distance_m": 20000,
+      "energy_empty": 0,
+      "old_grid_has_pass": 488
+    },
+    {
+      "all_screens_empty": 619,
+      "architecture": "lift-cruise",
+      "conditions": 768,
+      "continuous_interval": 149,
+      "continuous_interval_missed_by_grid": 145,
+      "distance_m": 50000,
+      "energy_empty": 0,
+      "old_grid_has_pass": 4
+    },
+    {
+      "all_screens_empty": 768,
+      "architecture": "lift-cruise",
+      "conditions": 768,
+      "distance_m": 100000,
+      "energy_empty": 0,
+      "old_grid_has_pass": 0
+    },
+    {
+      "all_screens_empty": 239,
+      "architecture": "multicopter",
+      "conditions": 768,
+      "continuous_interval": 529,
+      "continuous_interval_missed_by_grid": 113,
+      "distance_m": 20000,
+      "energy_empty": 0,
+      "old_grid_has_pass": 416
+    },
+    {
+      "all_screens_empty": 768,
+      "architecture": "multicopter",
+      "conditions": 768,
+      "distance_m": 50000,
+      "energy_empty": 264,
+      "old_grid_has_pass": 0
+    },
+    {
+      "all_screens_empty": 768,
+      "architecture": "multicopter",
+      "conditions": 768,
+      "distance_m": 100000,
+      "energy_empty": 768,
+      "old_grid_has_pass": 0
+    },
+    {
+      "all_screens_empty": 263,
+      "architecture": "tilt",
+      "conditions": 768,
+      "continuous_interval": 505,
+      "continuous_interval_missed_by_grid": 166,
+      "distance_m": 20000,
+      "energy_empty": 0,
+      "old_grid_has_pass": 339
+    },
+    {
+      "all_screens_empty": 668,
+      "architecture": "tilt",
+      "conditions": 768,
+      "continuous_interval": 100,
+      "continuous_interval_missed_by_grid": 77,
+      "distance_m": 50000,
+      "energy_empty": 0,
+      "old_grid_has_pass": 23
+    },
+    {
+      "all_screens_empty": 768,
+      "architecture": "tilt",
+      "conditions": 768,
+      "distance_m": 100000,
+      "energy_empty": 0,
+      "old_grid_has_pass": 0
+    }
+  ],
+  "conditions": 6912,
+  "continuous_intervals_missed_by_old_grid": 614,
+  "continuous_pass_missions": 92,
+  "energy_only_counts": {
+    "EMPTY": 1032,
+    "INTERVAL": 5880
+  },
+  "energy_only_upper_battery_endpoint_range_kg": [
+    5720.8435827797475,
+    373350.7288752406
+  ],
+  "exact_rational_predicates": 114144,
+  "global_feasibility": "insufficiently_modeled",
+  "historical_results_changed": false,
+  "inner_feasible_battery_interval_width_range_kg": [
+    0.13834783239190074,
+    1093.7559973011985
+  ],
+  "interpretation": "Continuous battery-coordinate model screens, not aircraft feasibility or a new global optimum.",
+  "legacy_pass_missions": 59,
+  "maximum_Decimal_relative_reconstruction_error": "7.2674704609904558255814667701909897986901730215214510325960202421902165836071790E-16",
+  "maximum_native_relative_reconstruction_error": 7.816222179066284e-16,
+  "missions_without_a_continuous_modeled_pass": 52,
+  "native_grid_points_checked": 20736,
+  "native_interior_witnesses_checked": 1884,
+  "new_continuous_pass_missions": 33,
+  "new_mission_examples": [
+    {
+      "base_design": {
+        "architecture": "tilt",
+        "battery_kg": 600,
+        "id": "d122",
+        "material": "composite",
+        "power_W": 700000,
+        "rotor_radius_m": 2.2,
+        "wall_m": 0.008
+      },
+      "geometry_id": "g42",
+      "inner_battery_kg": [
+        660.9476899753613,
+        765.6295621473316
+      ],
+      "mission_id": "w1-r50000-p0-v12",
+      "native_passing_witness_battery_kg": 713.0470627156607,
+      "old_grid_status": [
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "outer_battery_kg": [
+        660.947689950795,
+        765.6295621723556
+      ],
+      "upper_limit_labels": [
+        "cruise_lift"
+      ]
+    },
+    {
+      "base_design": {
+        "architecture": "tilt",
+        "battery_kg": 600,
+        "id": "d126",
+        "material": "composite",
+        "power_W": 1000000,
+        "rotor_radius_m": 2.2,
+        "wall_m": 0.008
+      },
+      "geometry_id": "g46",
+      "inner_battery_kg": [
+        654.6876804370722,
+        670.1628954806649
+      ],
+      "mission_id": "w1-r50000-p0-v8",
+      "native_passing_witness_battery_kg": 662.4200910295033,
+      "old_grid_status": [
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "outer_battery_kg": [
+        654.6876804121154,
+        670.1628955056889
+      ],
+      "upper_limit_labels": [
+        "cruise_lift"
+      ]
+    },
+    {
+      "base_design": {
+        "architecture": "tilt",
+        "battery_kg": 600,
+        "id": "d122",
+        "material": "composite",
+        "power_W": 700000,
+        "rotor_radius_m": 2.2,
+        "wall_m": 0.008
+      },
+      "geometry_id": "g42",
+      "inner_battery_kg": [
+        672.8768898698739,
+        735.6295621473316
+      ],
+      "mission_id": "w1-r50000-p85-v12",
+      "native_passing_witness_battery_kg": 704.1670612999985,
+      "old_grid_status": [
+        "fail",
+        "fail",
+        "fail"
+      ],
+      "outer_battery_kg": [
+        672.8768898451233,
+        735.6295621723556
+      ],
+      "upper_limit_labels": [
+        "cruise_lift"
+      ]
+    }
+  ],
+  "new_untouched_holdout": false,
+  "physical_validation": false,
+  "pins": {
+    "freeze.json": "b3d67f7e292f4076e4b20def3b9539d84bd7717daeff0ce3b75f4bc24e8fc80b",
+    "results/audit.json": "fe3d841e3de48e9b0f4d4aab000e1d1e7aac610a31725317c05bdc0b052b6e94",
+    "results/study.json": "8a5efb56e2f9d0f175126f4bf44c014bda303ee9e32308d6b92a4dba4ccd2a09"
+  },
+  "status": "PASS",
+  "upper_limit_counts_among_continuous_intervals": {
+    "cruise_lift": 1089,
+    "deflection": 67,
+    "gross_mass": 237,
+    "rated_power:climb": 129,
+    "rated_power:transition": 266,
+    "stress": 96
+  },
+  "usable_specific_energy_critical_range_Wh_kg": [
+    58.72232259471292,
+    354.358497364038
+  ],
+  "version": "ae02/continuous-pack/1.0.0"
+}

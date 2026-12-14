@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "study": "ae02/arm-compliance/1.0.0",
+  "scope": "Exact linear-static compliance extension of the original native deflection cap and the certified coupled battery-mass ranges. The stiffness ratios are sensitivity assumptions for hypothetical civil concepts.",
+  "source": {
+    "parent_receipt_sha256": "31917764db4f1004c9992a20c123068f9fc55e7a1ad4e9e93d55f22d3921bc93",
+    "source_missions": 144,
+    "source_mass_windows": 261,
+    "source_missions_with_mass_windows": 69,
+    "source_coupled_exclusions_preserved": 5391,
+    "source_native_noninterval_rows_retained": 5028
+  },
+  "primary": {
+    "shear_ratio_kappaG_over_E": "1/10",
+    "root_ratio_KthetaL_over_EI": "12",
+    "whole_windows_preserved": 239,
+    "windows_truncated": 14,
+    "windows_excluded": 8,
+    "unresolved_windows": 0,
+    "certified_missions": 69,
+    "same_mission_ids_as_baseline": true,
+    "largest_surviving_inner_width_loss_kg_rounded": 81.725,
+    "sufficient_uniform_extra_compliance_fraction": 0.2317
+  },
+  "checks": {
+    "frozen_files": 6,
+    "capture_python": "3.12.14",
+    "independent_decimal_geometry_checks": 261,
+    "maximum_relative_geometry_difference_rounded": 7.97e-16,
+    "independently_recomputed_interval_intersections": 4176,
+    "monotonic_cap_comparisons": 6264,
+    "gitless_replay": {
+      "python": "3.11.16",
+      "files": 16,
+      "bytes": 10146705,
+      "socket_and_dns_probes_denied": 2,
+      "byte_identical": true,
+      "independent_audit_replayed": true
+    },
+    "wrong_pin_duplicate_freeze_duplicate_capture_and_changed_protocol_refused": true,
+    "successor_unit_tests_per_interpreter": 3,
+    "owner_unit_tests": 18,
+    "owner_native_main_audit": {
+      "candidate_evaluations": 103680,
+      "scheduled_outcomes": 7488,
+      "maximum_normalized_decimal_residual": 3.684687927421312e-16,
+      "independent_accounting": "PASS",
+      "frontier_audit": "PASS",
+      "unsupported_region_audit": "PASS"
+    },
+    "owner_git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/arm-compliance-v1/freeze.json": "d5d2a6caa2ac4415d10915e3d092acedbd28e3ac6077691b40ddbdce01ea0a68",
+    "successors/arm-compliance-v1/results/first-attempt.json": "e9256a78aeeb80e6cb61d0d5c30e91fd87c92a7d9030b8a831da3eeb60c1e35c",
+    "successors/arm-compliance-v1/results/study.json": "b10ddbbd09f473915dabc35d9af1acf2ac1dd5b533d204571400b9d77031f141",
+    "docs/results/2026/11-25/arm-compliance-findings.md": "b4b48bb9ffa00958f743fa29ba416e1cbb14a8353ee58d4cef511b435f1d6c23"
+  }
+}

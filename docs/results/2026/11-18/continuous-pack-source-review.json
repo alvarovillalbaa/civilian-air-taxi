@@ -1,0 +1,16 @@
+{
+  "contextual_source": {
+    "author": "Wayne Johnson, NASA Ames",
+    "date": "December 2012",
+    "inspection": "Web text rendering of PDF pages 99 and 109-110, sections 11-4/11-5; no authenticated local PDF copy.",
+    "scope": "Ideal induced power versus separate nonideal induced and profile contributions; no calibration, NDARC execution or aircraft-validation evidence.",
+    "title": "NDARC Theory, Appendix 3, Release 1.7",
+    "url": "https://rotorcraft.arc.nasa.gov/Publications/files/NASA%20TP-2009-215402-app3.pdf"
+  },
+  "earlier_contextual_fetch_failure": {
+    "error": "Web reader rejected content length 15723631 as too large.",
+    "url": "https://ntrs.nasa.gov/api/citations/20250007320/downloads/DorsaShirazi_CHARM_NASA_TM_20250007320.pdf",
+    "used_for_scientific_inputs": false
+  },
+  "governing_equations": "Unchanged locally pinned AE-02 model; new results follow its mathematical extension, not an external data fit."
+}

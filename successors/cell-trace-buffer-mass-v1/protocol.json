@@ -1,0 +1,14 @@
+{
+  "study": "ae02/cell-trace-buffer-mass/1.0.0",
+  "parent_receipt_sha256": "b77ec1e593e7248917662493e0e0ee45a023cc3c89ee422e30186137067e0c23",
+  "replacement_bp": [0, 100, 200, 300, 400, 500],
+  "installed_ratings": {
+    "20Wh_1000W": {"usable_Wh_per_kg": 20, "output_W_per_kg": 1000},
+    "50Wh_2000W": {"usable_Wh_per_kg": 50, "output_W_per_kg": 2000}
+  },
+  "allocation": "The buffer takes an exact fraction of the archived battery mass. The remaining battery keeps the active-cell fraction, current-rate label, specimen, temperature, prior discharge, and contact gates. Total mass and load stay fixed.",
+  "controls": "Both predecessor gain targets, 95% efficiency each way, recharge input capped at the inherited 10% of peak unscaled load.",
+  "endpoint": "Resource bounds at the declared mass knots, sufficient grid witnesses and necessary continuous exclusion across [0, 5%] at the two authored installed ratings.",
+  "independent_windows": [26, 874, 876, 1178],
+  "independent_knots_bp": [100, 300, 500]
+}
