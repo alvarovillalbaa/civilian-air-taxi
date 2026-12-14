@@ -1,0 +1,17 @@
+{
+  "protocol_id": "ae02-matched-concepts-v1",
+  "stage": "post_outcome_analytic_correction",
+  "mission": "examples/mission.json",
+  "catalog": "architectures/catalog.json",
+  "scheduled_contexts": ["full", "no-thermal", "no-maintenance", "no-redundancy", "no-coupling"],
+  "designs_per_context": 144,
+  "scheduled_candidates": 720,
+  "question": "Does explicit nonnegative mass admission and full-task binding preserve every valid concept calculation while refusing negative inventory and incomparable rankings?",
+  "counterexamples": ["negative_joint_mass", "same_label_different_distance"],
+  "inventory_rule": "All installed components must be finite and nonnegative, including joint mass; mass sum must close. Zero declared components remain explicit hypothetical assumptions, never negative credits.",
+  "comparison_rule": "Identical complete supplied mission object, ablation and model/source boundary for all rows; design and material choices may vary. Unique design IDs. Retain every failed and unsupported row in scheduled counts; select only modeled-pass rows.",
+  "numeric_equivalence": "Compare every original result field exactly, apart from the new domain schema. Compare selected IDs and Pareto IDs against the unchanged original helpers inside each matched context. No new model fitting or selection weights.",
+  "failure_policy": "Abort on numeric differences or denominator mismatch. Counterexamples must be refused; do not drop or relabel them as ordinary valid candidates.",
+  "evidence_boundary": "Previously observed hypothetical cards and mission; no independent specimens, measured aircraft, real material allowable, global feasibility or operational authority. Frozen pilot/main studies and historical selections remain unchanged.",
+  "storage": "Retain compact per-context summaries and ordered result digests rather than duplicating 720 original numerical ledgers."
+}

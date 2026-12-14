@@ -1,0 +1,19 @@
+{
+  "version": "ae02/continuous-pack/1.0.0",
+  "question": "For each fixed dry concept, which continuous battery masses satisfy the unchanged full-model screens, and which intervals does the old three-mass grid miss?",
+  "stage": "post-outcome mathematical extension of exposed hypothetical inputs",
+  "missions": "missions/main.json: all 144 existing missions, no new independent sample",
+  "geometry": "48 unique architecture/material/power/radius/wall tuples in architectures/catalog.json; battery mass becomes the sole continuous coordinate",
+  "scheduled_conditions": 6912,
+  "legacy_points_per_condition": [600, 1000, 1400],
+  "ablation": "full only; all original maintenance, cooling, redundancy and coupling terms retained",
+  "governing_extension": "Real arithmetic extension of collected native binary coefficients: gross mass x=dry+battery; required Wh=alpha*x^(3/2)+beta*x+gamma; usable Wh=u*battery. All nonenergy checks become fixed exclusions or monotone upper bounds in sqrt(x).",
+  "solver": "Exact integer polynomial signs on a sqrt(kg) dyadic grid of denominator 2^32. Preserve both root brackets, tangent points, empty sets and unresolved subgrid intersections. No sampling claim or rounded boundary promotion.",
+  "critical_energy": "Derive the minimum usable specific energy independently of the old pack mass grid; report its dyadic critical-mass bracket. It excludes other constraints and is not a technology rating.",
+  "gates": {"native_numeric_relative": 2e-12, "independent_decimal_relative": 5e-12, "root_battery_mass_width_kg": 0.00001, "dyadic_bits": 32},
+  "independent_audit": "Separate Decimal80 reconstruction of primitive mass/geometry/segment equations without importing the new solver; Fraction reconstruction of root signs in direct energy form; re-evaluate all three old pack masses and every continuous witness using the unchanged native evaluator.",
+  "preservation": "Original studies, code, input cards and outcomes immutable. Successor code/tests stay outside original frozen discovery. A frozen failure requires a successor version and deviation; never overwrite its first outcome.",
+  "stopping": "Exactly 6912 conditions, all 20736 old grid points; each phase has a 180 s wall budget and zero external service calls. Preserve partial/failure evidence if a gate or budget fails. No retuning, exclusions or mass cap changes.",
+  "resources": "Existing Python standard library only, new evidence below 12 MiB; no environment installation, current-source export or fresh-install proof while Storage Guard fails.",
+  "inference": "Continuous battery sizing under this algebraic proxy only. No global objective optimum, revised historical selection, validated pack, complete aircraft, flight operation, physical validation or certification. Unknown transition/fatigue/load paths/fault behavior remain unknown."
+}

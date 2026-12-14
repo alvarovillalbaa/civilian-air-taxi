@@ -1,0 +1,21 @@
+{
+  "external_preregistration": false,
+  "files_sha256": {
+    "README.md": "c2e0c24c9b01c8b66ba1cb3c062190bd228caca535b22188c3896226b1fb040f",
+    "audit.py": "6bc10b55c53b3dc349f80577f8b15ea583919b865b6e3a50733998e77ec8a613",
+    "common.py": "9f852bd333582a461f7e5e6bd668e9d5e91253c1e0342c9cc4edb1d7f91dea9d",
+    "inputs.json": "41d3119dc7d513e507a6a3fafddfc847886fe71f4765e8899dfee2e3816339ea",
+    "kernel.py": "91a3420ce0153be500db5030e95bbeaf9699b22b130106ee9e7b97587584cb9d",
+    "profiles.json": "7b008d68597109c6c79f05a23b945eb3243042690f75936c392510ae0c716df5",
+    "protocol.json": "d5ee0f5a1f3e24ec7b710eeef1838d591a6b6084c942329a915392e133fb282b",
+    "reference.md": "a73fe6444e4241588872f21cbd0936cb5499c950a92fdddee763494307d0aa79",
+    "source-binding.json": "faa5bf7be70f18d420efb25d38c45ea49c8e7ab4cf50da7e1c67fa355a8a956b",
+    "source-review.json": "7fed9644ec1dd81460d6581f08cd9764394f6212ed413be6257e7bc01fd1d71a",
+    "source.py": "40eea2ce9c30ddebb6f8c2d4e16f739e3b744f659355d1f26ecfb69659691830",
+    "study.py": "777493a95b108b23d8ade59ddd1ec34d1913bb602c8b11db6e3f8862de38a1da",
+    "tests/test_pack_load.py": "0fc341c880ed9d50c24a1ac692d29dd317582040457c5de9615406d2f8c99971"
+  },
+  "local_freeze_before_first_new_matrix": true,
+  "recorded_at": "2026-11-19T01:20:07.089098+00:00",
+  "version": "ae02/pack-load-history/1.0.0"
+}

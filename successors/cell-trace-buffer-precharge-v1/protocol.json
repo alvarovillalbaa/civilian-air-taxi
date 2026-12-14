@@ -1,0 +1,10 @@
+{
+  "study": "ae02/cell-trace-buffer-precharge/1.0.0",
+  "timing_receipt_sha256": "fc9e648b9a3efafcb4e04b02c7511cb8b4df3a074f9d43c975143592b461261a",
+  "opening_percent": [0, 1, 5, 10, 25, 50, 100],
+  "event_checkpoints_s": [0, 10, 30, 60, 120, 300, 900, 1200],
+  "design": "Keep the original 201-series witnesses, live fixed-current traces, mounted mass, buffer usable capacity, output rating, charging ceiling, efficiencies and mission ordering. Opening energy is stored in the installed buffer before the modeled horizon by an external source. Preserve all 2495 nominal witnesses, inheriting 2134 empty-buffer cases already certified at time zero and recomputing the 361 remaining cases.",
+  "primary": "Enclose the earliest admissible time of single-string unavailability at each opening fraction, and quantify required opening stock for events at time zero when the installed capacity and output permit recovery. Retain exclusions that even a full buffer cannot overcome.",
+  "controls": "Check the empty-buffer timing brackets against the original and the 18 refinements. Independently reconstruct the stock changes and converter need at every distinct reported bracket endpoint and at time zero. Use physical source monotonicity to interpret the endpoint certificates and preserve indeterminate regions.",
+  "limits": "Modeled source availability, external precharge sensitivity and a shunt-capable buffer. Live-cell current, duration and voltage follow the registered EN-02 records. Power sharing, switching, installed thermal response and aircraft operation remain outside this model."
+}

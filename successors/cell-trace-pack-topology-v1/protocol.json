@@ -1,0 +1,9 @@
+{
+  "study": "ae02/cell-trace-pack-topology/1.0.0",
+  "parent_receipt_sha256": "290ded7d06958c4d6e33af19c52c1e551290cfd23837b4ef65f65717373c6b07",
+  "input_windows_V": {"600-800": [600, 800], "600-850": [600, 850]},
+  "mass": "Preserve the archived total vehicle and battery-plus-buffer allocations. Use the EN-02 listed cell mass and inherited active-cell fraction. Retain any unallocated mass in the ledger.",
+  "voltage": "The ideal direct battery-side terminal voltage must stay in the closed input band, across all selected specimen traces from the first sample through the end of the mission including any prior discharge.",
+  "search": "Positive integer series and parallel counts. For each total cell count allocate up to 5% of pack mass to the buffer. Keep both original ratings and targets, traces, loss and recharge settings, and allowable orders.",
+  "audit": "Independently recover the series span, integer candidate set and completeness of retained interval exclusions. Recompute measured-flow bounds at one witness per input band when available."
+}

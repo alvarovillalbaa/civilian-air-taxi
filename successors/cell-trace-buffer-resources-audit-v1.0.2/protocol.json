@@ -1,0 +1,7 @@
+{
+  "audit_revision": "ae02/cell-trace-buffer-resources-audit/1.0.2",
+  "calculation_freeze_sha256": "161d8a83a944a12575bf9c4a01de3b22b260ed52e06561412e2076afc07a33a2",
+  "study_sha256": "a405fedeec231b55266f9f9362d9586c918ef645d7bb489927fee1c59050af1f",
+  "audit_failure_sha256": "81ace5413affa2eb58ba886dd7550fc857c782fb615c0a6ac67c05fca54dcdf1",
+  "deviation": "Check the upper-flow shortfall as the lower required capacity and the lower-flow shortfall as the upper required capacity. Preserve the captured resources and original audit scope."
+}

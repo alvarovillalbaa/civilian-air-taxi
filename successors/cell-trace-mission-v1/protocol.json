@@ -1,0 +1,12 @@
+{
+  "study": "ae02/cell-trace-mission/1.0.0",
+  "arm_receipt_sha256": "f267ad9c089b2d6f142c6f093a8e7bbfc6e6a2654ee9725fba83ba975fd20404",
+  "load_profiles_sha256": "c37ec3d64e62ef7d3e50088ea4095655559c961e06dcd558a41ed8c968f5091c",
+  "producer_receipt_sha256": "f17ba12e1d3973e9bc919bc1a7538d18460e5e70d9f835bb4e5fc294a6e39df6",
+  "active_cell_mass_fraction": "4/5",
+  "fraction_ticks_per_unit": 10000,
+  "root_mass_ticks_per_unit": 4294967296,
+  "source_compliance_arm": "1/10:12",
+  "clock_arms": ["listed", "every_order"],
+  "primary": "All inherited certified windows at the primary compliance arm. For each temperature and model, compare the largest supported fraction under one rate shared across all six archived cells at minus 25 mV and the best single specimen and rate at plus 25 mV. Report full-demand cases and the maxima across windows for both clock arms."
+}

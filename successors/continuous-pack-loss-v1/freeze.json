@@ -1,0 +1,19 @@
+{
+  "before_first_complete_coupled_continuum_matrix": true,
+  "external_preregistration": false,
+  "files_sha256": {
+    "audit.py": "b3afacb1f3b35ce19df3b28a7ab037f09245b4392dfcccecca83e7f06f515f5c",
+    "kernel.py": "362d2bdca7ffeb536efb1c109d6e9ab6d80400d447f42613430a3d48a2bb0d6d",
+    "profiles.json": "c37ec3d64e62ef7d3e50088ea4095655559c961e06dcd558a41ed8c968f5091c",
+    "protocol.json": "0658d96fad36a2e173e1bce77f9799131e4e4496a2125c150f9c9fbfeedb5d68",
+    "record.py": "9fb44fe9c5f481969b47f985518e70c3ff4aedbbc4424870c211339f3c5a4c84",
+    "reference.md": "33ae1e763084588c7cc0c6ea1e5589dc33851266a53918db5e9b147d4dafb676",
+    "source-binding.json": "66d104de9be05e17915d00573fdb3e7d4af9581dfa34a7cb902ec915024434bc",
+    "source.py": "46e14c2085e11673d8bc046ce3494cc144876308b5bb475fde5dc53e08d9fa16",
+    "study.py": "4a7c2602aa241c90c973498ecdf7f6d100fe259a78f9a6dd70847e8cb0409783",
+    "tests/unit/test_pack_loss.py": "b94600fe528b82b6920aa02bbceec2707127c1d23d92441d8f540788f864d9f9"
+  },
+  "recorded_at": "2026-11-21T17:21:35.137539+00:00",
+  "source_inputs_and_prior_outcomes_exposed": true,
+  "version": "ae02/continuous-pack-loss/1.0.0"
+}
