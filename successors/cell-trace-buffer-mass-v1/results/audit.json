@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "eligible": 2544,
+    "independent_flow_cells": 284592,
+    "independent_resource_certificates": 246,
+    "panels": 4048,
+    "rating_certificates": 10176,
+    "resource_certificates": 30528,
+    "windows": 253
+  },
+  "freeze_sha256": "cce8e392191ae5f96f54b29aaeb6f9f989b8014b1b99f127c0cfbdff528ebb1a",
+  "status": "PASS",
+  "study": "ae02/cell-trace-buffer-mass/1.0.0",
+  "study_sha256": "60506163656efdfc797a4fd0622c13064b9354f17ac88b98c23cefeb48acdea4"
+}

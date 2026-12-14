@@ -1,0 +1,14 @@
+{
+  "counts": {
+    "eligible": 2544,
+    "independent_flow_cells": 456,
+    "independent_witnesses": 2,
+    "panels": 4048,
+    "rating_band_certificates": 20352,
+    "voltage_certificates": 5088
+  },
+  "freeze_sha256": "14908c5bb4be28d39c11c6899e05eae428973dfd4bbc0459bc79378ea1b0fd42",
+  "status": "PASS",
+  "study": "ae02/cell-trace-pack-topology/1.0.0",
+  "study_sha256": "504d10be37c2de28f2699ed62a929f9acbd263373c59b5fb1d41fa28a4d915d0"
+}
