@@ -1,0 +1,774 @@
+[
+  {
+    "source": "docs/results/2026/11-21/pack-loss-development.json",
+    "original_sha256": "69f361bd1005e5291a5d268e8f3d3e8de1d5d965f416b3a5f3ba0eea400f5291",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/civilian-air-taxi/successors/continuous-pack-loss-v1/tests/unit"
+          ],
+          "elapsed_s": 0.34055637498386204,
+          "returncode": 0,
+          "stderr": ".....................\n----------------------------------------------------------------------\nRan 21 tests in 0.132s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/civilian-air-taxi/successors/continuous-pack-loss-v1/tests/unit"
+          ],
+          "elapsed_s": 0.3209967089933343,
+          "returncode": 0,
+          "stderr": ".....................\n----------------------------------------------------------------------\nRan 21 tests in 0.119s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "source_admission": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-c",
+            "import sys;sys.path.insert(0,'successors/continuous-pack-loss-v1');import audit,json;print(json.dumps(audit.source()[1]))"
+          ],
+          "elapsed_s": 1.1053877919912338,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"profiles\": 1884, \"source_conditions\": 6912, \"active_coefficients_match_parent_power_caps\": true, \"all_six_labels_and_durations_match_native_profiles\": true, \"Decimal_precision\": 100, \"maximum_native_power_relative_error\": \"5.408168382182423371383660629415972552852217260576002457645200504246844248001512722104990067312166821E-16\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-c",
+            "import sys;sys.path.insert(0,'successors/continuous-pack-loss-v1');import audit,json;print(json.dumps(audit.source()[1]))"
+          ],
+          "elapsed_s": 1.0107370829791762,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"profiles\": 1884, \"source_conditions\": 6912, \"active_coefficients_match_parent_power_caps\": true, \"all_six_labels_and_durations_match_native_profiles\": true, \"Decimal_precision\": 100, \"maximum_native_power_relative_error\": \"5.408168382182423371383660629415972552852217260576002457645200504246844248001512722104990067312166821E-16\"}\n"
+        }
+      ],
+      "source_label_first_refusal_preserved": true,
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-21/pack-loss-exact-readback.json",
+    "original_sha256": "d6e17fd50dfd1904cca1272e2398e9cd24f61e10b102a5f29a505cd8c3e00b23",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-c",
+            "import importlib.util,json,pathlib;p=pathlib.Path('docs/results/2026/11-21/verify_pack_loss_receipts.py');s=importlib.util.spec_from_file_location('r',p);m=importlib.util.module_from_spec(s);s.loader.exec_module(m);print(json.dumps(m.direct(pathlib.Path('civilian-air-taxi').resolve())))"
+          ],
+          "elapsed_s": 0.47216958296485245,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"source_conditions\": 6912, \"source_intervals\": 1884, \"old_noninterval_conditions_retained\": 5028, \"coupled_cases\": 5652, \"certified_intervals\": 261, \"voltage_exclusions\": 3103, \"convex_exclusions\": 2288, \"selected_supports\": 2549, \"sufficient_inner_points\": 522, \"discovery_queries\": 12843, \"missions_with_mass_window\": 69, \"old_fixed_failures_with_new_mass_window\": 237, \"inherited_native_domain_inclusions\": 5652, \"CSV_tables\": 2, \"CSV_rows\": 5655, \"CSV_cells\": 84810, \"targeted_scientific_forgery_refusals\": 22, \"FND_artifacts\": 7, \"FND_tamper_refusals\": 21, \"FND_graph_refusals\": 3, \"physical_validation\": false, \"global_feasibility\": \"insufficiently_modeled\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-c",
+            "import importlib.util,json,pathlib;p=pathlib.Path('docs/results/2026/11-21/verify_pack_loss_receipts.py');s=importlib.util.spec_from_file_location('r',p);m=importlib.util.module_from_spec(s);s.loader.exec_module(m);print(json.dumps(m.direct(pathlib.Path('civilian-air-taxi').resolve())))"
+          ],
+          "elapsed_s": 0.4779203329817392,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"source_conditions\": 6912, \"source_intervals\": 1884, \"old_noninterval_conditions_retained\": 5028, \"coupled_cases\": 5652, \"certified_intervals\": 261, \"voltage_exclusions\": 3103, \"convex_exclusions\": 2288, \"selected_supports\": 2549, \"sufficient_inner_points\": 522, \"discovery_queries\": 12843, \"missions_with_mass_window\": 69, \"old_fixed_failures_with_new_mass_window\": 237, \"inherited_native_domain_inclusions\": 5652, \"CSV_tables\": 2, \"CSV_rows\": 5655, \"CSV_cells\": 84810, \"targeted_scientific_forgery_refusals\": 22, \"FND_artifacts\": 7, \"FND_tamper_refusals\": 21, \"FND_graph_refusals\": 3, \"physical_validation\": false, \"global_feasibility\": \"insufficiently_modeled\"}\n"
+        }
+      ],
+      "physical_validation": false,
+      "reader_sha256": "c9ae85e9996fc5fd469737ce0b3638c3c60cd2ea4b4c835ea4317d0d62c275bc",
+      "scientific_counts": {
+        "CSV_cells": 84810,
+        "CSV_rows": 5655,
+        "CSV_tables": 2,
+        "FND_artifacts": 7,
+        "FND_graph_refusals": 3,
+        "FND_tamper_refusals": 21,
+        "certified_intervals": 261,
+        "convex_exclusions": 2288,
+        "coupled_cases": 5652,
+        "discovery_queries": 12843,
+        "global_feasibility": "insufficiently_modeled",
+        "inherited_native_domain_inclusions": 5652,
+        "missions_with_mass_window": 69,
+        "old_fixed_failures_with_new_mass_window": 237,
+        "old_noninterval_conditions_retained": 5028,
+        "physical_validation": false,
+        "selected_supports": 2549,
+        "source_conditions": 6912,
+        "source_intervals": 1884,
+        "sufficient_inner_points": 522,
+        "targeted_scientific_forgery_refusals": 22,
+        "voltage_exclusions": 3103
+      },
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-21/pack-loss-first.json",
+    "original_sha256": "e1380c9648b096ea751074a61d55b80de183f24270da02b83bded82914dcbd61",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/civilian-air-taxi/successors/continuous-pack-loss-v1/study.py",
+            "capture",
+            "--freeze-sha256",
+            "3fbc2f1605100c0f3b75e3d5ca99d0eeb16a8d17627ecb90d11e8641d5e37d28"
+          ],
+          "elapsed_s": 118.41090420796536,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"conditions_retained\": 6912, \"source_intervals\": 1884, \"old_noninterval_outcomes_retained\": 5028, \"coupled_cases\": 5652, \"status_counts\": {\"EMPTY_CONVEX\": 2288, \"EMPTY_VOLTAGE\": 3103, \"INTERVAL_CERTIFIED\": 261}, \"status_counts_by_resistance\": {\"20\": {\"EMPTY_CONVEX\": 1623, \"INTERVAL_CERTIFIED\": 261}, \"40\": {\"EMPTY_CONVEX\": 665, \"EMPTY_VOLTAGE\": 1219}, \"80\": {\"EMPTY_VOLTAGE\": 1884}}, \"missions_with_sufficient_mass\": {\"20\": [\"w1-r20000-p0-v12\", \"w1-r20000-p0-v4\", \"w1-r20000-p0-v8\", \"w1-r20000-p85-v12\", \"w1-r20000-p85-v4\", \"w1-r20000-p85-v8\", \"w1-r50000-p0-v4\", \"w1-r50000-p0-v8\", \"w1-r50000-p85-v4\", \"w2-r20000-p0-v12\", \"w2-r20000-p0-v4\", \"w2-r20000-p0-v8\", \"w2-r20000-p85-v12\", \"w2-r20000-p85-v4\", \"w2-r20000-p85-v8\", \"w2-r50000-p0-v4\", \"w2-r50000-p0-v8\", \"w2-r50000-p85-v4\", \"w3-r20000-p0-v12\", \"w3-r20000-p0-v4\", \"w3-r20000-p0-v8\", \"w3-r20000-p85-v12\", \"w3-r20000-p85-v4\", \"w3-r20000-p85-v8\", \"w3-r50000-p0-v4\", \"w4-r20000-p0-v12\", \"w4-r20000-p0-v4\", \"w4-r20000-p0-v8\", \"w4-r20000-p85-v12\", \"w4-r20000-p85-v4\", \"w4-r20000-p85-v8\", \"w4-r50000-p0-v4\", \"w5-r20000-p0-v12\", \"w5-r20000-p0-v4\", \"w5-r20000-p0-v8\", \"w5-r20000-p85-v12\", \"w5-r20000-p85-v4\", \"w5-r20000-p85-v8\", \"w5-r50000-p0-v4\", \"w5-r50000-p0-v8\", \"w5-r50000-p85-v4\", \"w6-r20000-p0-v12\", \"w6-r20000-p0-v4\", \"w6-r20000-p0-v8\", \"w6-r20000-p85-v12\", \"w6-r20000-p85-v4\", \"w6-r20000-p85-v8\", \"w6-r50000-p0-v4\", \"w6-r50000-p0-v8\", \"w6-r50000-p85-v4\", \"w7-r20000-p0-v12\", \"w7-r20000-p0-v4\", \"w7-r20000-p0-v8\", \"w7-r20000-p85-v12\", \"w7-r20000-p85-v4\", \"w7-r20000-p85-v8\", \"w7-r50000-p0-v4\", \"w7-r50000-p0-v8\", \"w7-r50000-p85-v4\", \"w7-r50000-p85-v8\", \"w8-r20000-p0-v12\", \"w8-r20000-p0-v4\", \"w8-r20000-p0-v8\", \"w8-r20000-p85-v12\", \"w8-r20000-p85-v4\", \"w8-r20000-p85-v8\", \"w8-r50000-p0-v4\", \"w8-r50000-p0-v8\", \"w8-r50000-p85-v4\"], \"40\": [], \"80\": []}, \"selected_supports\": 2549, \"sufficient_inner_points\": 522, \"discovery_queries\": 12843}, \"study_sha256\": \"a9d7e1bdb8a631b01bd396ae4bca45b0dffe624f47d25e9c115aab09a5cf43e7\"}\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/civilian-air-taxi/successors/continuous-pack-loss-v1/audit.py",
+            "capture",
+            "--freeze-sha256",
+            "3fbc2f1605100c0f3b75e3d5ca99d0eeb16a8d17627ecb90d11e8641d5e37d28",
+            "--study-sha256",
+            "a9d7e1bdb8a631b01bd396ae4bca45b0dffe624f47d25e9c115aab09a5cf43e7"
+          ],
+          "elapsed_s": 47.72409545799019,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"conditions_retained\": 6912, \"source_intervals\": 1884, \"old_noninterval_outcomes_retained\": 5028, \"coupled_cases\": 5652, \"status_counts\": {\"EMPTY_CONVEX\": 2288, \"EMPTY_VOLTAGE\": 3103, \"INTERVAL_CERTIFIED\": 261}, \"status_counts_by_resistance\": {\"20\": {\"EMPTY_CONVEX\": 1623, \"INTERVAL_CERTIFIED\": 261}, \"40\": {\"EMPTY_CONVEX\": 665, \"EMPTY_VOLTAGE\": 1219}, \"80\": {\"EMPTY_VOLTAGE\": 1884}}, \"missions_with_sufficient_mass\": {\"20\": [\"w1-r20000-p0-v12\", \"w1-r20000-p0-v4\", \"w1-r20000-p0-v8\", \"w1-r20000-p85-v12\", \"w1-r20000-p85-v4\", \"w1-r20000-p85-v8\", \"w1-r50000-p0-v4\", \"w1-r50000-p0-v8\", \"w1-r50000-p85-v4\", \"w2-r20000-p0-v12\", \"w2-r20000-p0-v4\", \"w2-r20000-p0-v8\", \"w2-r20000-p85-v12\", \"w2-r20000-p85-v4\", \"w2-r20000-p85-v8\", \"w2-r50000-p0-v4\", \"w2-r50000-p0-v8\", \"w2-r50000-p85-v4\", \"w3-r20000-p0-v12\", \"w3-r20000-p0-v4\", \"w3-r20000-p0-v8\", \"w3-r20000-p85-v12\", \"w3-r20000-p85-v4\", \"w3-r20000-p85-v8\", \"w3-r50000-p0-v4\", \"w4-r20000-p0-v12\", \"w4-r20000-p0-v4\", \"w4-r20000-p0-v8\", \"w4-r20000-p85-v12\", \"w4-r20000-p85-v4\", \"w4-r20000-p85-v8\", \"w4-r50000-p0-v4\", \"w5-r20000-p0-v12\", \"w5-r20000-p0-v4\", \"w5-r20000-p0-v8\", \"w5-r20000-p85-v12\", \"w5-r20000-p85-v4\", \"w5-r20000-p85-v8\", \"w5-r50000-p0-v4\", \"w5-r50000-p0-v8\", \"w5-r50000-p85-v4\", \"w6-r20000-p0-v12\", \"w6-r20000-p0-v4\", \"w6-r20000-p0-v8\", \"w6-r20000-p85-v12\", \"w6-r20000-p85-v4\", \"w6-r20000-p85-v8\", \"w6-r50000-p0-v4\", \"w6-r50000-p0-v8\", \"w6-r50000-p85-v4\", \"w7-r20000-p0-v12\", \"w7-r20000-p0-v4\", \"w7-r20000-p0-v8\", \"w7-r20000-p85-v12\", \"w7-r20000-p85-v4\", \"w7-r20000-p85-v8\", \"w7-r50000-p0-v4\", \"w7-r50000-p0-v8\", \"w7-r50000-p85-v4\", \"w7-r50000-p85-v8\", \"w8-r20000-p0-v12\", \"w8-r20000-p0-v4\", \"w8-r20000-p0-v8\", \"w8-r20000-p85-v12\", \"w8-r20000-p85-v4\", \"w8-r20000-p85-v8\", \"w8-r50000-p0-v4\", \"w8-r50000-p0-v8\", \"w8-r50000-p85-v4\"], \"40\": [], \"80\": []}, \"selected_supports\": 2549, \"sufficient_inner_points\": 522, \"discovery_queries\": 12843}, \"audit_sha256\": \"fb4e2881bdb945be8f1f8bdec2357ad5586279642d42b28fe56d69204b3de805\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-21/pack-loss-native.json",
+    "original_sha256": "a875ed43e80fb1ac5f21d3fea7097232eab623a2acd085c81135b5c1dfbe75d6",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "pilot"
+          ],
+          "elapsed_s": 0.939221709035337,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "replay pilot 4320 312\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/study.py",
+            "replay",
+            "main"
+          ],
+          "elapsed_s": 24.463242250028998,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "replay main 103680 7488\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "elapsed_s": 0.5172506250091828,
+          "returncode": 0,
+          "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 0.017s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "elapsed_s": 0.30575525003951043,
+          "returncode": 0,
+          "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 0.009s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/verify.py"
+          ],
+          "elapsed_s": 22.584338332992047,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"stage\": \"main\",\n  \"candidate_evaluations\": 103680,\n  \"scheduled_outcomes\": 7488,\n  \"maximum_normalized_decimal_residual\": 3.684687927421312e-16,\n  \"independent_accounting\": \"PASS\",\n  \"frontier_audit\": \"PASS\",\n  \"unsupported_region_audit\": \"PASS\",\n  \"disjoint_groups_and_weather\": true\n}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/check_contracts.py",
+            "--contracts-repo",
+            "../research-contracts"
+          ],
+          "elapsed_s": 0.7465864589903504,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"FND01_envelopes\": 12,\n  \"linked_bundle\": \"PASS\",\n  \"tamper_rejections\": 3,\n  \"installation\": \"existing compatible environment used read-only; no install\"\n}\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "tools/analyze_continuous_pack.py",
+            "--check"
+          ],
+          "elapsed_s": 0.4984952500090003,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"conditions\": 6912, \"continuous_intervals_missed_by_old_grid\": 614, \"continuous_pass_missions\": 92, \"legacy_pass_missions\": 59, \"new_continuous_pass_missions\": 33, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "command_source": "docs/results/2026/11-19/pack-load-native-baseline.json plus both original census replays",
+      "source_export_or_fresh_installation": "NOT_EXECUTED_storage_guard_failed",
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-21/pack-loss-python311.json",
+    "original_sha256": "db58652289bf3e9f8ac6e7ef8683c877a5dbfb63483ef167687c5c752ea68b4d",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/civilian-air-taxi/successors/continuous-pack-loss-v1/study.py",
+            "replay",
+            "--freeze-sha256",
+            "3fbc2f1605100c0f3b75e3d5ca99d0eeb16a8d17627ecb90d11e8641d5e37d28",
+            "--study-sha256",
+            "a9d7e1bdb8a631b01bd396ae4bca45b0dffe624f47d25e9c115aab09a5cf43e7"
+          ],
+          "elapsed_s": 106.31622541701654,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"conditions_retained\": 6912, \"source_intervals\": 1884, \"old_noninterval_outcomes_retained\": 5028, \"coupled_cases\": 5652, \"status_counts\": {\"EMPTY_CONVEX\": 2288, \"EMPTY_VOLTAGE\": 3103, \"INTERVAL_CERTIFIED\": 261}, \"status_counts_by_resistance\": {\"20\": {\"EMPTY_CONVEX\": 1623, \"INTERVAL_CERTIFIED\": 261}, \"40\": {\"EMPTY_CONVEX\": 665, \"EMPTY_VOLTAGE\": 1219}, \"80\": {\"EMPTY_VOLTAGE\": 1884}}, \"missions_with_sufficient_mass\": {\"20\": [\"w1-r20000-p0-v12\", \"w1-r20000-p0-v4\", \"w1-r20000-p0-v8\", \"w1-r20000-p85-v12\", \"w1-r20000-p85-v4\", \"w1-r20000-p85-v8\", \"w1-r50000-p0-v4\", \"w1-r50000-p0-v8\", \"w1-r50000-p85-v4\", \"w2-r20000-p0-v12\", \"w2-r20000-p0-v4\", \"w2-r20000-p0-v8\", \"w2-r20000-p85-v12\", \"w2-r20000-p85-v4\", \"w2-r20000-p85-v8\", \"w2-r50000-p0-v4\", \"w2-r50000-p0-v8\", \"w2-r50000-p85-v4\", \"w3-r20000-p0-v12\", \"w3-r20000-p0-v4\", \"w3-r20000-p0-v8\", \"w3-r20000-p85-v12\", \"w3-r20000-p85-v4\", \"w3-r20000-p85-v8\", \"w3-r50000-p0-v4\", \"w4-r20000-p0-v12\", \"w4-r20000-p0-v4\", \"w4-r20000-p0-v8\", \"w4-r20000-p85-v12\", \"w4-r20000-p85-v4\", \"w4-r20000-p85-v8\", \"w4-r50000-p0-v4\", \"w5-r20000-p0-v12\", \"w5-r20000-p0-v4\", \"w5-r20000-p0-v8\", \"w5-r20000-p85-v12\", \"w5-r20000-p85-v4\", \"w5-r20000-p85-v8\", \"w5-r50000-p0-v4\", \"w5-r50000-p0-v8\", \"w5-r50000-p85-v4\", \"w6-r20000-p0-v12\", \"w6-r20000-p0-v4\", \"w6-r20000-p0-v8\", \"w6-r20000-p85-v12\", \"w6-r20000-p85-v4\", \"w6-r20000-p85-v8\", \"w6-r50000-p0-v4\", \"w6-r50000-p0-v8\", \"w6-r50000-p85-v4\", \"w7-r20000-p0-v12\", \"w7-r20000-p0-v4\", \"w7-r20000-p0-v8\", \"w7-r20000-p85-v12\", \"w7-r20000-p85-v4\", \"w7-r20000-p85-v8\", \"w7-r50000-p0-v4\", \"w7-r50000-p0-v8\", \"w7-r50000-p85-v4\", \"w7-r50000-p85-v8\", \"w8-r20000-p0-v12\", \"w8-r20000-p0-v4\", \"w8-r20000-p0-v8\", \"w8-r20000-p85-v12\", \"w8-r20000-p85-v4\", \"w8-r20000-p85-v8\", \"w8-r50000-p0-v4\", \"w8-r50000-p0-v8\", \"w8-r50000-p85-v4\"], \"40\": [], \"80\": []}, \"selected_supports\": 2549, \"sufficient_inner_points\": 522, \"discovery_queries\": 12843}, \"study_sha256\": \"a9d7e1bdb8a631b01bd396ae4bca45b0dffe624f47d25e9c115aab09a5cf43e7\"}\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/civilian-air-taxi/successors/continuous-pack-loss-v1/audit.py",
+            "replay",
+            "--freeze-sha256",
+            "3fbc2f1605100c0f3b75e3d5ca99d0eeb16a8d17627ecb90d11e8641d5e37d28",
+            "--study-sha256",
+            "a9d7e1bdb8a631b01bd396ae4bca45b0dffe624f47d25e9c115aab09a5cf43e7",
+            "--audit-sha256",
+            "fb4e2881bdb945be8f1f8bdec2357ad5586279642d42b28fe56d69204b3de805"
+          ],
+          "elapsed_s": 66.44141437503276,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"conditions_retained\": 6912, \"source_intervals\": 1884, \"old_noninterval_outcomes_retained\": 5028, \"coupled_cases\": 5652, \"status_counts\": {\"EMPTY_CONVEX\": 2288, \"EMPTY_VOLTAGE\": 3103, \"INTERVAL_CERTIFIED\": 261}, \"status_counts_by_resistance\": {\"20\": {\"EMPTY_CONVEX\": 1623, \"INTERVAL_CERTIFIED\": 261}, \"40\": {\"EMPTY_CONVEX\": 665, \"EMPTY_VOLTAGE\": 1219}, \"80\": {\"EMPTY_VOLTAGE\": 1884}}, \"missions_with_sufficient_mass\": {\"20\": [\"w1-r20000-p0-v12\", \"w1-r20000-p0-v4\", \"w1-r20000-p0-v8\", \"w1-r20000-p85-v12\", \"w1-r20000-p85-v4\", \"w1-r20000-p85-v8\", \"w1-r50000-p0-v4\", \"w1-r50000-p0-v8\", \"w1-r50000-p85-v4\", \"w2-r20000-p0-v12\", \"w2-r20000-p0-v4\", \"w2-r20000-p0-v8\", \"w2-r20000-p85-v12\", \"w2-r20000-p85-v4\", \"w2-r20000-p85-v8\", \"w2-r50000-p0-v4\", \"w2-r50000-p0-v8\", \"w2-r50000-p85-v4\", \"w3-r20000-p0-v12\", \"w3-r20000-p0-v4\", \"w3-r20000-p0-v8\", \"w3-r20000-p85-v12\", \"w3-r20000-p85-v4\", \"w3-r20000-p85-v8\", \"w3-r50000-p0-v4\", \"w4-r20000-p0-v12\", \"w4-r20000-p0-v4\", \"w4-r20000-p0-v8\", \"w4-r20000-p85-v12\", \"w4-r20000-p85-v4\", \"w4-r20000-p85-v8\", \"w4-r50000-p0-v4\", \"w5-r20000-p0-v12\", \"w5-r20000-p0-v4\", \"w5-r20000-p0-v8\", \"w5-r20000-p85-v12\", \"w5-r20000-p85-v4\", \"w5-r20000-p85-v8\", \"w5-r50000-p0-v4\", \"w5-r50000-p0-v8\", \"w5-r50000-p85-v4\", \"w6-r20000-p0-v12\", \"w6-r20000-p0-v4\", \"w6-r20000-p0-v8\", \"w6-r20000-p85-v12\", \"w6-r20000-p85-v4\", \"w6-r20000-p85-v8\", \"w6-r50000-p0-v4\", \"w6-r50000-p0-v8\", \"w6-r50000-p85-v4\", \"w7-r20000-p0-v12\", \"w7-r20000-p0-v4\", \"w7-r20000-p0-v8\", \"w7-r20000-p85-v12\", \"w7-r20000-p85-v4\", \"w7-r20000-p85-v8\", \"w7-r50000-p0-v4\", \"w7-r50000-p0-v8\", \"w7-r50000-p85-v4\", \"w7-r50000-p85-v8\", \"w8-r20000-p0-v12\", \"w8-r20000-p0-v4\", \"w8-r20000-p0-v8\", \"w8-r20000-p85-v12\", \"w8-r20000-p85-v4\", \"w8-r20000-p85-v8\", \"w8-r50000-p0-v4\", \"w8-r50000-p0-v8\", \"w8-r50000-p85-v4\"], \"40\": [], \"80\": []}, \"selected_supports\": 2549, \"sufficient_inner_points\": 522, \"discovery_queries\": 12843}, \"audit_sha256\": \"fb4e2881bdb945be8f1f8bdec2357ad5586279642d42b28fe56d69204b3de805\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-21/pack-loss-python312.json",
+    "original_sha256": "c3ab52005b1be8798ec93b2001136f3bab7dd9340b22671d768d9c2970382d54",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/civilian-air-taxi/successors/continuous-pack-loss-v1/study.py",
+            "replay",
+            "--freeze-sha256",
+            "3fbc2f1605100c0f3b75e3d5ca99d0eeb16a8d17627ecb90d11e8641d5e37d28",
+            "--study-sha256",
+            "a9d7e1bdb8a631b01bd396ae4bca45b0dffe624f47d25e9c115aab09a5cf43e7"
+          ],
+          "elapsed_s": 101.11966383300023,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"conditions_retained\": 6912, \"source_intervals\": 1884, \"old_noninterval_outcomes_retained\": 5028, \"coupled_cases\": 5652, \"status_counts\": {\"EMPTY_CONVEX\": 2288, \"EMPTY_VOLTAGE\": 3103, \"INTERVAL_CERTIFIED\": 261}, \"status_counts_by_resistance\": {\"20\": {\"EMPTY_CONVEX\": 1623, \"INTERVAL_CERTIFIED\": 261}, \"40\": {\"EMPTY_CONVEX\": 665, \"EMPTY_VOLTAGE\": 1219}, \"80\": {\"EMPTY_VOLTAGE\": 1884}}, \"missions_with_sufficient_mass\": {\"20\": [\"w1-r20000-p0-v12\", \"w1-r20000-p0-v4\", \"w1-r20000-p0-v8\", \"w1-r20000-p85-v12\", \"w1-r20000-p85-v4\", \"w1-r20000-p85-v8\", \"w1-r50000-p0-v4\", \"w1-r50000-p0-v8\", \"w1-r50000-p85-v4\", \"w2-r20000-p0-v12\", \"w2-r20000-p0-v4\", \"w2-r20000-p0-v8\", \"w2-r20000-p85-v12\", \"w2-r20000-p85-v4\", \"w2-r20000-p85-v8\", \"w2-r50000-p0-v4\", \"w2-r50000-p0-v8\", \"w2-r50000-p85-v4\", \"w3-r20000-p0-v12\", \"w3-r20000-p0-v4\", \"w3-r20000-p0-v8\", \"w3-r20000-p85-v12\", \"w3-r20000-p85-v4\", \"w3-r20000-p85-v8\", \"w3-r50000-p0-v4\", \"w4-r20000-p0-v12\", \"w4-r20000-p0-v4\", \"w4-r20000-p0-v8\", \"w4-r20000-p85-v12\", \"w4-r20000-p85-v4\", \"w4-r20000-p85-v8\", \"w4-r50000-p0-v4\", \"w5-r20000-p0-v12\", \"w5-r20000-p0-v4\", \"w5-r20000-p0-v8\", \"w5-r20000-p85-v12\", \"w5-r20000-p85-v4\", \"w5-r20000-p85-v8\", \"w5-r50000-p0-v4\", \"w5-r50000-p0-v8\", \"w5-r50000-p85-v4\", \"w6-r20000-p0-v12\", \"w6-r20000-p0-v4\", \"w6-r20000-p0-v8\", \"w6-r20000-p85-v12\", \"w6-r20000-p85-v4\", \"w6-r20000-p85-v8\", \"w6-r50000-p0-v4\", \"w6-r50000-p0-v8\", \"w6-r50000-p85-v4\", \"w7-r20000-p0-v12\", \"w7-r20000-p0-v4\", \"w7-r20000-p0-v8\", \"w7-r20000-p85-v12\", \"w7-r20000-p85-v4\", \"w7-r20000-p85-v8\", \"w7-r50000-p0-v4\", \"w7-r50000-p0-v8\", \"w7-r50000-p85-v4\", \"w7-r50000-p85-v8\", \"w8-r20000-p0-v12\", \"w8-r20000-p0-v4\", \"w8-r20000-p0-v8\", \"w8-r20000-p85-v12\", \"w8-r20000-p85-v4\", \"w8-r20000-p85-v8\", \"w8-r50000-p0-v4\", \"w8-r50000-p0-v8\", \"w8-r50000-p85-v4\"], \"40\": [], \"80\": []}, \"selected_supports\": 2549, \"sufficient_inner_points\": 522, \"discovery_queries\": 12843}, \"study_sha256\": \"a9d7e1bdb8a631b01bd396ae4bca45b0dffe624f47d25e9c115aab09a5cf43e7\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/civilian-air-taxi/successors/continuous-pack-loss-v1/audit.py",
+            "replay",
+            "--freeze-sha256",
+            "3fbc2f1605100c0f3b75e3d5ca99d0eeb16a8d17627ecb90d11e8641d5e37d28",
+            "--study-sha256",
+            "a9d7e1bdb8a631b01bd396ae4bca45b0dffe624f47d25e9c115aab09a5cf43e7",
+            "--audit-sha256",
+            "fb4e2881bdb945be8f1f8bdec2357ad5586279642d42b28fe56d69204b3de805"
+          ],
+          "elapsed_s": 59.62482266698498,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\": \"PASS\", \"counts\": {\"conditions_retained\": 6912, \"source_intervals\": 1884, \"old_noninterval_outcomes_retained\": 5028, \"coupled_cases\": 5652, \"status_counts\": {\"EMPTY_CONVEX\": 2288, \"EMPTY_VOLTAGE\": 3103, \"INTERVAL_CERTIFIED\": 261}, \"status_counts_by_resistance\": {\"20\": {\"EMPTY_CONVEX\": 1623, \"INTERVAL_CERTIFIED\": 261}, \"40\": {\"EMPTY_CONVEX\": 665, \"EMPTY_VOLTAGE\": 1219}, \"80\": {\"EMPTY_VOLTAGE\": 1884}}, \"missions_with_sufficient_mass\": {\"20\": [\"w1-r20000-p0-v12\", \"w1-r20000-p0-v4\", \"w1-r20000-p0-v8\", \"w1-r20000-p85-v12\", \"w1-r20000-p85-v4\", \"w1-r20000-p85-v8\", \"w1-r50000-p0-v4\", \"w1-r50000-p0-v8\", \"w1-r50000-p85-v4\", \"w2-r20000-p0-v12\", \"w2-r20000-p0-v4\", \"w2-r20000-p0-v8\", \"w2-r20000-p85-v12\", \"w2-r20000-p85-v4\", \"w2-r20000-p85-v8\", \"w2-r50000-p0-v4\", \"w2-r50000-p0-v8\", \"w2-r50000-p85-v4\", \"w3-r20000-p0-v12\", \"w3-r20000-p0-v4\", \"w3-r20000-p0-v8\", \"w3-r20000-p85-v12\", \"w3-r20000-p85-v4\", \"w3-r20000-p85-v8\", \"w3-r50000-p0-v4\", \"w4-r20000-p0-v12\", \"w4-r20000-p0-v4\", \"w4-r20000-p0-v8\", \"w4-r20000-p85-v12\", \"w4-r20000-p85-v4\", \"w4-r20000-p85-v8\", \"w4-r50000-p0-v4\", \"w5-r20000-p0-v12\", \"w5-r20000-p0-v4\", \"w5-r20000-p0-v8\", \"w5-r20000-p85-v12\", \"w5-r20000-p85-v4\", \"w5-r20000-p85-v8\", \"w5-r50000-p0-v4\", \"w5-r50000-p0-v8\", \"w5-r50000-p85-v4\", \"w6-r20000-p0-v12\", \"w6-r20000-p0-v4\", \"w6-r20000-p0-v8\", \"w6-r20000-p85-v12\", \"w6-r20000-p85-v4\", \"w6-r20000-p85-v8\", \"w6-r50000-p0-v4\", \"w6-r50000-p0-v8\", \"w6-r50000-p85-v4\", \"w7-r20000-p0-v12\", \"w7-r20000-p0-v4\", \"w7-r20000-p0-v8\", \"w7-r20000-p85-v12\", \"w7-r20000-p85-v4\", \"w7-r20000-p85-v8\", \"w7-r50000-p0-v4\", \"w7-r50000-p0-v8\", \"w7-r50000-p85-v4\", \"w7-r50000-p85-v8\", \"w8-r20000-p0-v12\", \"w8-r20000-p0-v4\", \"w8-r20000-p0-v8\", \"w8-r20000-p85-v12\", \"w8-r20000-p85-v4\", \"w8-r20000-p85-v8\", \"w8-r50000-p0-v4\", \"w8-r50000-p0-v8\", \"w8-r50000-p85-v4\"], \"40\": [], \"80\": []}, \"selected_supports\": 2549, \"sufficient_inner_points\": 522, \"discovery_queries\": 12843}, \"audit_sha256\": \"fb4e2881bdb945be8f1f8bdec2357ad5586279642d42b28fe56d69204b3de805\"}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-21/pack-loss-readbacks.json",
+    "original_sha256": "b1a127f2485f1ce0947f3ec896a6c7c81d1b92be6adc8c0978ddffce7269bafd",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/civilian-air-taxi/tools/analyze_pack_loss.py",
+            "--check"
+          ],
+          "elapsed_s": 0.31671979202656075,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"CSV_cells\":84810,\"card_summary\":[{\"cases\":1884,\"certified_intervals\":261,\"empty_convex\":1623,\"empty_voltage\":0,\"missions_with_sufficient_mass\":69,\"old_fixed_failures_with_new_mass_interval\":237,\"old_fixed_witness_joint_passes\":24,\"partial_intervals\":0,\"r_ohm_kg\":\"20\",\"unresolved\":0},{\"cases\":1884,\"certified_intervals\":0,\"empty_convex\":665,\"empty_voltage\":1219,\"missions_with_sufficient_mass\":0,\"old_fixed_failures_with_new_mass_interval\":0,\"old_fixed_witness_joint_passes\":0,\"partial_intervals\":0,\"r_ohm_kg\":\"40\",\"unresolved\":0},{\"cases\":1884,\"certified_intervals\":0,\"empty_convex\":0,\"empty_voltage\":1884,\"missions_with_sufficient_mass\":0,\"old_fixed_failures_with_new_mass_interval\":0,\"old_fixed_witness_joint_passes\":0,\"partial_intervals\":0,\"r_ohm_kg\":\"80\",\"unresolved\":0}],\"status\":\"PASS\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/civilian-air-taxi/tools/analyze_pack_loss.py",
+            "--check"
+          ],
+          "elapsed_s": 0.2644948340021074,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"CSV_cells\":84810,\"card_summary\":[{\"cases\":1884,\"certified_intervals\":261,\"empty_convex\":1623,\"empty_voltage\":0,\"missions_with_sufficient_mass\":69,\"old_fixed_failures_with_new_mass_interval\":237,\"old_fixed_witness_joint_passes\":24,\"partial_intervals\":0,\"r_ohm_kg\":\"20\",\"unresolved\":0},{\"cases\":1884,\"certified_intervals\":0,\"empty_convex\":665,\"empty_voltage\":1219,\"missions_with_sufficient_mass\":0,\"old_fixed_failures_with_new_mass_interval\":0,\"old_fixed_witness_joint_passes\":0,\"partial_intervals\":0,\"r_ohm_kg\":\"40\",\"unresolved\":0},{\"cases\":1884,\"certified_intervals\":0,\"empty_convex\":0,\"empty_voltage\":1884,\"missions_with_sufficient_mass\":0,\"old_fixed_failures_with_new_mass_interval\":0,\"old_fixed_witness_joint_passes\":0,\"partial_intervals\":0,\"r_ohm_kg\":\"80\",\"unresolved\":0}],\"status\":\"PASS\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/civilian-air-taxi/tools/check_pack_loss.py",
+            "contracts",
+            "--check"
+          ],
+          "elapsed_s": 1.1548926249961369,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"artifacts\":7,\"status\":\"PASS\",\"tamper_refusals\":21}\n"
+        }
+      ],
+      "runtime_versions": {
+        "python311": "Python 3.11.16",
+        "python312": "Python 3.12.14"
+      },
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-21/pack-loss-supporting.json",
+    "original_sha256": "8af45ef68d6804c4b89fa6c5dec3e5227e36d6f19569cde3979aa41cf4d79445",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/civilian-air-taxi/tools/analyze_pack_loss.py"
+          ],
+          "elapsed_s": 0.6251914169988595,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"CSV_cells\":84810,\"card_summary\":[{\"cases\":1884,\"certified_intervals\":261,\"empty_convex\":1623,\"empty_voltage\":0,\"missions_with_sufficient_mass\":69,\"old_fixed_failures_with_new_mass_interval\":237,\"old_fixed_witness_joint_passes\":24,\"partial_intervals\":0,\"r_ohm_kg\":\"20\",\"unresolved\":0},{\"cases\":1884,\"certified_intervals\":0,\"empty_convex\":665,\"empty_voltage\":1219,\"missions_with_sufficient_mass\":0,\"old_fixed_failures_with_new_mass_interval\":0,\"old_fixed_witness_joint_passes\":0,\"partial_intervals\":0,\"r_ohm_kg\":\"40\",\"unresolved\":0},{\"cases\":1884,\"certified_intervals\":0,\"empty_convex\":0,\"empty_voltage\":1884,\"missions_with_sufficient_mass\":0,\"old_fixed_failures_with_new_mass_interval\":0,\"old_fixed_witness_joint_passes\":0,\"partial_intervals\":0,\"r_ohm_kg\":\"80\",\"unresolved\":0}],\"status\":\"PASS\"}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/civilian-air-taxi/tools/check_pack_loss.py",
+            "negative"
+          ],
+          "elapsed_s": 66.45948520902311,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"status\":\"PASS\",\"targeted_forgery_refusals\":22}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/civilian-air-taxi/tools/check_pack_loss.py",
+            "contracts"
+          ],
+          "elapsed_s": 2.1837014999473467,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"artifacts\":7,\"status\":\"PASS\",\"tamper_refusals\":21}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-21/pack-loss-verification.json",
+    "original_sha256": "31917764db4f1004c9992a20c123068f9fc55e7a1ad4e9e93d55f22d3921bc93",
+    "content": {
+      "bound_file_count": 174,
+      "checks": {
+        "FND_artifacts": 7,
+        "FND_graph_refusals": 3,
+        "FND_tamper_refusals": 21,
+        "controls_per_runtime": 21,
+        "native_FND_envelopes": 12,
+        "native_candidate_evaluations": 108000,
+        "native_commands": 7,
+        "native_main_Decimal_outcomes": 7488,
+        "native_scheduled_outcomes": 7800,
+        "native_units_per_runtime": 18,
+        "study_audit_replays": 4,
+        "targeted_scientific_forgery_refusals": 22
+      },
+      "files_sha256": {
+        ".gitignore": "8b79238e4a8c47314831bd23b2f728b22b1a038a3ca4c30a2e1ef29005a450e3",
+        "AGENTS.md": "9a5bb7bb38dd3a2dda71e279c4c3fbf0352b3ad57e0a414ffa4e47c59811f0a4",
+        "README.md": "f888b3b40470dd20f1e48e91324111ece9a36826173049a3f26cd2e6913bc4bd",
+        "architectures/catalog.json": "a6ee2f72116f71a4d9f44dc32a4a63671a49e004d35d72b258cd9929264d29b1",
+        "docs/publication.json": "fba9ea3f02595f8531a22a9cd4219a882b67033aeaf395b54bae5213b82943ee",
+        "docs/references/acceptance.md": "8bb5e7baa200b5c2f9fefb60be12c0043ea6e4aaff1d45b6c21446076f06f800",
+        "docs/references/model.md": "8c61a2402f094921e774dfca4e9ab0bd659323689c6e714e8b5af34ed7db249c",
+        "docs/references/requirements.md": "62ff55df816b5526a6d37b016d8e3d571a8ee764633972030eb377cf86abbdb6",
+        "docs/release-status.json": "900f9fb39872cbc173418b2371342795ee9b8c4de9dcebe423a0cd30248b1d13",
+        "docs/results/2026/11-05/selection.md": "6fa05233faa5e922db4dfbd8994b2defc6ef263c8d3189b47aab72e1cf8ec3ef",
+        "docs/results/2026/11-05/source-export.json": "6bf26a92dd6a118b30c7c3251b3e0b10de036ca8c64b69f0e9fa6834f94dafd5",
+        "docs/results/2026/11-05/verification.json": "1d5cb5c665ad419817f75e372ddad064ca02b36cba14a0a89720f9a58cbb7f4a",
+        "docs/results/2026/11-16/matched-concepts-v1-verification.json": "8d15544275e8768613c8b07fa149f4e108af0705591ad6e8bd83bb05165306c3",
+        "docs/results/2026/11-18/continuous-pack-analysis.artifact.json": "6762f58d3d40135de5325240c221f68152ec6d5602291bd33df87f58f87027c8",
+        "docs/results/2026/11-18/continuous-pack-analysis.json": "f493d5420c77e3bb7747d3293654af87b77c7a2aa54a6418a3a62b8b96ab065b",
+        "docs/results/2026/11-18/continuous-pack-audit.artifact.json": "9bdf67a497951ebe28412ea591e53d973d27e13aaaed311b2f6c2ecfc63e94cd",
+        "docs/results/2026/11-18/continuous-pack-by-route.csv": "940829e6a24034c168e10980fd869b83dfaea2d8a2c7d758e399a40f11b552a0",
+        "docs/results/2026/11-18/continuous-pack-closure-first-failure.json": "e1b28f1447ad0ff56034d011302297845536600e05bbe9b7a374c74f960ec5a9",
+        "docs/results/2026/11-18/continuous-pack-development-controls.json": "1bc680d924066f404eb7289c259c1bc117edc0f05866f9ab4cbfbf6d7579e7b1",
+        "docs/results/2026/11-18/continuous-pack-findings.md": "51f22db17f590979f3c4f10f27a80260c24f262c45b3b6bc77e2e81c78f28047",
+        "docs/results/2026/11-18/continuous-pack-first-phases.json": "9276b54c82f3f3352ed9fa25b7376b2cae10b210d93a86016583a9af2373dbfe",
+        "docs/results/2026/11-18/continuous-pack-fnd.json": "72fc4a80e47a06af06a74fa8d89533f78f605cfdcbb986ffe4b3ed455a60cf05",
+        "docs/results/2026/11-18/continuous-pack-freeze.artifact.json": "91cea6d34e7655e72edf22918d83d0ac352b56092988cae09a3936e46e21c8a6",
+        "docs/results/2026/11-18/continuous-pack-native-baseline.json": "91ba54b4472505def559cd40d6f639d1ab39eda1e26ade075e2982c02a76384a",
+        "docs/results/2026/11-18/continuous-pack-native-final.json": "f080e230502bf66753f1e018950c7e5b428bd906652f12c7492190f24a85dd23",
+        "docs/results/2026/11-18/continuous-pack-replay-python311.json": "d111f0c1c12a2ec1d9d9ebca58f69181732714a7f8c772c8b149273e764d0424",
+        "docs/results/2026/11-18/continuous-pack-replay-python312.json": "30c51f7c6692239721bc04a69a215c749cb3ec81f66a38495190ebcd4fb43372",
+        "docs/results/2026/11-18/continuous-pack-source-review.json": "8f9c272a3f4e9f2ec9e589452f32ad251933ea41c425d6591ad7e7f8d8bf3ea5",
+        "docs/results/2026/11-18/continuous-pack-study.artifact.json": "0fa61340b6bbb3f9343a7dabe1858099088eeb2b60faf7afc0ddab56fc3c7072",
+        "docs/results/2026/11-18/continuous-pack-verification.json": "adad093959a89ed1627490ee0a20e55da897dc7e837f256160214f8baefb2f5e",
+        "docs/results/2026/11-19/analyze_pack_load.py": "015f0d7a39b0a356f654d086941e2f20a4aeaa774df5855574a30559ad0e0013",
+        "docs/results/2026/11-19/check_pack_load.py": "da86cd19a814eeae860331b9b41f08dfb6abe590fddfcd2a03bbb7377a4c5222",
+        "docs/results/2026/11-19/pack-load-analysis.artifact.json": "f6b03b0de3686f89ac886c1f66dbd1d4cfd1ba2251d71daa391a41ccd3323a8e",
+        "docs/results/2026/11-19/pack-load-analysis.json": "8dbfcb715cce82f75b84ccd492869335c8457a3bb7460c40d6ce9668f4628610",
+        "docs/results/2026/11-19/pack-load-audit.artifact.json": "65bcc1f2b2a330a034552ce0a229a161a225d8aefcc62c539179bb5203d3d0ef",
+        "docs/results/2026/11-19/pack-load-cases.csv": "4b1408d5a61e297bf3fc465589a739fd54908bb239a2529ad8c9b07ea54e982f",
+        "docs/results/2026/11-19/pack-load-development-controls.json": "add47b7afabff00d3dc6111080b639412327fa76445afb73ed78f8411c8729ab",
+        "docs/results/2026/11-19/pack-load-findings.md": "7be19b707e22d374b269262ca1aa09dd15d00930666e77cad6a83d6a3b18d82d",
+        "docs/results/2026/11-19/pack-load-first-phases.json": "b28f00af0256b7015298be1bb720ace298a711c95bc82d536c786c6663d0454e",
+        "docs/results/2026/11-19/pack-load-fnd.json": "1ac54a83bd65d11a3f1efce65df238fe4e8b95b8802dd4661391a165175f1130",
+        "docs/results/2026/11-19/pack-load-freeze.artifact.json": "a6dcb6dd04f52cd86f9eac67559dabe2f24d57c45ba3a46025b28cea847425c5",
+        "docs/results/2026/11-19/pack-load-frozen-snapshot.json": "ddf1e7330c9ae71d866f4f6326fa336cb1e06958604c703e11871f7eb79f4924",
+        "docs/results/2026/11-19/pack-load-native-baseline.json": "e2d7121b5b1772b84cb24b1f2e7522a18e41730429eb4a2a40b6a62ee2f73b15",
+        "docs/results/2026/11-19/pack-load-negative-reports.json": "17629807d154fd1fe7fdd8ce48364d232999ea63e65336a728962b3b11f73dd1",
+        "docs/results/2026/11-19/pack-load-profiles.artifact.json": "6ec3760365f5432290fa49e57814d96efb9ddf33a4f278863d41f745b69996c0",
+        "docs/results/2026/11-19/pack-load-replay-python311.json": "8b0fd9da284caef12a80f78ddb1dfe1bd93eb0404008064fe3aa48be1ccb0e06",
+        "docs/results/2026/11-19/pack-load-replay-python312.json": "759f6d234184fe584c4469c3db64f0b0c8a367f8b28f2e5e6c22a34c0f76a83e",
+        "docs/results/2026/11-19/pack-load-runtime-readbacks.json": "0b818d3e1eb4b6e47014642f385339c0e7f68010b7e21468e85afa8e5b91fbbb",
+        "docs/results/2026/11-19/pack-load-source-binding.artifact.json": "b8c3c80cf6b29b2a04fce14511f4d47b32378b47c6515d2a7f6e5d01f21a17d3",
+        "docs/results/2026/11-19/pack-load-storage-end.json": "deb1b930403eaa5689d2eaae96705a490d45852c0184d2edc78fe6552e6f53c7",
+        "docs/results/2026/11-19/pack-load-study.artifact.json": "714db1e6afc9b8f1b8d1910855086e231482b042392a35ee82e6a508fa3516f0",
+        "docs/results/2026/11-19/pack-load-summary.csv": "27bcae5827296f4f57a666b066f7afc359b145e4afa697a2230e2b50984168c9",
+        "docs/results/2026/11-19/pack-load-verification.json": "edf29379cf70900df893955667bbad116961b67eafeb0c90ef9a6ec07d23def5",
+        "docs/results/2026/11-21/pack-loss-analysis.artifact.json": "b9e140bea17a70de0eaf70252ab47192967e6a31a1b965b3d87b93f36d151098",
+        "docs/results/2026/11-21/pack-loss-analysis.json": "9292ad625358d95432109f125dc391d768b03c286ce30f00961db55f23cdc546",
+        "docs/results/2026/11-21/pack-loss-audit.artifact.json": "fb06fd199ca9b93f2e03f93d24037a4c940e91f73abe8a90b2d2c9c634098a7d",
+        "docs/results/2026/11-21/pack-loss-development.json": "69f361bd1005e5291a5d268e8f3d3e8de1d5d965f416b3a5f3ba0eea400f5291",
+        "docs/results/2026/11-21/pack-loss-exact-readback.json": "d6e17fd50dfd1904cca1272e2398e9cd24f61e10b102a5f29a505cd8c3e00b23",
+        "docs/results/2026/11-21/pack-loss-findings.md": "22224e8d8b47e3b802bee204652aee90aa7c4fc9f5b1005f4b1eabaead6168b3",
+        "docs/results/2026/11-21/pack-loss-first.json": "e1380c9648b096ea751074a61d55b80de183f24270da02b83bded82914dcbd61",
+        "docs/results/2026/11-21/pack-loss-fnd.json": "01824c95c08e52a7e2338f9b6faaf643b46eb69814b0127caa6c18e192f37e06",
+        "docs/results/2026/11-21/pack-loss-freeze.artifact.json": "94fa4aefb572564ec09855c2f92f4f530b3f96cfa195050538775a0de6f02924",
+        "docs/results/2026/11-21/pack-loss-frozen-snapshot.json": "3db053d81fe9f0fadac21c4fce5fb9e7d0ae49aa93af4c8dbc5fa3c9379693f9",
+        "docs/results/2026/11-21/pack-loss-lineage.artifact.json": "1cbeeb4c6a4080bb23f4a9a50e40d78cf28dbbbb79fe94c8454f5024f4479bca",
+        "docs/results/2026/11-21/pack-loss-lineage.json": "3e5514c7cae533099340ff474f611feaf95825ea30caf2fee2bd00f363ab32a9",
+        "docs/results/2026/11-21/pack-loss-native.json": "a875ed43e80fb1ac5f21d3fea7097232eab623a2acd085c81135b5c1dfbe75d6",
+        "docs/results/2026/11-21/pack-loss-negative.json": "38850ce6f8a7ce7f41ae75e48395f1aba45d87e2017f6edebe99559ea91b8670",
+        "docs/results/2026/11-21/pack-loss-pins.json": "8eaf9a78987f406169c0b163f353db9dcc9336845b023b9fd86a2af062fddb9c",
+        "docs/results/2026/11-21/pack-loss-profiles.artifact.json": "ebe3a64047a3c6fe5fa7b61df4af3b6e7b668d0931f3ce877add117577f3b40a",
+        "docs/results/2026/11-21/pack-loss-python311.json": "db58652289bf3e9f8ac6e7ef8683c877a5dbfb63483ef167687c5c752ea68b4d",
+        "docs/results/2026/11-21/pack-loss-python312.json": "c3ab52005b1be8798ec93b2001136f3bab7dd9340b22671d768d9c2970382d54",
+        "docs/results/2026/11-21/pack-loss-readbacks.json": "b1a127f2485f1ce0947f3ec896a6c7c81d1b92be6adc8c0978ddffce7269bafd",
+        "docs/results/2026/11-21/pack-loss-source-development-first-refusal.json": "88b5f1d99c185e0bb7eb72b1ceed1ba4abcfb81dd4f94a4ee688794e0ba5152b",
+        "docs/results/2026/11-21/pack-loss-study.artifact.json": "d932664c7c40472c4e29616ffe3be20093059bfadfe473721df44878fefa6acf",
+        "docs/results/2026/11-21/pack-loss-summary.csv": "4d523e6a10ecb6bcc6f6c04456450a1a2b32e3ec147f7cf8b93f0c122ba1adc2",
+        "docs/results/2026/11-21/pack-loss-supporting.json": "8af45ef68d6804c4b89fa6c5dec3e5227e36d6f19569cde3979aa41cf4d79445",
+        "docs/results/2026/11-21/pack-loss-windows.artifact.json": "1242941366554b1a7b01c9c66c1551caf3fbf033b182fd0a4817fa04abdb4571",
+        "docs/results/2026/11-21/pack-loss-windows.csv": "56d33ab85b8f67b993f036eef832a1e590227a754a83888cd2bb8da4813000cf",
+        "docs/sources/01-research-method.md": "4b81599ed7548e9200e8efd3319737c00a8a6ad8f9478b28cfb0787c1cd59d8e",
+        "docs/sources/02-interface-contracts.md": "0f63455ea2dc622dcb3ea37f90b3dc419acb79120f09c9a920577dc908d68499",
+        "docs/sources/AE-02-civilian-air-taxi.md": "5448a409002d1e6596aefca24ff5219efcc600a14299d39af89a09c3ff8265bb",
+        "docs/sources/registry.json": "140fa4abe452773784ea18ef194aa4783ea8b98b1db07c333a5d256b47ae0bf3",
+        "environment.json": "20fd821593c55f796e80cebd720fb42216b900c22bc0009fa599b9dd9a63ade2",
+        "examples/concept-dossier.json": "bd5eac27142f752d2c85147638c4e0ed3e751bf9601a6b84fa57b6e1a3962772",
+        "examples/mission.json": "64122c102bdf2510f1e19cd7a4130c266e39457fc8f4f8ebedd173ba976a96c9",
+        "experiments/main-freeze.json": "3d59e95dc5db7c9583c275658a8748deadd4802627afbf5b3dddcd7189175191",
+        "experiments/main-protocol.json": "624591090968a776ede356cb76cd6065c47f1e66a18d65c9d80fa46b8d701fb7",
+        "experiments/pilot-freeze.json": "556b34362c8698901821b10b4d90893536c76f85a0a2f6a276ee9ce384a08d05",
+        "experiments/pilot-protocol.json": "31abb3e34db4511b52a0bf005312f6c65ed64ca71e1f6522c47efe1f9b204c10",
+        "missions/main.json": "ff8dc95c2be688f87384583de49f2ebaf2c01b6c06abdd3badd0a7a45f1af0e2",
+        "missions/pilot.json": "a79b5614b1441c42ceb8a5811e6a6ce469ba278e82214c562bb8fdf8bd34ac13",
+        "reports/main/analysis.json": "0a8489b8731e53469b25ec8963edd1251bb9db0129ab3fdfdbd946aa8b6a33f6",
+        "reports/main/frontier.csv": "86b5ef56829416e5126efd2fb648a58376fdf18da0b1a54ca6724838c29b3bd8",
+        "reports/main/frontier.svg": "9914b58f2e687089698262b80a9cd3112c9c7cbcc8160ccad08b61d0998b901a",
+        "reports/pilot/analysis.json": "e4ab07eb99d6edd9c586c3b61c7d8ec1840bad6e9f17421af93ee41b33e31174",
+        "reports/pilot/frontier.csv": "2d535fa0a4703a91506b307fffda08721ce61ddaae0ea189a916abfa545399f3",
+        "reports/pilot/frontier.svg": "7f9d15b25c6b88b79f6e93ff165189a0e7cb4140ef38aefda31d229d47391fbf",
+        "reports/thesis.md": "994f1e4b416f96ca6329aac6bbc552925752e95fca2691cd53365f4b43c84407",
+        "results/contracts/analysis.artifact.json": "e90974df20c251c555b59cbe1c140a7ce19af4fd6bc07509db53806dbaab8712",
+        "results/contracts/bundle.json": "45eff7b7ad6c58b645f928187180489b1abad97a206ca6e5c8801b59e3ef775c",
+        "results/contracts/catalog.artifact.json": "4928fd2b1f744cca463f9551a11e10d1c62c4612b2e5fc9a33afcce7feccb4e3",
+        "results/contracts/dataset.json": "b30e60d6dbdc141e51e8f7d6aed57bcb6ad9c3dede05636ba6b87c302f888374",
+        "results/contracts/dossier.artifact.json": "392c27687a9e63bf6404108707b9a70874bc87b3ab4183da631213a03a11da22",
+        "results/contracts/energy.result.json": "62d9a49ec9795b9321d96526d967dd64f630ed8e47870925a5967420859d7e19",
+        "results/contracts/experiment.json": "fd2ea424f89f9c692850a1eb4190a5f72f006628caa47660b8fc9c7d37c0ca1b",
+        "results/contracts/frontier.artifact.json": "ddfaa98115b703fa75cb51213f0c4802ef4530709bde6b3724357e10e8937a5f",
+        "results/contracts/joint.result.json": "c17ac5ae1a064bb44000f2010ca7bc5cdf175e8ec0cb89b9ffd3dc327379d29a",
+        "results/contracts/mass.result.json": "4909822a7a5323843f918312a498c668f164a22e9d44518b877c0247ee70c238",
+        "results/contracts/missions.artifact.json": "c9cbb94c71a6e67e538df81d90f5838ffa68162632306d4ba29f9acb335ddde9",
+        "results/contracts/sequential.result.json": "740c690fbd06351e431335dbb615042fa1c7e42d53a3e8086bc9e91ba71d76b3",
+        "results/contracts/study.artifact.json": "c0e3166019da59fc1b93b5c225f8072d9849d242fe9cddacc415cf009ffcdce0",
+        "results/main/execution.json": "4213654309022411f7d4b5ed598801f7a9b324611336ba22d62c5810036ef87d",
+        "results/main/study.json.gz": "e2bb6e7037aa4228cc5261c68262eab12c0a62550a39881539249622c99ae17b",
+        "results/pilot/execution.json": "919a9c2678a6a541a389d3280cee1ea2cd3c86edbcf6d14eb934aec65662b50a",
+        "results/pilot/study.json.gz": "194e12ed7c37a65f73e7cf646af90407ccddefcc2df46ed6c4e20ba8a5eb40d9",
+        "scripts/analyze.py": "ae339c32aa46ee80dd9f4e4ab97d5ea9f72c6079e6e2cc348fe80b97900e0556",
+        "scripts/check_contracts.py": "83f6e173169fab17b68d019766d4ece56a76a613750b04cc8d21b2191fca8d52",
+        "scripts/export.py": "67182fcd8a34e9bb1bdcd955174215f84e4892cf8562253698efc59d6b953146",
+        "scripts/source_export.py": "d8e7b4fa4b7ffac42cde8e815f41b18706a4adc1c29f65559ed902e49cc709b4",
+        "scripts/study.py": "1b5e703196e7147f8360e0a8d3b79defd05d396ac96d4c44c22db54011b3db63",
+        "scripts/verify.py": "97f2f9a681cf22cc929cd8bc8e8c30a8e22437a210ef2df69193a076c89696d0",
+        "src/civilian_air_taxi/__init__.py": "e966c374b3f70ca822949df59414b887aa8a00356bfcab5655087b532722cd4d",
+        "src/civilian_air_taxi/__main__.py": "0fe6b77eae2081974900dbb735bd7cb6f06f3192ceb93d77c7415580c518747a",
+        "src/civilian_air_taxi/model.py": "f3bd6485fcdc88430fe4e47ad0281fac6b7251d963c3d184138f124781e485b1",
+        "successors/continuous-pack-loss-v1/README.md": "4299d2e85e933f383b90288d07d172bac4163642d4d4207c61653a5803e51686",
+        "successors/continuous-pack-loss-v1/audit.py": "b3afacb1f3b35ce19df3b28a7ab037f09245b4392dfcccecca83e7f06f515f5c",
+        "successors/continuous-pack-loss-v1/freeze.json": "3fbc2f1605100c0f3b75e3d5ca99d0eeb16a8d17627ecb90d11e8641d5e37d28",
+        "successors/continuous-pack-loss-v1/kernel.py": "362d2bdca7ffeb536efb1c109d6e9ab6d80400d447f42613430a3d48a2bb0d6d",
+        "successors/continuous-pack-loss-v1/profiles.json": "c37ec3d64e62ef7d3e50088ea4095655559c961e06dcd558a41ed8c968f5091c",
+        "successors/continuous-pack-loss-v1/protocol.json": "0658d96fad36a2e173e1bce77f9799131e4e4496a2125c150f9c9fbfeedb5d68",
+        "successors/continuous-pack-loss-v1/record.py": "9fb44fe9c5f481969b47f985518e70c3ff4aedbbc4424870c211339f3c5a4c84",
+        "successors/continuous-pack-loss-v1/reference.md": "33ae1e763084588c7cc0c6ea1e5589dc33851266a53918db5e9b147d4dafb676",
+        "successors/continuous-pack-loss-v1/results/audit.json": "fb4e2881bdb945be8f1f8bdec2357ad5586279642d42b28fe56d69204b3de805",
+        "successors/continuous-pack-loss-v1/results/study.json": "a9d7e1bdb8a631b01bd396ae4bca45b0dffe624f47d25e9c115aab09a5cf43e7",
+        "successors/continuous-pack-loss-v1/source-binding.json": "66d104de9be05e17915d00573fdb3e7d4af9581dfa34a7cb902ec915024434bc",
+        "successors/continuous-pack-loss-v1/source.py": "46e14c2085e11673d8bc046ce3494cc144876308b5bb475fde5dc53e08d9fa16",
+        "successors/continuous-pack-loss-v1/study.py": "4a7c2602aa241c90c973498ecdf7f6d100fe259a78f9a6dd70847e8cb0409783",
+        "successors/continuous-pack-loss-v1/tests/unit/test_pack_loss.py": "b94600fe528b82b6920aa02bbceec2707127c1d23d92441d8f540788f864d9f9",
+        "successors/continuous-pack-v1/README.md": "4024678f7b8cab408b7b9b9558167b7f1b84da12fc1a040854c938e5996ddf9a",
+        "successors/continuous-pack-v1/audit.py": "c7a91dd44270d0f3933c20feb159e7ac8462d26e6014b88a649145ca711c3b5d",
+        "successors/continuous-pack-v1/freeze.json": "b3d67f7e292f4076e4b20def3b9539d84bd7717daeff0ce3b75f4bc24e8fc80b",
+        "successors/continuous-pack-v1/protocol.json": "e4a1732dcf08467ff28246887100688ccb5301a8142a6a93c2025754103c943f",
+        "successors/continuous-pack-v1/reference.md": "babbbe8c784e7aaaba531b27fee70290909d3ad1041972603f63fbcb3ba4eff9",
+        "successors/continuous-pack-v1/results/audit.json": "fe3d841e3de48e9b0f4d4aab000e1d1e7aac610a31725317c05bdc0b052b6e94",
+        "successors/continuous-pack-v1/results/study.json": "8a5efb56e2f9d0f175126f4bf44c014bda303ee9e32308d6b92a4dba4ccd2a09",
+        "successors/continuous-pack-v1/solver.py": "811ca6358e805830878012211ca1d2b9bf6b918fb2a2c4cb336934a4afccc2db",
+        "successors/continuous-pack-v1/study.py": "1b4eb0d66abf1f3b5a61d22a4f73f5fbd82df955e85ba3d77f401d0932ec1609",
+        "successors/continuous-pack-v1/tests/test_continuous_pack.py": "0e634659e43d625348bdf2b247995deef415bb784f985eff72e6de7e660ad863",
+        "successors/matched-concepts-v1/README.md": "a1635d95276626dfa73209e26ea6503676e6bb89b342fe25af177ec16b599464",
+        "successors/matched-concepts-v1/diagnose.py": "ef42743e16597b9e4205ba8a351023172e54b8f28bd3b1879923ba9c65f0310f",
+        "successors/matched-concepts-v1/matched_concepts.py": "283c41cfa73265e6d693f23bc2b17ddaf2dd0ba0a1760fd10ae4b31ea3cb47b7",
+        "successors/matched-concepts-v1/protocol.json": "612f36b56332a5379cbd02efa5a9c4af6c0016f28bf3c550227cac0dd627a6ed",
+        "successors/matched-concepts-v1/results/diagnostic.json": "91d19df6299da54d5b30cb58c874d3e318b77438352ae70ef6c12c46d4be7ccb",
+        "successors/matched-concepts-v1/tests/test_matched_concepts.py": "870e3cf74e9d635fff44fcbf8007b6d7c65637d74a2a378fb2181f0a02237327",
+        "successors/pack-load-history-v1/README.md": "c2e0c24c9b01c8b66ba1cb3c062190bd228caca535b22188c3896226b1fb040f",
+        "successors/pack-load-history-v1/audit.py": "6bc10b55c53b3dc349f80577f8b15ea583919b865b6e3a50733998e77ec8a613",
+        "successors/pack-load-history-v1/common.py": "9f852bd333582a461f7e5e6bd668e9d5e91253c1e0342c9cc4edb1d7f91dea9d",
+        "successors/pack-load-history-v1/freeze.json": "88a7b9f07c785761d053294304c675aec08bca0e339a1112ce9458d4079c871c",
+        "successors/pack-load-history-v1/inputs.json": "41d3119dc7d513e507a6a3fafddfc847886fe71f4765e8899dfee2e3816339ea",
+        "successors/pack-load-history-v1/kernel.py": "91a3420ce0153be500db5030e95bbeaf9699b22b130106ee9e7b97587584cb9d",
+        "successors/pack-load-history-v1/profiles.json": "7b008d68597109c6c79f05a23b945eb3243042690f75936c392510ae0c716df5",
+        "successors/pack-load-history-v1/protocol.json": "d5ee0f5a1f3e24ec7b710eeef1838d591a6b6084c942329a915392e133fb282b",
+        "successors/pack-load-history-v1/reference.md": "a73fe6444e4241588872f21cbd0936cb5499c950a92fdddee763494307d0aa79",
+        "successors/pack-load-history-v1/results/audit.json": "9be26c5c5f49aa98cd81f96a549764f71ac38e4418456118e8041496c3ffbc21",
+        "successors/pack-load-history-v1/results/study.json": "9bac1bc367df2c8c9ad67b1f32f67bf0d89979d5a2ab63ed23740567ac63fffe",
+        "successors/pack-load-history-v1/source-binding.json": "faa5bf7be70f18d420efb25d38c45ea49c8e7ab4cf50da7e1c67fa355a8a956b",
+        "successors/pack-load-history-v1/source-review.json": "7fed9644ec1dd81460d6581f08cd9764394f6212ed413be6257e7bc01fd1d71a",
+        "successors/pack-load-history-v1/source.py": "40eea2ce9c30ddebb6f8c2d4e16f739e3b744f659355d1f26ecfb69659691830",
+        "successors/pack-load-history-v1/study.py": "777493a95b108b23d8ade59ddd1ec34d1913bb602c8b11db6e3f8862de38a1da",
+        "successors/pack-load-history-v1/tests/test_pack_load.py": "0fc341c880ed9d50c24a1ac692d29dd317582040457c5de9615406d2f8c99971",
+        "tests/unit/test_invariants.py": "8c2ace9ea6615ede8ea04306fd7c05ab6cca847661ff2f133c166e0f150f85c8",
+        "tools/analyze_continuous_pack.py": "667060e634ba5e4702c5b57f21c77d4b6d124e4a17f71c4efc635333dc95cf63",
+        "tools/analyze_pack_loss.py": "76d5b0ef43d0aa9c9a61963d01da12de2de793bdb7390979df357c6816fba07a",
+        "tools/check_pack_loss.py": "a905ea9282fc7bf5e3a20a7ec073e1284be2796501904befd0f4aa73483a0def"
+      },
+      "global_feasibility": "insufficiently_modeled",
+      "limits": [
+        "Hypothetical sensitivity inputs,not physical battery or aircraft evidence",
+        "No thermal/voltage/chemical cutoff delivery model",
+        "Unknown transition,fatigue,load paths,faults prevent global feasibility",
+        "No empirical holdout or independent specimens",
+        "No new installed cooler,mass or electrical resource",
+        "No EN02cell-to-pack transfer or native model replacement",
+        "No global objective optimum,certification,hardware authority or laptop merge"
+      ],
+      "native_or_consumer_admission": false,
+      "new_branches_commits_pushes_PRs": false,
+      "new_environments": 0,
+      "new_measurements": 0,
+      "new_source_bodies": 0,
+      "operating_authority": "none",
+      "physical_cooling_resource_identified": false,
+      "physical_validation": false,
+      "recovered_laptop_data_inspected_or_merged": false,
+      "runtime_versions": {
+        "python311": "Python 3.11.16",
+        "python312": "Python 3.12.14"
+      },
+      "schema_version": "ae02-pack-loss-verification/1",
+      "scientific_counts": {
+        "CSV_cells": 84810,
+        "CSV_rows": 5655,
+        "CSV_tables": 2,
+        "FND_artifacts": 7,
+        "FND_graph_refusals": 3,
+        "FND_tamper_refusals": 21,
+        "certified_intervals": 261,
+        "convex_exclusions": 2288,
+        "coupled_cases": 5652,
+        "discovery_queries": 12843,
+        "global_feasibility": "insufficiently_modeled",
+        "inherited_native_domain_inclusions": 5652,
+        "missions_with_mass_window": 69,
+        "old_fixed_failures_with_new_mass_window": 237,
+        "old_noninterval_conditions_retained": 5028,
+        "physical_validation": false,
+        "selected_supports": 2549,
+        "source_conditions": 6912,
+        "source_intervals": 1884,
+        "sufficient_inner_points": 522,
+        "targeted_scientific_forgery_refusals": 22,
+        "voltage_exclusions": 3103
+      },
+      "scientific_pins": {
+        "freeze.json": "3fbc2f1605100c0f3b75e3d5ca99d0eeb16a8d17627ecb90d11e8641d5e37d28",
+        "results/audit.json": "fb4e2881bdb945be8f1f8bdec2357ad5586279642d42b28fe56d69204b3de805",
+        "results/study.json": "a9d7e1bdb8a631b01bd396ae4bca45b0dffe624f47d25e9c115aab09a5cf43e7"
+      },
+      "served_power_trajectory": false,
+      "source_export_fresh_installation": "NOT_EXECUTED_storage_guard_failed",
+      "source_tree_copies": 0,
+      "status": "PASS",
+      "unfrozen_source_label_refusal_preserved": true,
+      "verification": {
+        "Git_identity_fields_preserved": 96,
+        "frozen_files_preserved": 11,
+        "maximum_new_evidence_bytes": 33554432,
+        "navigation_only_changes": [
+          "README.md",
+          "civilian-air-taxi/README.md",
+          "research-workspace.json"
+        ],
+        "navigation_targets": 417,
+        "new_evidence_bytes_before_receipts": 5673904,
+        "other_repository_statuses_preserved": 23,
+        "prior_bindings_reopened": 14470,
+        "protected_owner_files_preserved_except_README": 132,
+        "root_tests": 18,
+        "scientific_counts": {
+          "CSV_cells": 84810,
+          "CSV_rows": 5655,
+          "CSV_tables": 2,
+          "FND_artifacts": 7,
+          "FND_graph_refusals": 3,
+          "FND_tamper_refusals": 21,
+          "certified_intervals": 261,
+          "convex_exclusions": 2288,
+          "coupled_cases": 5652,
+          "discovery_queries": 12843,
+          "global_feasibility": "insufficiently_modeled",
+          "inherited_native_domain_inclusions": 5652,
+          "missions_with_mass_window": 69,
+          "old_fixed_failures_with_new_mass_window": 237,
+          "old_noninterval_conditions_retained": 5028,
+          "physical_validation": false,
+          "selected_supports": 2549,
+          "source_conditions": 6912,
+          "source_intervals": 1884,
+          "sufficient_inner_points": 522,
+          "targeted_scientific_forgery_refusals": 22,
+          "voltage_exclusions": 3103
+        },
+        "status": "PASS",
+        "storage_end": {
+          "command": [
+            "{bin}/python3.11",
+            "{storage_guard}",
+            "preflight",
+            "--need-gib",
+            "4"
+          ],
+          "elapsed_s": 0.08019574999343604,
+          "returncode": 2,
+          "stderr": "",
+          "stdout": "Free: 6.4 GiB; required including reserve: 34.0 GiB\n"
+        },
+        "storage_exception": false,
+        "storage_start": {
+          "command": [
+            "{bin}/python3.11",
+            "{storage_guard}",
+            "preflight",
+            "--need-gib",
+            "4"
+          ],
+          "elapsed_s": 0.09057754196692258,
+          "returncode": 2,
+          "stderr": "",
+          "stdout": "Free: 6.2 GiB; required including reserve: 34.0 GiB\n"
+        },
+        "unchanged_prior_bindings": 14467
+      },
+      "version": "ae02/continuous-pack-loss/1.0.0"
+    }
+  }
+]
