@@ -1,0 +1,65 @@
+{
+  "study": "ae02/cell-trace-mission-2c/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "936b0125ecdab271fd23c9198adad76dacbd8d7abd7e64e7559ec4bcff75dfd6",
+  "sources": {
+    "prior_consumer_receipt_sha256": "8c13ab031394c67a9a356b436b3bb8c7207a907e142292347161cb6c628c913e",
+    "load_profiles_sha256": "c37ec3d64e62ef7d3e50088ea4095655559c961e06dcd558a41ed8c968f5091c",
+    "compliance_outcomes_sha256": "b10ddbbd09f473915dabc35d9af1acf2ac1dd5b533d204571400b9d77031f141",
+    "producer_2c_receipt_sha256": "4079ebe9e2953b8756b3cd6b9601e8365b3a4f6a50cc419f8608fa20cec3b39f",
+    "producer_thermal_receipt_sha256": "6a69af76b02c7772860d0f1fd062f926e1891344d8da32c581ab1432c525156a",
+    "producer_2c_extract_sha256": "1d5fa334dc31a709351b1da0543375b595df625bfe46296011fcb94dcd6a331f",
+    "publisher_doi": "10.17632/kxsbr4x3j2.2",
+    "publisher_license": "CC BY 4.0",
+    "traces": 108,
+    "additional_2C_traces": 36,
+    "physical_cell_specimens": 18,
+    "native_samples": 211941
+  },
+  "primary": {
+    "certified_mass_windows": 253,
+    "represented_synthetic_missions": 69,
+    "kept_compliance_exclusions": 8,
+    "active_cell_mass_fraction": "4/5",
+    "electrical_cutoff_V": 3,
+    "modeled_voltage_offset_halfwidth_V": 0.025,
+    "authored_surface_rise_allowance_K": 5,
+    "independent_surface_reading_offset_halfwidth_K": 0.25,
+    "favorable_electrical_max_fraction_bp": {"listed": [8464,8465], "every_order": [7300,7301]},
+    "all_six_electrical_max_fraction_bp": {"listed": [4333,4334], "every_order": [4039,4040]},
+    "favorable_surface_5K_max_fraction_bp": {"listed": [4584,4585], "every_order": [4292,4293]},
+    "all_six_surface_5K_comparisons_without_complete_trace_set": 3036,
+    "full_demand_exclusions": {"electrical": 6072, "surface_5K": 6072},
+    "shortest_ledger_s_rounded": 1113.478,
+    "warm_LG_2C_longest_favorable_electrical_horizon_s_rounded": 1367.535,
+    "warm_LG_2C_common_adverse_electrical_horizon_s_rounded": 977.842
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "reproduced_prior_electrical_choices": 6072,
+    "independent_cubic_exclusions": {"prior": 20054, "electrical": 25508, "surface_5K": 13730},
+    "independent_positive_mass_witnesses": {"prior": 5000, "electrical": 5000, "surface_5K": 2994},
+    "focused_tests_per_runtime": 3,
+    "owner_unit_tests": 18,
+    "owner_native_candidate_audits": 103680,
+    "owner_native_scheduled_outcomes": 7488,
+    "owner_native_maximum_normalized_residual": 3.684687927421312e-16,
+    "gitless": {
+      "primary_replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "files": 31,
+      "bytes": 10452185,
+      "denial_probes": ["socket creation", "DNS", "original workspace reads", "file writes", "directory creation"],
+      "tamper_refusals": ["wrong freeze pin", "changed EN-02 extract", "changed first attempt", "out-of-domain power fraction"]
+    }
+  },
+  "files_sha256": {
+    "successors/cell-trace-mission-2c-v1/freeze.json": "936b0125ecdab271fd23c9198adad76dacbd8d7abd7e64e7559ec4bcff75dfd6",
+    "successors/cell-trace-mission-2c-v1/results/first-attempt.json": "3011356bc777aab337b5d4c94f44862ddd0fbbdbfd1265cf196a8c1075662972",
+    "successors/cell-trace-mission-2c-v1/results/study.json": "f3c1b9605ef2eac34ae8968accd47cd7a3818d4ab74cb14cb4c572122602f76e",
+    "successors/cell-trace-mission-2c-v1/results/audit.json": "ab94cd55cc684b97711cb5bff19e15718d841874fff64a3f5121b0b404ec5df5",
+    "successors/cell-trace-mission-2c-v1/results/export-manifest.json": "5f392af6b1f0af3914e87be31e890686f5140bd5e0879f120bd6a9f5adcb4be9",
+    "docs/results/2026/11-27/cell-trace-mission-2c-findings.md": "197d76e17bfdccd5275f89fdfd5bc1790e8a2dd2da9c096e782f432d9beb1ee2"
+  },
+  "remaining_scientific_evidence": "Actual pack heat rejection, variable-current duty, voltage and current sharing, converter losses, calibrated engineering parameters and physical flight."
+}

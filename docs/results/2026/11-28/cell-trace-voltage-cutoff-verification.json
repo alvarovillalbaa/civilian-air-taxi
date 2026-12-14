@@ -1,0 +1,108 @@
+{
+  "status": "PASS",
+  "study": "ae02/cell-trace-voltage-cutoff/1.0.1",
+  "date": "2026-11-28",
+  "checkout_head": "48e7fbd01370c4b0af3c45c50f07110d75351243",
+  "freeze_sha256": "8f4c7ac25aa442c7d178c8b51793555dd40c4f2e829600aad910145aaf68b154",
+  "study_sha256": "1010be16ceea86f10e82ae9b522c93a641cf22691aeb6bd4ebd79fff4aa8308a",
+  "source": {
+    "stanford_doi": "10.17632/kxsbr4x3j2.2",
+    "publisher_license": "CC BY 4.0",
+    "matched_model": "LG M50",
+    "rate_labels_C": [
+      1,
+      2,
+      3
+    ],
+    "ambient_C": [
+      5,
+      25
+    ],
+    "cutoff_V": [
+      3,
+      3.1,
+      3.2
+    ],
+    "earlier_discharge_budget_s": [
+      0,
+      300
+    ],
+    "producer_band_receipt_sha256": "544bf920c6f9db94992fed8154bc124aa2a364a317abc299945ac11e848774c5"
+  },
+  "primary": {
+    "every_order_25C_zero_early_best_cell_bp": {
+      "at_3V": [
+        7300,
+        7301
+      ],
+      "at_3_2V": [
+        4299,
+        4300
+      ]
+    },
+    "every_order_25C_zero_early_strict_losses_with_duration": 232,
+    "every_order_25C_zero_early_all_six_bp": [
+      4039,
+      4040
+    ],
+    "every_order_25C_zero_early_best_cell_joint_5K_bp": [
+      4292,
+      4293
+    ],
+    "every_order_5C_300s_all_six_supported_at_3V": 232,
+    "every_order_5C_300s_all_six_supported_at_3_2V": 0,
+    "every_order_5C_300s_all_six_maximum_duration_cutoff_V_rounded": 3.181606393,
+    "every_order_5C_300s_all_six_cutoff_ceiling_attained": true
+  },
+  "deviation": {
+    "first_capture_failed": true,
+    "initial_freeze_sha256": "a5562732216ff52f731952d2f4942f2e710c6b97f71d50a44d7fbd0eee373008",
+    "resolution": "Encode exact rational voltage ceilings as canonical strings in successor and audit. The solver and study design are inherited."
+  },
+  "checks": {
+    "owner_unit_tests_passed": 18,
+    "workspace_unit_tests_passed": 23,
+    "native_verification": {
+      "candidate_evaluations": 103680,
+      "scheduled_outcomes": 7488,
+      "independent_accounting": "PASS",
+      "frontier_audit": "PASS",
+      "unsupported_region_audit": "PASS"
+    },
+    "independent_audit": {
+      "cubic_exclusions_checked": 36318,
+      "duration_ceilings_checked": 8096,
+      "higher_cutoff_comparisons": 16192,
+      "matched_traces": 36,
+      "nominal_parity_checks": 8096,
+      "source_samples": 70218,
+      "status": "PASS",
+      "structural_windows": 253,
+      "study_sha256": "1010be16ceea86f10e82ae9b522c93a641cf22691aeb6bd4ebd79fff4aa8308a"
+    },
+    "export_files": 74,
+    "replay_python": "Python 3.11.16",
+    "audit_python": "Python 3.12.14",
+    "incorrect_pin_refusals": 2
+  },
+  "evidence_scope": "Exact voltage-dependent eligibility and continuous mass brackets for authored load and structural windows using measured fixed-rate cell traces. Variable-current pack behavior, installed cooling and actual aircraft operation remain open.",
+  "files_sha256": {
+    "successors/cell-trace-voltage-cutoff-v1/README.md": "eb2f44001c873fb529b37f0d246b89180db0d59718d40f875d09f9a126f95703",
+    "successors/cell-trace-voltage-cutoff-v1/audit_voltage_cutoff.py": "611728f01e314952978fd97b19a5cd2a8c73a4a18789fef862962a2270049ed8",
+    "successors/cell-trace-voltage-cutoff-v1/freeze.json": "a5562732216ff52f731952d2f4942f2e710c6b97f71d50a44d7fbd0eee373008",
+    "successors/cell-trace-voltage-cutoff-v1/protocol.json": "4cd40fb553b56053785a49f5eac8edb8f409795bfad922a91108e50e38ef7819",
+    "successors/cell-trace-voltage-cutoff-v1/results/capture-failure.json": "6a7bde92050dc1d9854135a238fcafde8fa9faac3261871f4264f8d481617cb5",
+    "successors/cell-trace-voltage-cutoff-v1/results/first-attempt.json": "017919209e2903fc8213488268cf5fea6ad397611deb0aaae8dd04ed6c909143",
+    "successors/cell-trace-voltage-cutoff-v1/run_voltage_cutoff.py": "8a4bc7fae9de094b0620e56d57fb67b03467650652eaa28851c627a3acfdffeb",
+    "successors/cell-trace-voltage-cutoff-v1.0.1/README.md": "13528a5ad6afa03ec48749443220c09a26e8fe20cd7ad6881b30ddbb24e149bc",
+    "successors/cell-trace-voltage-cutoff-v1.0.1/audit_cutoff_serialized.py": "223c9951596475c36989b0d3c18830a96135459e9952698a815cc02157b5694e",
+    "successors/cell-trace-voltage-cutoff-v1.0.1/freeze.json": "8f4c7ac25aa442c7d178c8b51793555dd40c4f2e829600aad910145aaf68b154",
+    "successors/cell-trace-voltage-cutoff-v1.0.1/protocol.json": "dc5335e847aee9c5f719be73a9b2d8806591d08a014ab9f5f300098c6c4c4de2",
+    "successors/cell-trace-voltage-cutoff-v1.0.1/results/audit.json": "24ec7816207e5df54af53063dd01b3e0026ddbda43c140bc48e2420cc6adde69",
+    "successors/cell-trace-voltage-cutoff-v1.0.1/results/export-manifest.json": "6efe00ac53a257420cfb877aca6981f48be3373a6dc5f3358e20a9a91922ab6f",
+    "successors/cell-trace-voltage-cutoff-v1.0.1/results/first-attempt.json": "6f8d462838143ada7a89d0bce5a8207c7887244b4eaed1d81cc268b7fd5fc579",
+    "successors/cell-trace-voltage-cutoff-v1.0.1/results/study.json": "1010be16ceea86f10e82ae9b522c93a641cf22691aeb6bd4ebd79fff4aa8308a",
+    "successors/cell-trace-voltage-cutoff-v1.0.1/run_cutoff_serialized.py": "106244ef0f9d91b5dff6847de1210fa4fa1a7143640bd7d0d3c7705511b0b08e",
+    "docs/results/2026/11-28/cell-trace-voltage-cutoff-findings.md": "b5753892ef1e1752862cbab2808f5ad8fb93ddbbe2a8593a436fc3340c06b36e"
+  }
+}

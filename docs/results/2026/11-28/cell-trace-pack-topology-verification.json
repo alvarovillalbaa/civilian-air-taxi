@@ -1,0 +1,152 @@
+{
+  "checkout_head": "48e7fbd01370c4b0af3c45c50f07110d75351243",
+  "checks": {
+    "AE-02_unit_tests": 18,
+    "AE-02_verifier": "PASS",
+    "EN-02_unit_tests": 25,
+    "audit_counts": {
+      "eligible": 2544,
+      "independent_flow_cells": 456,
+      "independent_witnesses": 2,
+      "panels": 4048,
+      "rating_band_certificates": 20352,
+      "voltage_certificates": 5088
+    },
+    "byte_identical_replay": "504d10be37c2de28f2699ed62a929f9acbd263373c59b5fb1d41fa28a4d915d0",
+    "export_bytes": 45561092,
+    "export_files": 160,
+    "incorrect_pin_refusals": 2,
+    "isolation_probes_per_run": 5,
+    "successor_unit_tests": 4,
+    "workspace_unit_tests": 23
+  },
+  "date": "2026-11-28",
+  "en02_checkout_head": "1c5ff09917a07c2445f23d378ee9869cae766311",
+  "evidence_scope": "Complete whole-string screen using inherited fixed-current cell data, proportional packaging and two authored voltage bands. Cross-panel common series counts refer to voltage admission. Shared physical sizing, wiring, pack thermal behavior and current sharing remain open.",
+  "files_sha256": {
+    "docs/results/2026/11-28/cell-trace-pack-topology-findings.md": "29505b1e5dc9d171540a9ca3afd7e122b10fba1888713a67dd00a8f9ae808881",
+    "successors/cell-trace-pack-topology-v1/README.md": "cbb19ab9955880b3b192cb4adaa0e8e481329a522ec017bf0530506504e4e953",
+    "successors/cell-trace-pack-topology-v1/audit_topology.py": "0f66e40a70bd3bf9c7be06a27fea7f264370f09cdf9826a9a03bb72593cc21a2",
+    "successors/cell-trace-pack-topology-v1/freeze.json": "14908c5bb4be28d39c11c6899e05eae428973dfd4bbc0459bc79378ea1b0fd42",
+    "successors/cell-trace-pack-topology-v1/protocol.json": "c55c60f9b1ba660d335cd491b1585ff323b2a11506c1eddc813069bfd446e3e0",
+    "successors/cell-trace-pack-topology-v1/results/audit.json": "79026d02bead7a60285c27ec01b7f762f7115f9a1e4c44fed54f6fe69ca55fce",
+    "successors/cell-trace-pack-topology-v1/results/export-manifest.json": "e6a602a374be33b268bdbf3f14daf8928193ddd4f8a1b43c16b571370bbd575a",
+    "successors/cell-trace-pack-topology-v1/results/first-attempt.json": "ce78525e1ce1813c20a0cd72d30b9bc992240f3c08e6c55e9388b90528778cfe",
+    "successors/cell-trace-pack-topology-v1/results/study.json": "504d10be37c2de28f2699ed62a929f9acbd263373c59b5fb1d41fa28a4d915d0",
+    "successors/cell-trace-pack-topology-v1/run_topology.py": "fc4e2901a6d8d2f8791aedec1b7405c7f87b72626c717af4b312b67cc1afa8b4",
+    "successors/cell-trace-pack-topology-v1/tests/test_topology.py": "734582bcb8f896547b6d6be3e270de3c4dcb67d36e22cc395e4a84373b1177ce"
+  },
+  "freeze_sha256": "14908c5bb4be28d39c11c6899e05eae428973dfd4bbc0459bc79378ea1b0fd42",
+  "primary": {
+    "common_voltage_series": {
+      "600-800": {
+        "common_series": [],
+        "lower_limiting_panel": [
+          6506,
+          300,
+          "5/surface_5K/best_cell"
+        ],
+        "max_lower_series": 200,
+        "min_upper_series": 196,
+        "upper_limiting_panel": [
+          4,
+          0,
+          "25/surface_5K/best_cell"
+        ],
+        "voltage_only_cover_series": [
+          196,
+          202
+        ]
+      },
+      "600-850": {
+        "common_series": [
+          200,
+          201,
+          202,
+          203,
+          204,
+          205,
+          206,
+          207,
+          208
+        ],
+        "lower_limiting_panel": [
+          6506,
+          300,
+          "5/surface_5K/best_cell"
+        ],
+        "max_lower_series": 200,
+        "min_upper_series": 208,
+        "upper_limiting_panel": [
+          4,
+          0,
+          "25/surface_5K/best_cell"
+        ],
+        "voltage_only_cover_series": [
+          208
+        ]
+      }
+    },
+    "highest_load_witness": {
+      "band": "600-800",
+      "load_bp": 8687,
+      "parent_index": 876,
+      "rating": "50Wh_2000W",
+      "witness": {
+        "battery_terminal_V": [
+          "1049259797614747817695605958588916277769/1677386055680000000000000000000000000",
+          "38966335296630859/50000000000000"
+        ],
+        "buffer_kg": "43668396114140666593/1152921504606846976",
+        "parallel": 109,
+        "series": 200
+      }
+    },
+    "summary": {
+      "50": {
+        "20Wh_1000W": {
+          "600-800": {
+            "continuous_exclusion": 172,
+            "feasible": 2372
+          },
+          "600-850": {
+            "continuous_exclusion": 172,
+            "feasible": 2372
+          }
+        },
+        "50Wh_2000W": {
+          "600-800": {
+            "continuous_exclusion": 49,
+            "feasible": 2495
+          },
+          "600-850": {
+            "continuous_exclusion": 49,
+            "feasible": 2495
+          }
+        }
+      },
+      "90": {
+        "20Wh_1000W": {
+          "600-800": {
+            "continuous_exclusion": 2544
+          },
+          "600-850": {
+            "continuous_exclusion": 2544
+          }
+        },
+        "50Wh_2000W": {
+          "600-800": {
+            "continuous_exclusion": 2544
+          },
+          "600-850": {
+            "continuous_exclusion": 2544
+          }
+        }
+      }
+    }
+  },
+  "source_receipt_sha256": "290ded7d06958c4d6e33af19c52c1e551290cfd23837b4ef65f65717373c6b07",
+  "status": "PASS",
+  "study": "ae02/cell-trace-pack-topology/1.0.0",
+  "study_sha256": "504d10be37c2de28f2699ed62a929f9acbd263373c59b5fb1d41fa28a4d915d0"
+}

@@ -1,0 +1,38 @@
+{
+  "artifact_id": "ae02-continuous-pack-v1-analysis",
+  "artifact_type": "continuous-battery-mass-analysis",
+  "evidence_class": "synthetic_fixture",
+  "limitations": [
+    "Reused hypothetical main missions and coefficients; no new untouched observations.",
+    "Only the battery mass coordinate is continuous; geometry, power rating and all other native assumptions stay fixed.",
+    "Root certificates cover a real coefficient extension, with native point/witness checks; no bit-exact boundary or physical uncertainty claim.",
+    "Unknown transition, fatigue, load paths, fault behavior and empirical calibration prevent global aircraft feasibility.",
+    "No global objective optimization, physical operation, current-source export or fresh installation."
+  ],
+  "payload_path": "docs/results/2026/11-18/continuous-pack-analysis.json",
+  "payload_schema": "urn:ae02:continuous-pack:analysis:1.0.0",
+  "payload_sha256": "f493d5420c77e3bb7747d3293654af87b77c7a2aa54a6418a3a62b8b96ab065b",
+  "producer_version": "ae02.continuous-pack.1.0.0",
+  "project_id": "AE-02",
+  "provenance": {
+    "created_at": "2026-11-18T18:14:46.270458+00:00",
+    "parent_artifact_ids": [
+      "ae02-continuous-pack-v1-freeze"
+    ],
+    "producer_revision": "freeze-sha256:b3d67f7e292f4076e4b20def3b9539d84bd7717daeff0ce3b75f4bc24e8fc80b",
+    "source_refs": [
+      "successors/continuous-pack-v1/protocol.json",
+      "successors/continuous-pack-v1/freeze.json",
+      "missions/main.json",
+      "architectures/catalog.json"
+    ]
+  },
+  "schema_version": "0.1.0",
+  "units": {
+    "mass_kg": "kg",
+    "power_W": "W",
+    "required_Wh": "Wh",
+    "root_coordinate": "sqrt(kg)",
+    "usable_specific_energy_Wh_kg": "Wh/kg"
+  }
+}

@@ -1,0 +1,4 @@
+r_ohm_kg,cases,certified_intervals,partial_intervals,empty_voltage,empty_convex,unresolved,missions_with_sufficient_mass,old_fixed_witness_joint_passes,old_fixed_failures_with_new_mass_interval
+20,1884,261,0,0,1623,0,69,24,237
+40,1884,0,0,1219,665,0,0,0,0
+80,1884,0,0,1884,0,0,0,0,0

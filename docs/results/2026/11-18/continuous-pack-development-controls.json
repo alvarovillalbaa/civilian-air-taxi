@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "new_unit_controls": 16,
+  "primitive_fixture_comparisons": 206,
+  "maximum_decimal_relative_reconstruction_error": 7.267470460990456e-16,
+  "stage": "Before freeze; six exposed example concept fixtures only; no main study outcome generated."
+}

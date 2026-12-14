@@ -1,0 +1,65 @@
+{
+  "study": "ae02/cell-trace-mission/1.0.0",
+  "status": "PASS",
+  "freeze_sha256": "93b520b6d466d049139a3d0d513659e2fa5a5409e3252edadd2008177b2286b9",
+  "sources": {
+    "ae02_compliance_receipt_sha256": "f267ad9c089b2d6f142c6f093a8e7bbfc6e6a2654ee9725fba83ba975fd20404",
+    "ae02_compliance_outcomes_sha256": "b10ddbbd09f473915dabc35d9af1acf2ac1dd5b533d204571400b9d77031f141",
+    "ae02_load_profiles_sha256": "c37ec3d64e62ef7d3e50088ea4095655559c961e06dcd558a41ed8c968f5091c",
+    "en02_producer_receipt_sha256": "f17ba12e1d3973e9bc919bc1a7538d18460e5e70d9f835bb4e5fc294a6e39df6",
+    "en02_trace_extract_sha256": "b0ad245b934f36bfb2184ec32f4d59eebf410c0873b0a348b47ab9a1df64490d",
+    "en02_predecessor_outcomes_sha256": "4782d118749f7b52189e826c35cfd529d918b6698b9dcaf8fa96d0c126385db4",
+    "publisher_doi": "10.17632/kxsbr4x3j2.2",
+    "publisher_license": "CC BY 4.0",
+    "traces": 72,
+    "physical_cells": 18,
+    "samples": 154170
+  },
+  "primary": {
+    "evaluated_mass_windows": 253,
+    "represented_synthetic_missions": 69,
+    "earlier_compliance_exclusions_retained": 8,
+    "active_cell_mass_fraction": "4/5",
+    "distinct_phase_ledger_order_arms": 18,
+    "lowest_voltage_V": 3.0,
+    "voltage_offset_halfwidth_V": 0.025,
+    "cases_bounded_below_full_demand": 6072,
+    "favorable_maximum_fraction_bp": {"listed": [4588, 4589], "every_order": [4299, 4300]},
+    "all_cell_maximum_fraction_bp": {"listed": [4333, 4334], "every_order": [4039, 4040]},
+    "source_limited_3C_duration_s_display": 1066.603,
+    "shortest_ledger_duration_s_display": 1113.478,
+    "every_positive_witness_label_rate": 1,
+    "favorable_upper_fraction_if_all_mass_is_cells": "4589/8000",
+    "max_computational_bracket_width_bp": 2
+  },
+  "checks": {
+    "capture_python": "3.12.14",
+    "independent_lower_power_witnesses": 5000,
+    "independent_fixed_rate_upper_exclusions": 20054,
+    "elapsed_time_parity_with_en02_voltage_only_arm": true,
+    "focused_unit_tests_per_interpreter": 5,
+    "ae02_native_unit_tests": 18,
+    "ae02_native_candidate_audits": 103680,
+    "ae02_native_scheduled_outcomes": 7488,
+    "ae02_native_maximum_normalized_residual": 3.684687927421312e-16,
+    "gitless_replay": {
+      "replay_python": "3.11.16",
+      "independent_audit_python": "3.12.14",
+      "files": 16,
+      "logical_bytes": 7797392,
+      "sha256_manifest_sha256": "89af75103730033cdcfc7e4e288862c324e5f4b5c543fec2ba40cf99dd77f3d2",
+      "both_source_and_staged_hashes_verified": true,
+      "byte_identical_study": true,
+      "denial_probes": ["socket creation", "DNS", "original checkout read", "file write", "directory creation"],
+      "tamper_refusals": ["wrong freeze pin", "changed producer trace", "changed capture marker", "impossible upper fraction"]
+    },
+    "git_diff_check": "PASS"
+  },
+  "files_sha256": {
+    "successors/cell-trace-mission-v1/freeze.json": "93b520b6d466d049139a3d0d513659e2fa5a5409e3252edadd2008177b2286b9",
+    "successors/cell-trace-mission-v1/results/first-attempt.json": "48391b7006b2a7e5d45c4cbc344d92c93f00d852a4490b4608e5614b1bfc7d26",
+    "successors/cell-trace-mission-v1/results/study.json": "007a4e3f24f20067fc895a6a13cdfc5c60fe56906f5a2f9b41c4ebf3a8e6293a",
+    "docs/results/2026/11-26/cell-trace-mission-findings.md": "460a43ea8efa6e736182774b56834c47af4679f76d6a78c63b0bc24e5dc8c51d"
+  },
+  "scope": "Conditional load-fraction bounds on inherited synthetic mass windows with measured fixed-rate cell traces, ideal delivery and excess-power sink. Different duty response, pack implementation, aircraft flight chronology and physical operating feasibility remain open."
+}

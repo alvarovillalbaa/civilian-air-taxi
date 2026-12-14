@@ -1,0 +1,323 @@
+{
+  "checkout_head": "48e7fbd01370c4b0af3c45c50f07110d75351243",
+  "checks": {
+    "AE-02_unit_tests": 18,
+    "AE-02_verifier": "PASS",
+    "audit_counts": {
+      "eligible": 2544,
+      "independent_flow_cells": 284592,
+      "independent_resource_certificates": 246,
+      "panels": 4048,
+      "rating_certificates": 10176,
+      "resource_certificates": 30528,
+      "windows": 253
+    },
+    "byte_identical_replay": "60506163656efdfc797a4fd0622c13064b9354f17ac88b98c23cefeb48acdea4",
+    "export_bytes": 38175528,
+    "export_files": 136,
+    "incorrect_pin_refusals": 2,
+    "isolation_probes_per_run": 5,
+    "successor_unit_tests": 4,
+    "workspace_unit_tests": 23
+  },
+  "date": "2026-11-28",
+  "evidence_scope": "Exact enclosed replay of modeled mass displacement and two authored rating anchors on fixed-current LG M50 traces and fixed demand. Intervals unresolved across allocations remain indeterminate. String topology, measured variable-current behavior, converter thermal feedback and operation remain open.",
+  "files_sha256": {
+    "docs/results/2026/11-28/cell-trace-buffer-mass-findings.md": "c4196e6b57cab5988d9aaada4f64d32476ce03e4402e11c666a0749bd52be452",
+    "successors/cell-trace-buffer-mass-v1/README.md": "2b3525ec0957d6da9264846310ff7e89b344e9f663ca554a1a3ab0b77dde6847",
+    "successors/cell-trace-buffer-mass-v1/audit_mass.py": "24a7e6d6cec2f73b06c699617946d09957998f5ccfa35f6be7fd493a8afcdd5f",
+    "successors/cell-trace-buffer-mass-v1/freeze.json": "cce8e392191ae5f96f54b29aaeb6f9f989b8014b1b99f127c0cfbdff528ebb1a",
+    "successors/cell-trace-buffer-mass-v1/protocol.json": "e539d183f58a3d6e2e9057b2743bdf85368c27670800831e128f4847348874b0",
+    "successors/cell-trace-buffer-mass-v1/results/audit.json": "db769fc8dea31098e0c06abde555dbae8a5503b7d4e2f9d1964a7d85833c4a03",
+    "successors/cell-trace-buffer-mass-v1/results/export-manifest.json": "8f0e76ae1d8b905fc2fce6346740caa6e3a4759348b2918dcb212d7c2c0b16ac",
+    "successors/cell-trace-buffer-mass-v1/results/first-attempt.json": "cdc17ce2d1b7f75a33e849ef96be1b90b461ab956c4934ba39b437204d8a287b",
+    "successors/cell-trace-buffer-mass-v1/results/study.json": "60506163656efdfc797a4fd0622c13064b9354f17ac88b98c23cefeb48acdea4",
+    "successors/cell-trace-buffer-mass-v1/run_mass.py": "3c472110931bdadf97b31b1a58cceedd59df79bf8b333277c516838e33dacf8c",
+    "successors/cell-trace-buffer-mass-v1/tests/test_mass.py": "1d26ad0ffb6eb3f70231c543e72d800792d66f43a6a0186cab1dcc7227903b0d"
+  },
+  "freeze_sha256": "cce8e392191ae5f96f54b29aaeb6f9f989b8014b1b99f127c0cfbdff528ebb1a",
+  "primary": {
+    "fixed_25C_zero_discharge_example": {
+      "case": {
+        "original_pack_kg": "2219303332901298838241/1152921504606846976",
+        "status": "eligible",
+        "targets": {
+          "50": {
+            "knots": [
+              {
+                "discharge_W": [
+                  39463,
+                  39465
+                ],
+                "drawdown_J": [
+                  2294842,
+                  2294922
+                ],
+                "empty_prefix_deficit_J": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "discharge_W": [
+                  46418,
+                  46420
+                ],
+                "drawdown_J": [
+                  2736087,
+                  2736169
+                ],
+                "empty_prefix_deficit_J": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "discharge_W": [
+                  53373,
+                  53375
+                ],
+                "drawdown_J": [
+                  3177334,
+                  3177414
+                ],
+                "empty_prefix_deficit_J": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "discharge_W": [
+                  60328,
+                  60330
+                ],
+                "drawdown_J": [
+                  3774720,
+                  3774869
+                ],
+                "empty_prefix_deficit_J": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "discharge_W": [
+                  67283,
+                  67285
+                ],
+                "drawdown_J": [
+                  4813488,
+                  4813640
+                ],
+                "empty_prefix_deficit_J": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "discharge_W": [
+                  74238,
+                  74240
+                ],
+                "drawdown_J": [
+                  6018870,
+                  6030236
+                ],
+                "empty_prefix_deficit_J": [
+                  382755,
+                  383008
+                ]
+              }
+            ],
+            "load_bp": 8687,
+            "ratings": {
+              "20Wh_1000W": {
+                "minimum_allocation_bp": [
+                  200,
+                  400
+                ],
+                "possible_intervals_bp": [
+                  [
+                    200,
+                    300
+                  ],
+                  [
+                    300,
+                    400
+                  ],
+                  [
+                    400,
+                    500
+                  ]
+                ],
+                "status": "feasible"
+              },
+              "50Wh_2000W": {
+                "minimum_allocation_bp": [
+                  100,
+                  200
+                ],
+                "possible_intervals_bp": [
+                  [
+                    100,
+                    200
+                  ],
+                  [
+                    200,
+                    300
+                  ],
+                  [
+                    300,
+                    400
+                  ],
+                  [
+                    400,
+                    500
+                  ]
+                ],
+                "status": "feasible"
+              }
+            }
+          },
+          "90": {
+            "knots": [
+              {
+                "discharge_W": [
+                  71021,
+                  71023
+                ],
+                "drawdown_J": [
+                  5146916,
+                  5147065
+                ],
+                "empty_prefix_deficit_J": [
+                  0,
+                  0
+                ]
+              },
+              {
+                "discharge_W": [
+                  77976,
+                  77978
+                ],
+                "drawdown_J": [
+                  6413949,
+                  6418871
+                ],
+                "empty_prefix_deficit_J": [
+                  538185,
+                  538440
+                ]
+              },
+              {
+                "discharge_W": [
+                  84931,
+                  84933
+                ],
+                "drawdown_J": [
+                  8327482,
+                  8329080
+                ],
+                "empty_prefix_deficit_J": [
+                  2296007,
+                  2296259
+                ]
+              },
+              {
+                "discharge_W": [
+                  91886,
+                  91888
+                ],
+                "drawdown_J": [
+                  10668196,
+                  10677275
+                ],
+                "empty_prefix_deficit_J": [
+                  4053827,
+                  4054084
+                ]
+              },
+              {
+                "discharge_W": [
+                  98841,
+                  98843
+                ],
+                "drawdown_J": [
+                  13427716,
+                  13443274
+                ],
+                "empty_prefix_deficit_J": [
+                  5811646,
+                  5811903
+                ]
+              },
+              {
+                "discharge_W": [
+                  105796,
+                  105798
+                ],
+                "drawdown_J": [
+                  16621518,
+                  16629370
+                ],
+                "empty_prefix_deficit_J": [
+                  11082773,
+                  11094773
+                ]
+              }
+            ],
+            "load_bp": 9060,
+            "ratings": {
+              "20Wh_1000W": {
+                "minimum_allocation_bp": null,
+                "possible_intervals_bp": [],
+                "status": "excluded"
+              },
+              "50Wh_2000W": {
+                "minimum_allocation_bp": null,
+                "possible_intervals_bp": [],
+                "status": "excluded"
+              }
+            }
+          }
+        }
+      },
+      "parent_index": 876
+    },
+    "higher_target_prefix_fail_by_replacement_bp": {
+      "0": 0,
+      "100": 1870,
+      "200": 2544,
+      "300": 2544,
+      "400": 2544,
+      "500": 2544
+    },
+    "rating_certificate_counts": {
+      "50": {
+        "20Wh_1000W": {
+          "excluded": 138,
+          "feasible": 2256,
+          "indeterminate": 150
+        },
+        "50Wh_2000W": {
+          "excluded": 6,
+          "feasible": 2495,
+          "indeterminate": 43
+        }
+      },
+      "90": {
+        "20Wh_1000W": {
+          "excluded": 2544
+        },
+        "50Wh_2000W": {
+          "excluded": 595,
+          "indeterminate": 1949
+        }
+      }
+    }
+  },
+  "source_receipt_sha256": "b77ec1e593e7248917662493e0e0ee45a023cc3c89ee422e30186137067e0c23",
+  "status": "PASS",
+  "study": "ae02/cell-trace-buffer-mass/1.0.0",
+  "study_sha256": "60506163656efdfc797a4fd0622c13064b9354f17ac88b98c23cefeb48acdea4"
+}

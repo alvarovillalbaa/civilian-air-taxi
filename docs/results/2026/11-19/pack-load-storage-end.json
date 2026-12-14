@@ -1,0 +1,6 @@
+{
+  "override": false,
+  "returncode": 2,
+  "stderr": "",
+  "stdout": "Free: 13.9 GiB; required including reserve: 34.0 GiB\n"
+}
