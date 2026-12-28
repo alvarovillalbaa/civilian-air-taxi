@@ -59,8 +59,10 @@ histories for the two 20 km multicopter candidates at fixed service.
 
 From this directory, run `python3.12 -B run.py --verify`. The command recomputes
 the pilot and main results, checks the registered invariants and compares all
-bytes with [the first capture](result.json). The [protocol](protocol.json)
-precedes that capture. The result records SHA-256 digests of the local inputs.
+bytes with [the first capture](../../docs/results/2026/12-28/ae-02-field-study-first-capture.json).
+The local `result.json` link keeps the frozen runner compatible with the
+original capture path. The [protocol](protocol.json) precedes that capture.
+The result records SHA-256 digests of the local inputs, including the runner.
 The calculations use the Python standard library offline. Each sensitivity case
 is a point in the specified grid. Repeated conditions provide no additional
 independent measurements.
