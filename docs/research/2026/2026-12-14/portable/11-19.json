@@ -1,0 +1,319 @@
+[
+  {
+    "source": "docs/results/2026/11-19/pack-load-development-controls.json",
+    "original_sha256": "add47b7afabff00d3dc6111080b639412327fa76445afb73ed78f8411c8729ab",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/civilian-air-taxi/successors/pack-load-history-v1/tests"
+          ],
+          "elapsed_s": 0.1932321670028614,
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.032s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "{workspace}/civilian-air-taxi/successors/pack-load-history-v1/tests"
+          ],
+          "elapsed_s": 0.30870462500024587,
+          "returncode": 0,
+          "stderr": ".........................\n----------------------------------------------------------------------\nRan 25 tests in 0.029s\n\nOK\n",
+          "stdout": ""
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-19/pack-load-first-phases.json",
+    "original_sha256": "b28f00af0256b7015298be1bb720ace298a711c95bc82d536c786c6663d0454e",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/civilian-air-taxi/successors/pack-load-history-v1/study.py",
+            "capture",
+            "--freeze-sha256",
+            "88a7b9f07c785761d053294304c675aec08bca0e339a1112ce9458d4079c871c"
+          ],
+          "elapsed_s": 18.979882583997096,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'mode': 'capture', 'status': 'PASS', 'case_count': 5652, 'sha256': '9bac1bc367df2c8c9ad67b1f32f67bf0d89979d5a2ab63ed23740567ac63fffe'}\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/civilian-air-taxi/successors/pack-load-history-v1/audit.py",
+            "capture",
+            "--freeze-sha256",
+            "88a7b9f07c785761d053294304c675aec08bca0e339a1112ce9458d4079c871c",
+            "--study-sha256",
+            "9bac1bc367df2c8c9ad67b1f32f67bf0d89979d5a2ab63ed23740567ac63fffe"
+          ],
+          "elapsed_s": 42.358775333996164,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'mode': 'capture', 'status': 'PASS', 'counts': {'fixed_source_witnesses_rebuilt': 1884, 'cases_checked': 5652, 'quadratic_and_Joule_hold_checks': 15340, 'thermal_storage_rejection_hold_checks': 46020, 'summary_interval_pairs': 16398, 'no_stable_branch_cases': 2919}, 'sha256': '9be26c5c5f49aa98cd81f96a549764f71ac38e4418456118e8041496c3ffbc21'}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-19/pack-load-native-baseline.json",
+    "original_sha256": "e2d7121b5b1772b84cb24b1f2e7522a18e41730429eb4a2a40b6a62ee2f73b15",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "elapsed_s": 0.1661685419967398,
+          "returncode": 0,
+          "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 0.008s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "-m",
+            "unittest",
+            "discover",
+            "-s",
+            "tests/unit"
+          ],
+          "elapsed_s": 0.1416729589982424,
+          "returncode": 0,
+          "stderr": "..................\n----------------------------------------------------------------------\nRan 18 tests in 0.008s\n\nOK\n",
+          "stdout": ""
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/verify.py"
+          ],
+          "elapsed_s": 13.381359499995597,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"stage\": \"main\",\n  \"candidate_evaluations\": 103680,\n  \"scheduled_outcomes\": 7488,\n  \"maximum_normalized_decimal_residual\": 3.684687927421312e-16,\n  \"independent_accounting\": \"PASS\",\n  \"frontier_audit\": \"PASS\",\n  \"unsupported_region_audit\": \"PASS\",\n  \"disjoint_groups_and_weather\": true\n}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "scripts/check_contracts.py",
+            "--contracts-repo",
+            "../research-contracts"
+          ],
+          "elapsed_s": 0.3503521249949699,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\n  \"FND01_envelopes\": 12,\n  \"linked_bundle\": \"PASS\",\n  \"tamper_rejections\": 3,\n  \"installation\": \"existing compatible environment used read-only; no install\"\n}\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "tools/analyze_continuous_pack.py",
+            "--check"
+          ],
+          "elapsed_s": 0.2502519159897929,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{\"conditions\": 6912, \"continuous_intervals_missed_by_old_grid\": 614, \"continuous_pass_missions\": 92, \"legacy_pass_missions\": 59, \"new_continuous_pass_missions\": 33, \"status\": \"PASS\"}\n"
+        }
+      ],
+      "scope": "Native units,full original ledger/accounting/frontier/disjoint audit,FND and parent table replay. The original103680candidate census was not regenerated this turn;all1884fixed-witness evaluations are independently regenerated for the new source profiles.",
+      "source_export_or_fresh_installation": "NOT_EXECUTED_storage_guard_failed",
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-19/pack-load-replay-python311.json",
+    "original_sha256": "8b0fd9da284caef12a80f78ddb1dfe1bd93eb0404008064fe3aa48be1ccb0e06",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/civilian-air-taxi/successors/pack-load-history-v1/study.py",
+            "replay",
+            "--freeze-sha256",
+            "88a7b9f07c785761d053294304c675aec08bca0e339a1112ce9458d4079c871c",
+            "--study-sha256",
+            "9bac1bc367df2c8c9ad67b1f32f67bf0d89979d5a2ab63ed23740567ac63fffe"
+          ],
+          "elapsed_s": 18.984394332990632,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'mode': 'replay', 'status': 'PASS', 'case_count': 5652, 'sha256': '9bac1bc367df2c8c9ad67b1f32f67bf0d89979d5a2ab63ed23740567ac63fffe'}\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/civilian-air-taxi/successors/pack-load-history-v1/audit.py",
+            "replay",
+            "--freeze-sha256",
+            "88a7b9f07c785761d053294304c675aec08bca0e339a1112ce9458d4079c871c",
+            "--study-sha256",
+            "9bac1bc367df2c8c9ad67b1f32f67bf0d89979d5a2ab63ed23740567ac63fffe",
+            "--audit-sha256",
+            "9be26c5c5f49aa98cd81f96a549764f71ac38e4418456118e8041496c3ffbc21"
+          ],
+          "elapsed_s": 42.08876829200017,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'mode': 'replay', 'status': 'PASS', 'counts': {'fixed_source_witnesses_rebuilt': 1884, 'cases_checked': 5652, 'quadratic_and_Joule_hold_checks': 15340, 'thermal_storage_rejection_hold_checks': 46020, 'summary_interval_pairs': 16398, 'no_stable_branch_cases': 2919}, 'sha256': '9be26c5c5f49aa98cd81f96a549764f71ac38e4418456118e8041496c3ffbc21'}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-19/pack-load-replay-python312.json",
+    "original_sha256": "759f6d234184fe584c4469c3db64f0b0c8a367f8b28f2e5e6c22a34c0f76a83e",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/civilian-air-taxi/successors/pack-load-history-v1/study.py",
+            "replay",
+            "--freeze-sha256",
+            "88a7b9f07c785761d053294304c675aec08bca0e339a1112ce9458d4079c871c",
+            "--study-sha256",
+            "9bac1bc367df2c8c9ad67b1f32f67bf0d89979d5a2ab63ed23740567ac63fffe"
+          ],
+          "elapsed_s": 18.286113374997512,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'mode': 'replay', 'status': 'PASS', 'case_count': 5652, 'sha256': '9bac1bc367df2c8c9ad67b1f32f67bf0d89979d5a2ab63ed23740567ac63fffe'}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/civilian-air-taxi/successors/pack-load-history-v1/audit.py",
+            "replay",
+            "--freeze-sha256",
+            "88a7b9f07c785761d053294304c675aec08bca0e339a1112ce9458d4079c871c",
+            "--study-sha256",
+            "9bac1bc367df2c8c9ad67b1f32f67bf0d89979d5a2ab63ed23740567ac63fffe",
+            "--audit-sha256",
+            "9be26c5c5f49aa98cd81f96a549764f71ac38e4418456118e8041496c3ffbc21"
+          ],
+          "elapsed_s": 40.93834849999985,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'mode': 'replay', 'status': 'PASS', 'counts': {'fixed_source_witnesses_rebuilt': 1884, 'cases_checked': 5652, 'quadratic_and_Joule_hold_checks': 15340, 'thermal_storage_rejection_hold_checks': 46020, 'summary_interval_pairs': 16398, 'no_stable_branch_cases': 2919}, 'sha256': '9be26c5c5f49aa98cd81f96a549764f71ac38e4418456118e8041496c3ffbc21'}\n"
+        }
+      ],
+      "status": "PASS"
+    }
+  },
+  {
+    "source": "docs/results/2026/11-19/pack-load-runtime-readbacks.json",
+    "original_sha256": "0b818d3e1eb4b6e47014642f385339c0e7f68010b7e21468e85afa8e5b91fbbb",
+    "content": {
+      "checks": [
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/civilian-air-taxi/docs/results/2026/11-19/analyze_pack_load.py",
+            "--check"
+          ],
+          "elapsed_s": 0.2484975410043262,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'status': 'PASS', 'cases': 5652, 'summary_rows': 3, 'CSV_cells': 130029, 'summary': [{'r_ohm_kg': '20', 'fixed_witnesses': 1884, 'no_stable_branch': 0, 'voltage_pass': 1884, 'chemical_pass': 910, 'all_order_temperature_pass': 28, 'joint_pass': 24, 'listed_peak_pass_but_worst_peak_fail': 110, 'listed_final_pass_but_listed_peak_fail': 0, 'joint_pass_mission_count': 16, 'joint_pass_missions': 'w1-r20000-p0-v4|w2-r20000-p0-v4|w2-r20000-p0-v8|w2-r20000-p85-v4|w2-r20000-p85-v8|w4-r20000-p0-v4|w4-r20000-p85-v4|w5-r20000-p0-v4|w6-r20000-p0-v4|w6-r20000-p0-v8|w6-r20000-p85-v4|w6-r50000-p0-v4|w8-r20000-p0-v4|w8-r20000-p0-v8|w8-r20000-p85-v4|w8-r50000-p0-v4'}, {'r_ohm_kg': '40', 'fixed_witnesses': 1884, 'no_stable_branch': 1035, 'voltage_pass': 566, 'chemical_pass': 126, 'all_order_temperature_pass': 0, 'joint_pass': 0, 'listed_peak_pass_but_worst_peak_fail': 0, 'listed_final_pass_but_listed_peak_fail': 0, 'joint_pass_mission_count': 0, 'joint_pass_missions': ''}, {'r_ohm_kg': '80', 'fixed_witnesses': 1884, 'no_stable_branch': 1884, 'voltage_pass': 0, 'chemical_pass': 0, 'all_order_temperature_pass': 0, 'joint_pass': 0, 'listed_peak_pass_but_worst_peak_fail': 0, 'listed_final_pass_but_listed_peak_fail': 0, 'joint_pass_mission_count': 0, 'joint_pass_missions': ''}]}\n"
+        },
+        {
+          "command": [
+            "{bin}/python3.11",
+            "-B",
+            "{workspace}/civilian-air-taxi/docs/results/2026/11-19/check_pack_load.py",
+            "negative",
+            "--check"
+          ],
+          "elapsed_s": 3.5827434999955585,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'status': 'PASS', 'complete_report_tamper_rejections': 12}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/civilian-air-taxi/docs/results/2026/11-19/analyze_pack_load.py",
+            "--check"
+          ],
+          "elapsed_s": 0.3154415409953799,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'status': 'PASS', 'cases': 5652, 'summary_rows': 3, 'CSV_cells': 130029, 'summary': [{'r_ohm_kg': '20', 'fixed_witnesses': 1884, 'no_stable_branch': 0, 'voltage_pass': 1884, 'chemical_pass': 910, 'all_order_temperature_pass': 28, 'joint_pass': 24, 'listed_peak_pass_but_worst_peak_fail': 110, 'listed_final_pass_but_listed_peak_fail': 0, 'joint_pass_mission_count': 16, 'joint_pass_missions': 'w1-r20000-p0-v4|w2-r20000-p0-v4|w2-r20000-p0-v8|w2-r20000-p85-v4|w2-r20000-p85-v8|w4-r20000-p0-v4|w4-r20000-p85-v4|w5-r20000-p0-v4|w6-r20000-p0-v4|w6-r20000-p0-v8|w6-r20000-p85-v4|w6-r50000-p0-v4|w8-r20000-p0-v4|w8-r20000-p0-v8|w8-r20000-p85-v4|w8-r50000-p0-v4'}, {'r_ohm_kg': '40', 'fixed_witnesses': 1884, 'no_stable_branch': 1035, 'voltage_pass': 566, 'chemical_pass': 126, 'all_order_temperature_pass': 0, 'joint_pass': 0, 'listed_peak_pass_but_worst_peak_fail': 0, 'listed_final_pass_but_listed_peak_fail': 0, 'joint_pass_mission_count': 0, 'joint_pass_missions': ''}, {'r_ohm_kg': '80', 'fixed_witnesses': 1884, 'no_stable_branch': 1884, 'voltage_pass': 0, 'chemical_pass': 0, 'all_order_temperature_pass': 0, 'joint_pass': 0, 'listed_peak_pass_but_worst_peak_fail': 0, 'listed_final_pass_but_listed_peak_fail': 0, 'joint_pass_mission_count': 0, 'joint_pass_missions': ''}]}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/civilian-air-taxi/docs/results/2026/11-19/check_pack_load.py",
+            "negative",
+            "--check"
+          ],
+          "elapsed_s": 3.631005333008943,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'status': 'PASS', 'complete_report_tamper_rejections': 12}\n"
+        },
+        {
+          "command": [
+            "{python312}",
+            "-B",
+            "{workspace}/civilian-air-taxi/docs/results/2026/11-19/check_pack_load.py",
+            "contracts",
+            "--check"
+          ],
+          "elapsed_s": 0.28785741700266954,
+          "returncode": 0,
+          "stderr": "",
+          "stdout": "{'status': 'PASS', 'envelopes': 6, 'tamper_rejections': 18}\n"
+        }
+      ],
+      "runtime_versions": {
+        "python311": "Python 3.11.16",
+        "python312": "Python 3.12.14"
+      },
+      "status": "PASS"
+    }
+  }
+]

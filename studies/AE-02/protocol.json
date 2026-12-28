@@ -1,0 +1,55 @@
+{
+  "version": "1.0.0",
+  "date": "2026-12-13",
+  "evidence": "Offline finite sensitivity study. No physical qualification or population inference.",
+  "runtime": "Python 3.12 standard library. No network, provider calls, random sampling or spend.",
+  "retention": "No substitutions. Record all scheduled cases including infeasible and unsupported outcomes. Abort on invariant breach. First capture is exclusive. Change a frozen method only in a successor.",
+  "study": "AE-02",
+  "hypothesis": "A passive geometry chosen for minimum mission energy under nominal constraints retains full screened service on all held-out urban stress cases. Compare to designs selected to maximize the minimum energy margin after an electrical string loss on training cases.",
+  "basis": "Native 144-design AE-02 catalog. Four passengers at 90 kg plus 10 kg luggage each, pilot 80 kg, reserve 300 s cruise, alternate 5 km and reserve hover 60 s. Assume pack 295 Wh/kg. All calibration is hypothetical and independent of existing archived LG M50 ledgers.",
+  "distances_km": [
+    20,
+    50,
+    100
+  ],
+  "pack_Wh_kg": 295,
+  "train": {
+    "nominal": {},
+    "wind": {
+      "headwind_m_s": 6
+    },
+    "string_loss": {
+      "strings_remaining": 7
+    }
+  },
+  "holdout": {
+    "summer": {
+      "ambient_K": 309,
+      "density_kg_m3": 1.13,
+      "headwind_m_s": 8
+    },
+    "diversion": {
+      "reserve_s": 420,
+      "alternate_m": 8000,
+      "transition_scale": 1.5
+    },
+    "compact_site": {
+      "footprint_limit_m": 15
+    },
+    "degraded_string": {
+      "pack_health": 0.9,
+      "strings_remaining": 7,
+      "headwind_m_s": 5
+    },
+    "combined": {
+      "ambient_K": 311,
+      "density_kg_m3": 1.1,
+      "pack_health": 0.9,
+      "strings_remaining": 7,
+      "transition_scale": 1.6,
+      "headwind_m_s": 10
+    }
+  },
+  "strings": 8,
+  "analysis": "Use native mass, energy, structure, peak, lift, cooling and geometry screens. Losing one of eight parallel strings at departure reduces available electrical energy and pack power by one eighth with no mass relief. No loss of a rotor or flight dynamics inferred. Rank within architecture and route only. Require every training screen for robust selection. Store candidate-level failure sets and all held-out selections. Report unavailable arms in denominators. Compare disk loading as a loading-noise proxy, never in dB. Require energy, mass and induced-power checks within 1e-9 relative. Pilot uses training cases only, main retains training and adds locked challenges."
+}
