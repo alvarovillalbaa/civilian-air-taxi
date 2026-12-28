@@ -1,0 +1,11 @@
+{
+  "cubic_exclusions_checked": 36318,
+  "duration_ceilings_checked": 8096,
+  "higher_cutoff_comparisons": 16192,
+  "matched_traces": 36,
+  "nominal_parity_checks": 8096,
+  "source_samples": 70218,
+  "status": "PASS",
+  "structural_windows": 253,
+  "study_sha256": "1010be16ceea86f10e82ae9b522c93a641cf22691aeb6bd4ebd79fff4aa8308a"
+}

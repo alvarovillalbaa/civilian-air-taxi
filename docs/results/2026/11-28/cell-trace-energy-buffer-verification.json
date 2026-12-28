@@ -1,0 +1,166 @@
+{
+  "checkout_head": "48e7fbd01370c4b0af3c45c50f07110d75351243",
+  "checks": {
+    "AE-02_tests_passed": 18,
+    "AE-02_verifier": "PASS",
+    "energy_buffer_tests_passed": 2,
+    "exact_offline_replay": "a05ab2e860448db727ce03b0aae5892f18060b13811bec8a64ebca321ff2d9b6",
+    "export_bytes": 31144516,
+    "export_files": 98,
+    "incorrect_pin_refusals": 2,
+    "independent_integration": {
+      "eligible": 2544,
+      "panels": 4048,
+      "prefix_intervals": 2394118,
+      "specimen_order_checks": 18776,
+      "windows": 253
+    },
+    "isolation_probes_per_run": 5,
+    "workspace_tests_passed": 23
+  },
+  "date": "2026-11-28",
+  "evidence_scope": "Conditional on archived designed mass and demand, measured fixed-rate trace interpolation, inherited contact gates, and an initially empty lossless buffer. Real variable-current packs, buffer sizing, aircraft operation and recovered laptop data are outside this local evidence.",
+  "files_sha256": {
+    "docs/results/2026/11-28/cell-trace-energy-buffer-findings.md": "dd654f7ef995a212e0de112339a862b9c13a04da8f4bb2bd3c8a0e8eea33adb4",
+    "successors/cell-trace-energy-buffer-v1/README.md": "389e6bf7bb1aa6b7ae9b72c7e66846fc586152b4a49765a838822fb8f459b116",
+    "successors/cell-trace-energy-buffer-v1/audit_energy_buffer.py": "38cde82db050689b046b7795cc2d055cf84dcefa4e0483389673d2e8a14db806",
+    "successors/cell-trace-energy-buffer-v1/freeze.json": "ef05255ba63c1e9e91159457d1cbaa49caa7643ef5dd868b72807ef5bc400ef6",
+    "successors/cell-trace-energy-buffer-v1/protocol.json": "e033b0c85bb3ae3e6cbd8165655999084d318814316cbe380ae8dd908165854d",
+    "successors/cell-trace-energy-buffer-v1/results/audit.json": "298f3fde3c920be14a6821244b34f5708cec2194bc8b568f09aaccc692f43518",
+    "successors/cell-trace-energy-buffer-v1/results/export-manifest.json": "6d2bdce4f6b54fee5233324dae71a422f8443effcb7c134d1f213925a4ecdbf5",
+    "successors/cell-trace-energy-buffer-v1/results/first-attempt.json": "5b5c8c9f649cef7ab2987021b161606d9e2505deb88c3707586603530967cd7c",
+    "successors/cell-trace-energy-buffer-v1/results/study.json": "a05ab2e860448db727ce03b0aae5892f18060b13811bec8a64ebca321ff2d9b6",
+    "successors/cell-trace-energy-buffer-v1/run_energy_buffer.py": "c666e0b164c6655fd9fa5c4efc265c941bf3e0738b00075476f8c43741fc9aa7",
+    "successors/cell-trace-energy-buffer-v1/tests/test_energy_buffer.py": "efa29d5b59716cea0a8404653ece524634facbe3d6524530f38e67a8b782c874"
+  },
+  "freeze_sha256": "ef05255ba63c1e9e91159457d1cbaa49caa7643ef5dd868b72807ef5bc400ef6",
+  "primary": {
+    "0": {
+      "25/electrical/all_cells": {
+        "buffer_bp": {
+          "lower_witness_parent_index": 874,
+          "maximum_bp": [
+            4636,
+            4637
+          ]
+        },
+        "eligible": 253,
+        "failed_horizon": 0,
+        "full_energy_but_timing_excludes_full": 0,
+        "full_supported_with_buffer": 0,
+        "no_parent_design": 0,
+        "power_bp": {
+          "lower_witness_parent_index": 876,
+          "maximum_bp": [
+            4333,
+            4334
+          ]
+        },
+        "strict_causal_gain": 253,
+        "total_bp": {
+          "lower_witness_parent_index": 1226,
+          "maximum_bp": [
+            6828,
+            6829
+          ]
+        }
+      },
+      "25/electrical/best_cell": {
+        "buffer_bp": {
+          "lower_witness_parent_index": 876,
+          "maximum_bp": [
+            9154,
+            9156
+          ]
+        },
+        "eligible": 253,
+        "failed_horizon": 0,
+        "full_energy_but_timing_excludes_full": 45,
+        "full_supported_with_buffer": 0,
+        "no_parent_design": 0,
+        "power_bp": {
+          "lower_witness_parent_index": 874,
+          "maximum_bp": [
+            8388,
+            8389
+          ]
+        },
+        "strict_causal_gain": 253,
+        "total_bp": {
+          "lower_witness_parent_index": 26,
+          "maximum_bp": [
+            10000,
+            10000
+          ]
+        }
+      }
+    },
+    "300": {
+      "25/electrical/all_cells": {
+        "buffer_bp": {
+          "lower_witness_parent_index": 874,
+          "maximum_bp": [
+            4533,
+            4534
+          ]
+        },
+        "eligible": 253,
+        "failed_horizon": 0,
+        "full_energy_but_timing_excludes_full": 0,
+        "full_supported_with_buffer": 0,
+        "no_parent_design": 0,
+        "power_bp": {
+          "lower_witness_parent_index": 876,
+          "maximum_bp": [
+            4257,
+            4258
+          ]
+        },
+        "strict_causal_gain": 253,
+        "total_bp": {
+          "lower_witness_parent_index": 1226,
+          "maximum_bp": [
+            6661,
+            6662
+          ]
+        }
+      },
+      "25/electrical/best_cell": {
+        "buffer_bp": {
+          "lower_witness_parent_index": 1178,
+          "maximum_bp": [
+            3429,
+            3430
+          ]
+        },
+        "eligible": 21,
+        "failed_horizon": 232,
+        "full_energy_but_timing_excludes_full": 0,
+        "full_supported_with_buffer": 0,
+        "no_parent_design": 0,
+        "power_bp": {
+          "lower_witness_parent_index": 1178,
+          "maximum_bp": [
+            2716,
+            2717
+          ]
+        },
+        "strict_causal_gain": 21,
+        "total_bp": {
+          "lower_witness_parent_index": 1226,
+          "maximum_bp": [
+            7096,
+            7097
+          ]
+        }
+      }
+    }
+  },
+  "source": {
+    "AE-02_parent_receipt_sha256": "2d0633de99f26cccd3d1eb22a8e2aa393e1853de2cfd73dd9d8ead40f5eb5b77",
+    "EN-02_fixed_rate_source": "Catenaro and Onori, DOI 10.17632/kxsbr4x3j2.2, via the frozen EN-02 evidence"
+  },
+  "status": "PASS",
+  "study": "ae02/cell-trace-energy-buffer/1.0.0",
+  "study_sha256": "a05ab2e860448db727ce03b0aae5892f18060b13811bec8a64ebca321ff2d9b6"
+}

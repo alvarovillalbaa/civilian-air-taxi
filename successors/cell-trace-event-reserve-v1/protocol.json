@@ -1,0 +1,11 @@
+{
+  "study": "ae02/cell-trace-event-reserve/1.0.0",
+  "precharge_receipt_sha256": "c8ce337916c34572b660d9639a5a5ce3d0800cd902e1e8e8f163faaffed99c38",
+  "cohort": "Every archived case excluded at time zero with empty stock and certified at time zero with 10 percent opening stock. Keep the 193 selected case identities and all prior nonselected dispositions by reference.",
+  "opening_percent": 10,
+  "event_seconds": [0, 10, 30, 60, 120, 300],
+  "retained_percent": [0, 25, 50, 75, 90, 100],
+  "primary": "At each registered disconnection time, enclose the minimum fraction of the available buffer stock that must remain usable immediately after the event. Report coverage at the registered fractions and an all-checkpoints summary for the same cases.",
+  "controls": "Reproduce the time-zero opening stock requirement and verify that intact stock permits every checkpoint. Independently rebuild the forward stock and backward requirement with a literal cell ledger. Keep open verdicts if any interval overlaps a registered fraction.",
+  "limits": "Hypothetical instantaneous loss of a fraction of stored energy at the same time as loss of one string. Buffer capacity, charge and discharge power, conversion efficiencies, live-cell current, source voltage restrictions, static thermal admissibility and mission schedules follow the pinned predecessor. No clock-time interpolation of coverage or physical fault distribution is inferred."
+}

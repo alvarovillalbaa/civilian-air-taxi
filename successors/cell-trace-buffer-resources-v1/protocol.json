@@ -1,0 +1,17 @@
+{
+  "study": "ae02/cell-trace-buffer-resources/1.0.0",
+  "parent_receipt_sha256": "5f5e525db01a99d0b085f8962895155a68365c5284d125347c32dba970202fb5",
+  "grid_s": 10,
+  "recovered_gain_percent": [50, 90],
+  "arms": {
+    "ideal": [20, 20, null],
+    "losses": [19, 19, null],
+    "losses_limited_charge": [19, 19, 10]
+  },
+  "arm_units": "Charge and discharge efficiency in twentieths; optional charge input cap as percent of peak unscaled mission watts",
+  "targets": "Pointwise upper tick plus the integer part of the specified fraction of the gap to the ideal causal lower tick",
+  "designs": "All prior eligible panels at 0 and 300 seconds, with the same mass, specimen, fixed-rate label and allowed orders. Retain excluded panels.",
+  "endpoint": "Bracket minimum usable storage and necessary discharge converter rating. Diagnose a failed or uncertain empty-buffer prefix separately.",
+  "rounding": "Enclose source work by whole joules, power by whole watts and elapsed time by whole microseconds",
+  "audit": "Check every card and aggregate for invariant and lineage consistency. Recompute every eligible panel at parent indices 26, 874, 876 and 1178 with independent order, quadrature and stock-extremum arithmetic."
+}

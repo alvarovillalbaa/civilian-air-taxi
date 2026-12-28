@@ -1,0 +1,95 @@
+{
+  "checkout_head": "48e7fbd01370c4b0af3c45c50f07110d75351243",
+  "checks": {
+    "AE-02_unit_tests": 18,
+    "AE-02_verifier": "PASS",
+    "audit_counts": {
+      "comparisons": 2142,
+      "continuous_exclusions": 1443,
+      "independent_flow_cells": 3066,
+      "independent_resource_certificates": 8,
+      "resource_probes": 1751,
+      "unresolved_leaves": 192
+    },
+    "byte_identical_replay": "a5179a502c51714e15dfefe0fd40b7699773bffccdb36de2ccf88891dd0a2e78",
+    "export_bytes": 39871993,
+    "export_files": 148,
+    "incorrect_pin_refusals": 2,
+    "isolation_probes_per_run": 5,
+    "successor_unit_tests": 4,
+    "workspace_unit_tests": 23
+  },
+  "date": "2026-11-28",
+  "evidence_scope": "All previously indeterminate allocations in the archived 0\u20135% mass range under its authored constant-mass, current-rate and rating assumptions. Pack topology, heat, current sharing, variable-current measurements and operation remain open.",
+  "files_sha256": {
+    "docs/results/2026/11-28/cell-trace-buffer-allocation-findings.md": "d8ec14822b0ff6ff02ada806818b3c870c34eb369629aafadcb730acbd8d79bc",
+    "successors/cell-trace-buffer-allocation-v1/README.md": "56c0ccad6f0a545d6ee73e79f8e33815f02502ede2fcdf122353515d6bae224f",
+    "successors/cell-trace-buffer-allocation-v1/audit_allocation.py": "d8271f76bf138992f880862861c85fabfae0bf4c6eef4d1cb3be352f033f16b0",
+    "successors/cell-trace-buffer-allocation-v1/freeze.json": "7f7588d211c022f249e5f29009d46c0c6a8e621c54685f9e632770ab0e7891ae",
+    "successors/cell-trace-buffer-allocation-v1/protocol.json": "c767540cb80db8f966bfdfadb1827385b21c62c2606c896e99d889d19df0c20e",
+    "successors/cell-trace-buffer-allocation-v1/results/audit.json": "e48103f1ab09ca76fd0c91b952562e3711dcdb4346ff37e8feb99908b311e2b6",
+    "successors/cell-trace-buffer-allocation-v1/results/export-manifest.json": "fda6bc38b0ec2a9c8dcc55a0092f99aa345d49b9b7eda7d6324ebcc2da6131f1",
+    "successors/cell-trace-buffer-allocation-v1/results/first-attempt.json": "10b69464e84d6dd10d0bfca37c4a977b3959accbb7fa7180fc89cfe0107e8f54",
+    "successors/cell-trace-buffer-allocation-v1/results/study.json": "a5179a502c51714e15dfefe0fd40b7699773bffccdb36de2ccf88891dd0a2e78",
+    "successors/cell-trace-buffer-allocation-v1/run_allocation.py": "1b642cef82938d79016aa189c36094b353c18fe9bae1348ce40d7ea25c1db595",
+    "successors/cell-trace-buffer-allocation-v1/tests/test_allocation.py": "4c2269a0dad9996a2a2c8c13fbd3f0bb390a40cc56afa05466fadffe3be45b97"
+  },
+  "freeze_sha256": "7f7588d211c022f249e5f29009d46c0c6a8e621c54685f9e632770ab0e7891ae",
+  "primary": {
+    "combined_decisions": {
+      "50": {
+        "20Wh_1000W": {
+          "excluded": 172,
+          "feasible": 2372
+        },
+        "50Wh_2000W": {
+          "excluded": 49,
+          "feasible": 2495
+        }
+      },
+      "90": {
+        "20Wh_1000W": {
+          "excluded": 2544
+        },
+        "50Wh_2000W": {
+          "excluded": 2544
+        }
+      }
+    },
+    "largest_minimum_allocation_bracket_width_bp": "25/16",
+    "largest_new_load_bp": 4613,
+    "largest_new_load_witness": [
+      879,
+      0,
+      "25/surface_5K/best_cell",
+      "50",
+      "20Wh_1000W"
+    ],
+    "resolved_parent_cases": {
+      "50": {
+        "20Wh_1000W": {
+          "excluded": 34,
+          "excluded_without_probes": 0,
+          "feasible": 116,
+          "probes": 1401
+        },
+        "50Wh_2000W": {
+          "excluded": 43,
+          "excluded_without_probes": 0,
+          "probes": 253
+        }
+      },
+      "90": {
+        "50Wh_2000W": {
+          "excluded": 1949,
+          "excluded_without_probes": 1852,
+          "probes": 97
+        }
+      }
+    }
+  },
+  "source_receipt_sha256": "5eb1182e27db72253cb4ed5a4b7ec20165ea68e7da00001fe55fd1ff1d788a31",
+  "status": "PASS",
+  "study": "ae02/cell-trace-buffer-allocation/1.0.0",
+  "study_sha256": "a5179a502c51714e15dfefe0fd40b7699773bffccdb36de2ccf88891dd0a2e78"
+}

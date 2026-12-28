@@ -1,0 +1,151 @@
+{
+  "applicability": "Modeled source drop with unchanged live traces, retained installed mass and ideal shunting. Physical protection, sharing, thermal and mission integration warrant separate data.",
+  "audited_exact_replays": [
+    {
+      "audit_counts": {
+        "actual_split_cells": 3860,
+        "brackets_verified": 361,
+        "excluded_endpoints": 361,
+        "feasible_endpoints": 361,
+        "independent_flow_cells": 493524,
+        "width_at_most_one_second": 343
+      },
+      "audit_runtime": "Python 3.12.14",
+      "cleaned_stage": true,
+      "copied_payload_bytes": 0,
+      "freeze_sha256": "6a39b2882940d31bde6ebf706e8631900d78725fbf493b722575f796dac737b5",
+      "manifest_paths": 183,
+      "manifest_sha256": "da33be016e1bdf4e6f0235def4d96badff97182d5603f984837462703ceb0cc0",
+      "replay_runtime": "Python 3.11.16",
+      "study_sha256": "522c3ff74be4d90aba224c25a6eeb14840d0f73ac65a5ab0a347b365ebcd3633",
+      "wrong_pin_refusals": [
+        "wrong freeze",
+        "wrong study"
+      ]
+    },
+    {
+      "audit_counts": {
+        "actual_split_cells": 66,
+        "cases_verified": 18,
+        "endpoints_verified": 36,
+        "independent_flow_cells": 81458,
+        "within_one_second": 18,
+        "within_one_tenth_second": 14
+      },
+      "audit_runtime": "Python 3.12.14",
+      "cleaned_stage": true,
+      "copied_payload_bytes": 0,
+      "freeze_sha256": "3edb4e6e1a603f3b5220bfe759c6e82af2eb892070d625aba5f5e5c1996360f6",
+      "manifest_paths": 189,
+      "manifest_sha256": "7caa0f9b57224e66e7b2dd055245e6a1d01151a1a62a459fe58a119058130dd4",
+      "replay_runtime": "Python 3.11.16",
+      "study_sha256": "d90db5ff9e9cf64781c4c491a92e5cc4e947f3aebb6b97b742e5bf9a9620236e",
+      "wrong_pin_refusals": [
+        "wrong freeze",
+        "wrong study"
+      ]
+    }
+  ],
+  "brackets_within_one_second": 361,
+  "cohort": {
+    "eligible": 2544,
+    "initially_certified": 2134,
+    "nominal_certified": 2495,
+    "recomputed": 361,
+    "registered": 4048
+  },
+  "date": "2026-11-28",
+  "files_sha256": {
+    "docs/results/2026/11-28/cell-trace-string-timing-findings.md": "5c17705a2e32256654b76682fc3c0212f3ce7dd733fe4b0ea1fdb51824a4309b",
+    "successors/cell-trace-string-timing-v1.1/README.md": "c079c86085c18070b74057b7aff9268627cf30141625ddd37cd0004c50e779f7",
+    "successors/cell-trace-string-timing-v1.1/freeze.json": "3edb4e6e1a603f3b5220bfe759c6e82af2eb892070d625aba5f5e5c1996360f6",
+    "successors/cell-trace-string-timing-v1.1/protocol.json": "4502e901ac83a21906bf8e2389cac832cbea4f128ee4ee06876c187c7314ad5b",
+    "successors/cell-trace-string-timing-v1.1/results/audit.json": "6a28a304e1d1804b71ee96c4366157cf67fd52941befc117b1f1aaf2d1eb59f6",
+    "successors/cell-trace-string-timing-v1.1/results/export-manifest.json": "7caa0f9b57224e66e7b2dd055245e6a1d01151a1a62a459fe58a119058130dd4",
+    "successors/cell-trace-string-timing-v1.1/results/first-attempt.json": "80485a549b932f6b78c39e1bbfdca4119814773e30da0b6c925090c18ff27c42",
+    "successors/cell-trace-string-timing-v1.1/results/study.json": "d90db5ff9e9cf64781c4c491a92e5cc4e947f3aebb6b97b742e5bf9a9620236e",
+    "successors/cell-trace-string-timing-v1.1/run_refinement.py": "f2536a22c70ba3bdea2f12b6fc0fc6652d3e3ec6fc288c5a13ccdbd293fd5c30",
+    "successors/cell-trace-string-timing-v1/README.md": "fd8e6919aa894d808636444b558ef05a18d5c76ed7161d34fe781dc884bce5ef",
+    "successors/cell-trace-string-timing-v1/audit_timing.py": "218b26ee3654bbec0134e0eccaa91b5650bb1a40a0e25e9167a780eaafeb0b87",
+    "successors/cell-trace-string-timing-v1/freeze.json": "6a39b2882940d31bde6ebf706e8631900d78725fbf493b722575f796dac737b5",
+    "successors/cell-trace-string-timing-v1/protocol.json": "09a630fad1344ce524fe19c1d7f74f1fc919f6184dd1c7f18615645b9d3a6117",
+    "successors/cell-trace-string-timing-v1/results/audit.json": "408d1c9a95a42fb4efc25e9191e060cd28741b0d203988247cef4eed24dc0c49",
+    "successors/cell-trace-string-timing-v1/results/export-manifest.json": "da33be016e1bdf4e6f0235def4d96badff97182d5603f984837462703ceb0cc0",
+    "successors/cell-trace-string-timing-v1/results/first-attempt.json": "de702be7b6f413f30328dde7a09b2be41dec0f1793720ae78e5f67a88da630f8",
+    "successors/cell-trace-string-timing-v1/results/study.json": "522c3ff74be4d90aba224c25a6eeb14840d0f73ac65a5ab0a347b365ebcd3633",
+    "successors/cell-trace-string-timing-v1/run_timing.py": "b4d6e815650cf05dd4e126b714d08f832643e2e0e01af34faed5812ced80df53",
+    "tools/verify_string_timing_export.py": "8b6e2225a52bc6def4c208d8b135df27760748d0330bdf3fd000dec1cd86eb89"
+  },
+  "first_late_threshold_s": [
+    "4906/5",
+    "4907/5"
+  ],
+  "last_exclusion_reasons": {
+    "capacity": 158,
+    "power": 10,
+    "prefix": 193
+  },
+  "late_case_count": 23,
+  "latest": {
+    "case": [
+      5243,
+      0,
+      "25/electrical/best_cell"
+    ],
+    "excluded_through_s": "5818/5",
+    "feasible_from_s": "11637/10",
+    "horizon_s": "20499085357469501/17592186044416"
+  },
+  "merged_certified_at_or_before_s": {
+    "0": 2134,
+    "10": 2179,
+    "120": 2372,
+    "1200": 2495,
+    "30": 2226,
+    "300": 2472,
+    "60": 2295,
+    "900": 2472
+  },
+  "native_AE02_verification": {
+    "candidate_evaluations": 103680,
+    "frontier_audit": "PASS",
+    "maximum_normalized_decimal_residual": 3.684687927421312e-16,
+    "scheduled_outcomes": 7488,
+    "unit_tests": 18,
+    "unsupported_region_audit": "PASS"
+  },
+  "numerical_controls": {
+    "literal_stock_summary_comparisons": 3125,
+    "one_second_known_crossing": "PASS"
+  },
+  "parent_common_series_receipt_sha256": "e734a39cedd66b6ffc37378926f860d2fb3b653e5ace620166ea425c6e5baddc",
+  "producer_source_files_sha256": {
+    "storage-density/docs/results/2026/11-26/stanford-power-floor-verification.json": "f17ba12e1d3973e9bc919bc1a7538d18460e5e70d9f835bb4e5fc294a6e39df6",
+    "storage-density/docs/results/2026/11-27/stanford-electrothermal-prefix-verification.json": "6a69af76b02c7772860d0f1fd062f926e1891344d8da32c581ab1432c525156a",
+    "storage-density/docs/results/2026/11-27/stanford-intermediate-rate-verification.json": "4079ebe9e2953b8756b3cd6b9601e8365b3a4f6a50cc419f8608fa20cec3b39f",
+    "storage-density/docs/results/2026/11-28/m50-temperature-cutoff-findings.md": "b5a313d79c57aea638a589d289e234bddfcd968e473f31a22396b6f495b1fc29",
+    "storage-density/docs/results/2026/11-28/m50-temperature-cutoff-verification.json": "544bf920c6f9db94992fed8154bc124aa2a364a317abc299945ac11e848774c5",
+    "storage-density/successors/m50-temperature-cutoff-v1/README.md": "34fe6428f894bc88adb989c74371b41852d4b5d20138e4a63eb26f2ac7fd64dc",
+    "storage-density/successors/m50-temperature-cutoff-v1/audit_cutoff.py": "6923acc58f5385dbb36b62129f2a5641652676add8cb757791cc8c6bbef35400",
+    "storage-density/successors/m50-temperature-cutoff-v1/cutoff_band.py": "b7362ec48a9de9f1b9a114552d5bddb0bc677029c1dd5d164dcc593a807fca9f",
+    "storage-density/successors/m50-temperature-cutoff-v1/freeze.json": "0fb827bd78e371cfd94857618904ad974341a9bdae32c673f155c35a3b9e02f9",
+    "storage-density/successors/m50-temperature-cutoff-v1/protocol.json": "52a721dd20311945a180b2b5b01b0c42d2a7796bcd22a8cfa754e13020e7bed4",
+    "storage-density/successors/m50-temperature-cutoff-v1/results/audit.json": "6c437493643190c93b3e28b82ba848ba895dd4796aa213087aaa013b5050c821",
+    "storage-density/successors/m50-temperature-cutoff-v1/results/export-manifest.json": "3957f1f13ec3d5282d341bf466299938ef8fa6e023286259b1803b708e385032",
+    "storage-density/successors/m50-temperature-cutoff-v1/results/first-attempt.json": "a6fcd1feb8d4f6777a02280102fddd3e76d4d478fe3457631ea18c53d5b01faf",
+    "storage-density/successors/m50-temperature-cutoff-v1/results/study.json": "f2028220cc63b8fb16618769b2983e4436af9cb53fc3f5b58a881f61e82716f6",
+    "storage-density/successors/m50-temperature-cutoff-v1/run_cutoff.py": "3fe8dc0460b8b5a31ccfb74676a404a2a40e0407eebc0a088d4a017483fc8b31",
+    "storage-density/successors/m50-temperature-cutoff-v1/tests/test_cutoff_band.py": "09f82e8ca2a9526dc3bf8d80993f03d4d948a1716404f15f430bfef8dff92842",
+    "storage-density/successors/stanford-discharge-energy-v1/freeze.json": "592d25e97e58d1dcc6621825fd5a6b8115013dcc23867c9edcd15164effafbdd",
+    "storage-density/successors/stanford-discharge-energy-v1/protocol.json": "2867220cd9e11c2514cdbb3e4ef36549c21fdf2a0dbbd96290db56b4a08ec51b",
+    "storage-density/successors/stanford-discharge-energy-v1/step5.csv.gz": "b0ad245b934f36bfb2184ec32f4d59eebf410c0873b0a348b47ab9a1df64490d",
+    "storage-density/successors/stanford-intermediate-rate-v1/source-readback.json": "3d60056414f0e073f90c214fce9158fd10198852c182ee014c1ef99d36d8696a",
+    "storage-density/successors/stanford-intermediate-rate-v1/step5-2c.csv.gz": "1d5fa334dc31a709351b1da0543375b595df625bfe46296011fcb94dcd6a331f"
+  },
+  "refined_width_counts_s": {
+    "1/10": 14,
+    "1/5": 4
+  },
+  "scope": "Fixed 201-series designs at the 50 Wh/kg and 2000 W/kg buffer rating. One unavailable string at a chosen mission-relative time using producer-fixed discharge trajectories.",
+  "status": "PASS"
+}

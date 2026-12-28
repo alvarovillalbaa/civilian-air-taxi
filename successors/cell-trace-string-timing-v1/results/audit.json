@@ -1,0 +1,20 @@
+{
+  "cohort": {
+    "eligible": 2544,
+    "initially_certified": 2134,
+    "nominal_certified": 2495,
+    "recomputed": 361,
+    "registered": 4048
+  },
+  "counts": {
+    "actual_split_cells": 3860,
+    "brackets_verified": 361,
+    "excluded_endpoints": 361,
+    "feasible_endpoints": 361,
+    "independent_flow_cells": 493524,
+    "width_at_most_one_second": 343
+  },
+  "freeze_sha256": "6a39b2882940d31bde6ebf706e8631900d78725fbf493b722575f796dac737b5",
+  "status": "PASS",
+  "study_sha256": "522c3ff74be4d90aba224c25a6eeb14840d0f73ac65a5ab0a347b365ebcd3633"
+}

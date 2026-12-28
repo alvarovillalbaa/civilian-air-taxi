@@ -1,0 +1,10 @@
+architecture,distance_m,conditions,energy_empty,all_screens_empty,old_grid_has_pass,continuous_interval,continuous_interval_missed_by_grid
+lift-cruise,20000,768,0,167,488,601,113
+lift-cruise,50000,768,0,619,4,149,145
+lift-cruise,100000,768,0,768,0,0,0
+multicopter,20000,768,0,239,416,529,113
+multicopter,50000,768,264,768,0,0,0
+multicopter,100000,768,768,768,0,0,0
+tilt,20000,768,0,263,339,505,166
+tilt,50000,768,0,668,23,100,77
+tilt,100000,768,0,768,0,0,0

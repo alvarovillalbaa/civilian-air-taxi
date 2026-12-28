@@ -1,0 +1,112 @@
+{
+  "checks": [
+    {
+      "command": "PYTHONPATH=src:successors/matched-concepts-v1 python3.12 -m unittest discover -s successors/matched-concepts-v1/tests",
+      "exit_code": 0,
+      "tests": 13
+    },
+    {
+      "command": "PYTHONPATH=src python3.12 -m unittest discover -s tests/unit",
+      "exit_code": 0,
+      "tests": 18
+    },
+    {
+      "candidates": 720,
+      "command": "python3.12 successors/matched-concepts-v1/diagnose.py --check",
+      "exit_code": 0,
+      "numeric_ledger_selection_and_frontier_equivalence": "exact",
+      "separate_contexts": 5
+    },
+    {
+      "candidate_evaluations": 4320,
+      "command": "PYTHONPATH=src python3.12 scripts/study.py replay pilot",
+      "exit_code": 0,
+      "outcomes": 312
+    },
+    {
+      "candidate_evaluations": 103680,
+      "command": "PYTHONPATH=src python3.12 scripts/study.py replay main",
+      "exit_code": 0,
+      "outcomes": 7488
+    },
+    {
+      "candidate_evaluations": 103680,
+      "command": "PYTHONPATH=src python3.12 scripts/verify.py",
+      "exit_code": 0,
+      "maximum_normalized_decimal_residual": 3.684687927421312e-16,
+      "outcomes": 7488
+    },
+    {
+      "command": "PYTHONPATH=src python3.12 scripts/analyze.py main --check",
+      "exit_code": 0
+    },
+    {
+      "command": "PYTHONPATH=src python3.12 scripts/export.py --check",
+      "exit_code": 0
+    },
+    {
+      "command": "PYTHONPATH=src EXISTING_PYTHON scripts/check_contracts.py --contracts-repo ../research-contracts",
+      "envelopes": 12,
+      "exit_code": 0,
+      "linked_bundle": "PASS",
+      "tamper_rejections": 3
+    },
+    {
+      "check": "git diff --check and new-file whitespace",
+      "result": "PASS"
+    }
+  ],
+  "counterexamples": {
+    "negative_joint_mass": {
+      "energy_difference_Wh": -8771.225955801638,
+      "invalid_joint_mass_kg": -100,
+      "legacy_screen_status": "pass",
+      "mass_difference_kg": -145.0,
+      "reason": "joint_kg must be nonnegative and inside finite numeric support",
+      "successor_refused": true
+    },
+    "same_label_different_distance": {
+      "comparison_context_sha256": [
+        "a0240eadf6f960e7041d870ac8869c899a8130dd892739a792936f3fa3ac4f5e",
+        "d8f7ecc1b5df243905804adb7cb6957333b5077b7d9a9221312c089209b9e98b"
+      ],
+      "distances_m": [
+        20000,
+        10000.0
+      ],
+      "legacy_energy_selection": "same-hardware-short-task",
+      "mission_labels_equal": true,
+      "reason": "different mission assumptions, ablations or model boundaries cannot share a ranking",
+      "required_Wh": [
+        163069.85588310653,
+        133101.53113077822
+      ],
+      "successor_refused": true
+    }
+  },
+  "independent_review": "Initial compare-side inventory audit gap identified and corrected before first diagnostic. Rehashed negative/closed inventory, broken mass/energy and reserve classification now reject; independent follow-up passed.",
+  "initial_command_failure": {
+    "cause": "Contract check command omitted PYTHONPATH=src",
+    "error": "ModuleNotFoundError: civilian_air_taxi",
+    "product_source_changed": false,
+    "resolved": "Reran documented command with PYTHONPATH=src and existing read-only validator environment"
+  },
+  "limits": [
+    "Known hypothetical mission/cards reused; no new independent missions or empirical material evidence",
+    "Complete supplied mission metadata is part of context; unmatched tasks and ablations cannot share ranking",
+    "Unsigned hashes do not authenticate producers or prove third-party execution",
+    "No new aircraft physics, global feasibility, operation, original-study reissue or historical reselection",
+    "No dependency install, hosted CI, publication or fresh-installation proof"
+  ],
+  "model_version": "ae02-matched-concepts/1.0.0",
+  "recorded_at_utc": "2026-11-16T19:54:04.885019+00:00",
+  "source_sha256": {
+    "successors/matched-concepts-v1/README.md": "a1635d95276626dfa73209e26ea6503676e6bb89b342fe25af177ec16b599464",
+    "successors/matched-concepts-v1/diagnose.py": "ef42743e16597b9e4205ba8a351023172e54b8f28bd3b1879923ba9c65f0310f",
+    "successors/matched-concepts-v1/matched_concepts.py": "283c41cfa73265e6d693f23bc2b17ddaf2dd0ba0a1760fd10ae4b31ea3cb47b7",
+    "successors/matched-concepts-v1/protocol.json": "612f36b56332a5379cbd02efa5a9c4af6c0016f28bf3c550227cac0dd627a6ed",
+    "successors/matched-concepts-v1/results/diagnostic.json": "91d19df6299da54d5b30cb58c874d3e318b77438352ae70ef6c12c46d4be7ccb",
+    "successors/matched-concepts-v1/tests/test_matched_concepts.py": "870e3cf74e9d635fff44fcbf8007b6d7c65637d74a2a378fb2181f0a02237327"
+  },
+  "stage": "post_outcome_analytic_correction"
+}

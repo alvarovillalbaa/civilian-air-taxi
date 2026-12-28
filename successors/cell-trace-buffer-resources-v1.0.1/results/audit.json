@@ -1,0 +1,17 @@
+{
+  "audit_revision": "ae02/cell-trace-buffer-resources-audit/1.0.2",
+  "audit_sha256": "b4a393b89cb29f3a29d82c8c15cc2e302bf27c35bc9c06d28d9827398fdff42c",
+  "counts": {
+    "eligible": 2544,
+    "independent_flow_cells": 284592,
+    "independent_resource_certificates": 246,
+    "independent_specimen_orders": 344,
+    "panels": 4048,
+    "resource_certificates": 15264,
+    "windows": 253
+  },
+  "freeze_sha256": "161d8a83a944a12575bf9c4a01de3b22b260ed52e06561412e2076afc07a33a2",
+  "status": "PASS",
+  "study": "ae02/cell-trace-buffer-resources/1.0.1",
+  "study_sha256": "a405fedeec231b55266f9f9362d9586c918ef645d7bb489927fee1c59050af1f"
+}

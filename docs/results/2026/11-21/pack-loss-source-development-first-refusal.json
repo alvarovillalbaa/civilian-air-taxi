@@ -1,0 +1,9 @@
+{
+  "status": "FAIL",
+  "phase": "unfrozen source materialization",
+  "command": "python3.11 -B successors/continuous-pack-loss-v1/source.py",
+  "error": "Source segment identity/duration/native reconstruction assertion refused before profiles.json was written.",
+  "complete_new_continuum_matrix_executed": false,
+  "frozen_scientific_bytes_changed": false,
+  "retention": "Preserve this development refusal; inspect the owning native segment labels and equations before correcting source materialization."
+}

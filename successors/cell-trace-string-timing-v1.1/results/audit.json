@@ -1,0 +1,13 @@
+{
+  "counts": {
+    "actual_split_cells": 66,
+    "cases_verified": 18,
+    "endpoints_verified": 36,
+    "independent_flow_cells": 81458,
+    "within_one_second": 18,
+    "within_one_tenth_second": 14
+  },
+  "freeze_sha256": "3edb4e6e1a603f3b5220bfe759c6e82af2eb892070d625aba5f5e5c1996360f6",
+  "status": "PASS",
+  "study_sha256": "d90db5ff9e9cf64781c4c491a92e5cc4e947f3aebb6b97b742e5bf9a9620236e"
+}

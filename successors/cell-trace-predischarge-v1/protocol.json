@@ -1,0 +1,9 @@
+{
+  "study": "ae02/cell-trace-predischarge/1.0.0",
+  "parent_receipt_sha256": "5070a7bd143279dbcd41c01b1cd795fed43a2c32aaade9bb16eae7263273da32",
+  "prior_discharge_budgets_s": [0, 60, 120, 300],
+  "comparison": "At each budget D, require one fixed rate and one fixed installed mass to cover every prior discharge time from 0 to D, without resets between the earlier and mission portions. Keep the parent listed and every-order clocks, both voltage and surface-rise modes, and both specimen comparators.",
+  "admission": "Reuse all 253 continuous compliance windows for 69 modeled missions and all 108 measured traces. Require exact equality to every parent comparison at a budget of zero. Keep the original loaded opening as the temperature reference and enforce the inherited first-touch and trace-end rules from that origin.",
+  "evaluation": "For each hold placement [a,b], minimize positive interpolated voltage times interpolated current over the expanded interval [a,b+D]. Reject each trace unless the full ledger plus D fits in its permitted prefix. Keep the established continuous mass witness and cubic exclusions with the original fraction resolution.",
+  "limitations": "The earlier load uses the recorded current. Retain ideal diversion of excess power and the 80 percent active cell mass fraction. No rest, current switching, installed thermal dynamics, physical aircraft operation or deployment claim."
+}

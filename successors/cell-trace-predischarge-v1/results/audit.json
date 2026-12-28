@@ -1,0 +1,132 @@
+{
+  "checked_mass_windows": 253,
+  "distinct_measured_traces": 108,
+  "effects_relative_to_zero": {
+    "120/every_order/electrical/all_cells": {
+      "cohort_windows": 1518,
+      "horizon_lost": 126,
+      "strict_loss_with_surviving_horizon": 856
+    },
+    "120/every_order/electrical/best_cell": {
+      "cohort_windows": 1518,
+      "horizon_lost": 0,
+      "strict_loss_with_surviving_horizon": 1510
+    },
+    "120/every_order/surface_5K/all_cells": {
+      "cohort_windows": 1518,
+      "horizon_lost": 0,
+      "strict_loss_with_surviving_horizon": 0
+    },
+    "120/every_order/surface_5K/best_cell": {
+      "cohort_windows": 1518,
+      "horizon_lost": 0,
+      "strict_loss_with_surviving_horizon": 1489
+    },
+    "120/listed/electrical/all_cells": {
+      "cohort_windows": 1518,
+      "horizon_lost": 126,
+      "strict_loss_with_surviving_horizon": 856
+    },
+    "120/listed/electrical/best_cell": {
+      "cohort_windows": 1518,
+      "horizon_lost": 0,
+      "strict_loss_with_surviving_horizon": 1504
+    },
+    "120/listed/surface_5K/all_cells": {
+      "cohort_windows": 1518,
+      "horizon_lost": 0,
+      "strict_loss_with_surviving_horizon": 0
+    },
+    "120/listed/surface_5K/best_cell": {
+      "cohort_windows": 1518,
+      "horizon_lost": 0,
+      "strict_loss_with_surviving_horizon": 1483
+    },
+    "300/every_order/electrical/all_cells": {
+      "cohort_windows": 1518,
+      "horizon_lost": 244,
+      "strict_loss_with_surviving_horizon": 738
+    },
+    "300/every_order/electrical/best_cell": {
+      "cohort_windows": 1518,
+      "horizon_lost": 0,
+      "strict_loss_with_surviving_horizon": 1518
+    },
+    "300/every_order/surface_5K/all_cells": {
+      "cohort_windows": 1518,
+      "horizon_lost": 0,
+      "strict_loss_with_surviving_horizon": 0
+    },
+    "300/every_order/surface_5K/best_cell": {
+      "cohort_windows": 1518,
+      "horizon_lost": 7,
+      "strict_loss_with_surviving_horizon": 1490
+    },
+    "300/listed/electrical/all_cells": {
+      "cohort_windows": 1518,
+      "horizon_lost": 244,
+      "strict_loss_with_surviving_horizon": 738
+    },
+    "300/listed/electrical/best_cell": {
+      "cohort_windows": 1518,
+      "horizon_lost": 0,
+      "strict_loss_with_surviving_horizon": 1518
+    },
+    "300/listed/surface_5K/all_cells": {
+      "cohort_windows": 1518,
+      "horizon_lost": 0,
+      "strict_loss_with_surviving_horizon": 0
+    },
+    "300/listed/surface_5K/best_cell": {
+      "cohort_windows": 1518,
+      "horizon_lost": 7,
+      "strict_loss_with_surviving_horizon": 1490
+    },
+    "60/every_order/electrical/all_cells": {
+      "cohort_windows": 1518,
+      "horizon_lost": 50,
+      "strict_loss_with_surviving_horizon": 932
+    },
+    "60/every_order/electrical/best_cell": {
+      "cohort_windows": 1518,
+      "horizon_lost": 0,
+      "strict_loss_with_surviving_horizon": 1489
+    },
+    "60/every_order/surface_5K/all_cells": {
+      "cohort_windows": 1518,
+      "horizon_lost": 0,
+      "strict_loss_with_surviving_horizon": 0
+    },
+    "60/every_order/surface_5K/best_cell": {
+      "cohort_windows": 1518,
+      "horizon_lost": 0,
+      "strict_loss_with_surviving_horizon": 1371
+    },
+    "60/listed/electrical/all_cells": {
+      "cohort_windows": 1518,
+      "horizon_lost": 50,
+      "strict_loss_with_surviving_horizon": 932
+    },
+    "60/listed/electrical/best_cell": {
+      "cohort_windows": 1518,
+      "horizon_lost": 0,
+      "strict_loss_with_surviving_horizon": 1475
+    },
+    "60/listed/surface_5K/all_cells": {
+      "cohort_windows": 1518,
+      "horizon_lost": 0,
+      "strict_loss_with_surviving_horizon": 0
+    },
+    "60/listed/surface_5K/best_cell": {
+      "cohort_windows": 1518,
+      "horizon_lost": 0,
+      "strict_loss_with_surviving_horizon": 1411
+    }
+  },
+  "exact_zero_budget_controls": 12144,
+  "independent_cubic_exclusions": 105892,
+  "independent_positive_witnesses": 23128,
+  "independent_shifted_comparisons": 36432,
+  "status": "PASS",
+  "study_sha256": "f2c537968a22382fb871cf1f7eae732544607b46c36c8316d5adc5b408f38b76"
+}

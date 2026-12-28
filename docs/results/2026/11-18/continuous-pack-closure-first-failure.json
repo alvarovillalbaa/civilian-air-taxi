@@ -1,0 +1,8 @@
+{
+  "stage": "Unfrozen verification receipt assembly",
+  "error_type": "AssertionError",
+  "expected_native_envelopes": 13,
+  "actual_native_envelopes": 12,
+  "diagnosis": "The receipt assembly counted the linked bundle as another envelope. The native checker reports 12 envelopes plus a separate linked bundle. Scientific phases and native checker passed; their outputs are unchanged.",
+  "correction": "Use the measured native count and preserve this failed assembly attempt."
+}

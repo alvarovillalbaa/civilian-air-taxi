@@ -1,0 +1,10 @@
+{
+  "study": "ae02/cell-trace-string-timing/1.0.0",
+  "parent_receipt_sha256": "e734a39cedd66b6ffc37378926f860d2fb3b653e5ace620166ea425c6e5baddc",
+  "fixed_series": 201,
+  "rating": "50Wh_2000W",
+  "timing_step_s": 1,
+  "flow_units_per_SI": 1000,
+  "fixed_setting": "Use the one recorded nominal integer witness, buffer mass, inherited trace comparator and 50-percent gain load target for each eligible case.",
+  "expected": {"registered": 4048, "eligible": 2544, "nominal_certified": 2495, "initially_certified": 2134, "recomputed": 361}
+}

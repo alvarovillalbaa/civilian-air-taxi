@@ -1,0 +1,6 @@
+{
+  "study": "ae02/cell-trace-voltage-cutoff/1.0.1",
+  "original_freeze_sha256": "a5562732216ff52f731952d2f4942f2e710c6b97f71d50a44d7fbd0eee373008",
+  "original_first_attempt_sha256": "017919209e2903fc8213488268cf5fea6ad397611deb0aaae8dd04ed6c909143",
+  "deviation": "Serialize fractions as canonical strings and use the same representation at the audit boundary. Keep all source admission, ledger selection, exact computations, comparisons and proof rules."
+}

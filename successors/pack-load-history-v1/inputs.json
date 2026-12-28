@@ -1,0 +1,13 @@
+{
+  "open_circuit_V": "400",
+  "resistance_times_mass_ohm_kg": ["20", "40", "80"],
+  "heat_capacity_J_kgK": "1000",
+  "ambient_conductance_W_kgK": "0.5",
+  "minimum_terminal_V": "280",
+  "temperature_cap_K": "330",
+  "initial_temperature": "exact source mission ambient,constant through the requested profile",
+  "chemical_budget": "For this counterfactual model only,assign the numerical source usable_Wh to available ideal-OCV chemical energy. A real rated terminal Wh/kg can already include losses;this mapping is not a calibrated decomposition of that rating.",
+  "cooling_boundary": "Authored G/m,not identified with the source installed cooler,its mass or its0.08electrical-loss rejection screen. No shared cooling resource or physical rating is established.",
+  "chronology": "Listed source segment order is a reference electrical-load order,including transition proxies and activated reserves. It is not an authenticated flight schedule. Ascending/descending load permutations bound this abstract thermal functional,not realizable flight paths.",
+  "parameter_status": "All new circuit,thermal and threshold values are authored sensitivities,not observed or fitted pack/cell parameters. No NASA cell-to-pack or material transfer is inferred."
+}

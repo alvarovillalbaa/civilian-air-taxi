@@ -1,0 +1,13 @@
+{
+  "accessed_at": "2026-11-19",
+  "primary_sources": [
+    "https://docs.pybamm.org/en/pybamm-v26.10.0.0/source/api/models/equivalent_circuit/thevenin.html",
+    "https://docs.pybamm.org/en/pybamm-v26.10.0.0/source/examples/notebooks/models/thermal-models.html"
+  ],
+  "read_scope": "Thevenin OCV/resistor/RC description and power-controlled-current option;thermal model introduction and lumped-model boundary",
+  "method_support": "These official model references support keeping terminal electrical work,circuit heat and thermal state distinct. They contain richer dynamics and heat sources than this authored constant-OCV resistor/lumped-temperature proxy.",
+  "package_installed_or_executed": false,
+  "fitted_or_measured_coefficients_imported": false,
+  "new_observations": 0,
+  "parameter_transfer_from_EN02_or_NASA": false
+}

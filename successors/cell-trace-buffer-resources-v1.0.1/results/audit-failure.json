@@ -1,0 +1,15 @@
+{
+  "audit_exit": 1,
+  "cause": "The independent audit recorded drawdown from the lower-flow history before drawdown from the upper-flow history and then compared them as lower and upper requirements.",
+  "expected_capacity_J": [970802, 970871],
+  "first_rejected_case": {
+    "arm": "ideal",
+    "cohort": "25/electrical/all_cells",
+    "gain_target_percent": 50,
+    "parent_index": 26,
+    "prior_discharge_s": 0
+  },
+  "reconstructed_capacity_mJ_in_comparison_order": [970845476, 970845469],
+  "status": "FAILED_AUDIT_BOUND_ORDER",
+  "study_sha256": "a405fedeec231b55266f9f9362d9586c918ef645d7bb489927fee1c59050af1f"
+}

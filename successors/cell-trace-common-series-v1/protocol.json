@@ -1,0 +1,10 @@
+{
+  "study": "ae02/cell-trace-common-series/1.0.0",
+  "parent_receipt_sha256": "c87b87f438bdbf50c4deed473fc417ec541731012c483f5aae376416665c5296",
+  "candidates": {"600-800": [196, 202], "600-850": [200, 201, 202, 203, 204, 205, 206, 207, 208]},
+  "target": "50",
+  "disconnected_strings": [0, 1],
+  "question": "Select a series count independently of the comparison. At each case search every non-dominated parallel count and buffer mass jointly.",
+  "outage_model": "The disconnected string is unavailable from before the first trace sample through mission end and retains its installed mass. Live strings keep their inherited traces and per-cell current. The same buffer begins empty.",
+  "audit": "Independently enumerate admissible parallel counts, verify search coverage and reconstruct one measured-flow witness for each outage state with a direct stock certificate."
+}

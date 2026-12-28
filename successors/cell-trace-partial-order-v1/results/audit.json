@@ -1,0 +1,10 @@
+{
+  "cubic_exclusions_checked": 84918,
+  "explicit_order_domains_checked": 108,
+  "measured_traces": 36,
+  "power_brackets_checked": 36432,
+  "status": "PASS",
+  "structural_windows": 253,
+  "study_sha256": "4f65c912ecdc6a2722a893286cba9dcecf43f81cec5e5d186bd3583541b9a411",
+  "unique_duration_templates": 9
+}

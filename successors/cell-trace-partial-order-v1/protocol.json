@@ -1,0 +1,11 @@
+{
+  "study": "ae02/cell-trace-partial-order/1.0.0",
+  "parent_receipt_sha256": "0d113d452a01207ac65a4c8ea4e28d38d3c825ffea4a5d32834180a42046bcec",
+  "constraints": ["reserve_last", "launch_first", "both"],
+  "controlled_arms": ["every_order", "listed"],
+  "reserve_last": "Require both reserve holds after all nominal holds. Allow either reserve order.",
+  "launch_first": "The nominal hover and climb occupy the first two positions in that order. Other holds remain unordered.",
+  "scope": "All 253 inherited mass windows and 36 LG M50 native traces. Keep 5 and 25 C, 1C through 3C, 3.0 through 3.2 V, 0 and 300 s prior-discharge budgets, and both electrical and joint 5 K cases.",
+  "primary": "Quantify how much of the every-order to listed-order power-fraction gap each chronology assumption closes, retaining both best-cell and all-six comparators. Test support at identical durations, loads and structural intervals.",
+  "verification": "Enumerate every topological placement using exact duration subset sums. Independently filter all labeled permutations and verify the hold domains, power minima, continuous mass witnesses and upper exclusions."
+}

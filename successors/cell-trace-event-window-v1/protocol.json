@@ -1,0 +1,11 @@
+{
+  "study": "ae02/cell-trace-event-window/1.0.0",
+  "checkpoint_receipt_sha256": "c43841431103367bffc99941e9195185764c3e995c319df3d8e7868ca22c83fb",
+  "event_window_s": [0, 300],
+  "target_retention_width": "1/2000",
+  "maximum_depth_per_cell": 12,
+  "question": "For the same 193 precharge-dependent cases, enclose the maximum retained-stock requirement over every real-valued disconnection time in the first 300 seconds. Compare with the six fixed checkpoints.",
+  "method": "Keep identical source, load, stock, ratings and traces. Use endpoint stock and pointwise signed flow bounds within each constant-load cell. Bound retention from above over the full interval and below at explicit time and path witnesses. Subdivide where the finite enclosure is too wide, preserving any residual uncertainty.",
+  "audit": "Rebuild stock and suffix endpoints via separate literal forward and backward recurrence. Check strict affine time feasibility at the reported retention upper bound on every leaf. Verify the matched lower witness, partition cover, same cases and checkpoint counts.",
+  "limits": "Modeled electrical support only. No fault likelihood, installed thermal dynamics, live current redistribution, controls, physical flight evidence or extrapolation beyond the registered event window."
+}

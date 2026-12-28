@@ -1,0 +1,820 @@
+{
+  "checkout_head": "48e7fbd01370c4b0af3c45c50f07110d75351243",
+  "checks": {
+    "AE-02_unit_tests": 18,
+    "AE-02_verifier": "PASS",
+    "audit_counts": {
+      "continuous_exclusions": 4402,
+      "eligible": 2544,
+      "independent_flow_cells": 456,
+      "independent_witnesses": 2,
+      "integer_certificates": 97154,
+      "nominal_from_offline": 26874,
+      "panels": 4048,
+      "stock_probes": 40647
+    },
+    "byte_identical_replay": "d800c63aaa8edc896ae4701dea32e981e2523c81473dd95210e5c4c9d8dfd7d9",
+    "export_bytes": 64533003,
+    "export_files": 172,
+    "incorrect_pin_refusals": 2,
+    "isolation_probes_per_run": 5,
+    "series_subsets_per_rating_and_availability": 511,
+    "successor_unit_tests": 3,
+    "workspace_unit_tests": 23
+  },
+  "date": "2026-11-28",
+  "evidence_scope": "Model comparison at a fixed series count, with whole parallel strings and fixed early isolation of one string. Preserves load, installed mass, traces, ratings and buffer assumptions. Protection, transient behavior, wiring, physical thermal behavior and aircraft operation remain open.",
+  "files_sha256": {
+    "docs/results/2026/11-28/cell-trace-common-series-findings.md": "1bdaf99aa26a03a5d28e5336183eb625cae73adf9164daa3d687304cd7eaec4d",
+    "successors/cell-trace-common-series-v1/README.md": "d1b76a260bc345eeb3f10f20dde3bf147cfc0643046d9d2532ea8233638f7a02",
+    "successors/cell-trace-common-series-v1/audit_common.py": "0bef2588649532915fd465c6a7a77b02456f096bb94e8ef258fecb676cfd66f2",
+    "successors/cell-trace-common-series-v1/freeze.json": "8acdc05d761909d4f1509908b795965fdaddc66ac86c796366117cc60a1b784f",
+    "successors/cell-trace-common-series-v1/protocol.json": "39b8ef965ca330ed7469cec30df7539663a7af1eda4b4c24120011d6e14f39ff",
+    "successors/cell-trace-common-series-v1/results/audit.json": "e0e320ef1274199fa0c005ef492a690ae8c8c008e18d5eef9a89f53f92fbfa26",
+    "successors/cell-trace-common-series-v1/results/export-manifest.json": "5c758e404d206c2db59825a085f3660a7a52fc6350af4545297de685a364251d",
+    "successors/cell-trace-common-series-v1/results/first-attempt.json": "d944dfe498d546ae9be922d1c8907424eaba62160ddaa5271bac4a9ce7313945",
+    "successors/cell-trace-common-series-v1/results/study.json": "d800c63aaa8edc896ae4701dea32e981e2523c81473dd95210e5c4c9d8dfd7d9",
+    "successors/cell-trace-common-series-v1/run_common.py": "914785b0d4aeb190202bc6147a8f66687d6a865a85c9f03e3df9b7691a3a21c6",
+    "successors/cell-trace-common-series-v1/tests/test_common.py": "bb85dfed2161c60d65cf4fc2db234572025c7b958bb98e434e88042e20b8cf55"
+  },
+  "freeze_sha256": "8acdc05d761909d4f1509908b795965fdaddc66ac86c796366117cc60a1b784f",
+  "primary": {
+    "selected_outage_witness": {
+      "key": [
+        876,
+        0,
+        "25/electrical/best_cell"
+      ],
+      "live_cells": 21600,
+      "load_bp": 8687,
+      "series": 200,
+      "witness": {
+        "buffer_kg": "43668396114140666593/1152921504606846976",
+        "parallel": 109
+      }
+    },
+    "summary": {
+      "600-800": {
+        "20Wh_1000W": {
+          "196": [
+            {
+              "continuous_exclusion": 163,
+              "feasible": 2161,
+              "indeterminate": 2,
+              "stock_excluded": 167,
+              "voltage_exclusion": 51
+            },
+            {
+              "continuous_exclusion": 163,
+              "feasible": 573,
+              "integer_or_power_exclusion": 522,
+              "stock_excluded": 1235,
+              "voltage_exclusion": 51
+            }
+          ],
+          "202": [
+            {
+              "continuous_exclusion": 172,
+              "feasible": 1003,
+              "stock_excluded": 41,
+              "voltage_exclusion": 1328
+            },
+            {
+              "continuous_exclusion": 172,
+              "feasible": 227,
+              "indeterminate": 1,
+              "integer_or_power_exclusion": 244,
+              "stock_excluded": 572,
+              "voltage_exclusion": 1328
+            }
+          ],
+          "any_series": [
+            {
+              "excluded": 329,
+              "feasible": 2213,
+              "indeterminate": 2
+            },
+            {
+              "excluded": 1928,
+              "feasible": 615,
+              "indeterminate": 1
+            }
+          ]
+        },
+        "50Wh_2000W": {
+          "196": [
+            {
+              "continuous_exclusion": 49,
+              "feasible": 2444,
+              "voltage_exclusion": 51
+            },
+            {
+              "continuous_exclusion": 49,
+              "feasible": 2140,
+              "indeterminate": 2,
+              "integer_or_power_exclusion": 6,
+              "stock_excluded": 296,
+              "voltage_exclusion": 51
+            }
+          ],
+          "202": [
+            {
+              "continuous_exclusion": 49,
+              "feasible": 1167,
+              "voltage_exclusion": 1328
+            },
+            {
+              "continuous_exclusion": 49,
+              "feasible": 994,
+              "integer_or_power_exclusion": 13,
+              "stock_excluded": 160,
+              "voltage_exclusion": 1328
+            }
+          ],
+          "any_series": [
+            {
+              "excluded": 49,
+              "feasible": 2495
+            },
+            {
+              "excluded": 329,
+              "feasible": 2213,
+              "indeterminate": 2
+            }
+          ]
+        }
+      },
+      "600-850": {
+        "20Wh_1000W": {
+          "200": [
+            {
+              "continuous_exclusion": 172,
+              "feasible": 2149,
+              "stock_excluded": 223
+            },
+            {
+              "continuous_exclusion": 172,
+              "feasible": 624,
+              "integer_or_power_exclusion": 523,
+              "stock_excluded": 1225
+            }
+          ],
+          "201": [
+            {
+              "continuous_exclusion": 172,
+              "feasible": 2182,
+              "stock_excluded": 190
+            },
+            {
+              "continuous_exclusion": 172,
+              "feasible": 611,
+              "integer_or_power_exclusion": 545,
+              "stock_excluded": 1216
+            }
+          ],
+          "202": [
+            {
+              "continuous_exclusion": 172,
+              "feasible": 2153,
+              "stock_excluded": 219
+            },
+            {
+              "continuous_exclusion": 172,
+              "feasible": 602,
+              "indeterminate": 1,
+              "integer_or_power_exclusion": 603,
+              "stock_excluded": 1166
+            }
+          ],
+          "203": [
+            {
+              "continuous_exclusion": 172,
+              "feasible": 2132,
+              "stock_excluded": 240
+            },
+            {
+              "continuous_exclusion": 172,
+              "feasible": 613,
+              "integer_or_power_exclusion": 553,
+              "stock_excluded": 1206
+            }
+          ],
+          "204": [
+            {
+              "continuous_exclusion": 172,
+              "feasible": 2161,
+              "stock_excluded": 211
+            },
+            {
+              "continuous_exclusion": 172,
+              "feasible": 621,
+              "integer_or_power_exclusion": 625,
+              "stock_excluded": 1126
+            }
+          ],
+          "205": [
+            {
+              "continuous_exclusion": 172,
+              "feasible": 2161,
+              "stock_excluded": 211
+            },
+            {
+              "continuous_exclusion": 172,
+              "feasible": 621,
+              "integer_or_power_exclusion": 620,
+              "stock_excluded": 1131
+            }
+          ],
+          "206": [
+            {
+              "continuous_exclusion": 172,
+              "feasible": 2128,
+              "indeterminate": 1,
+              "stock_excluded": 243
+            },
+            {
+              "continuous_exclusion": 172,
+              "feasible": 609,
+              "integer_or_power_exclusion": 639,
+              "stock_excluded": 1124
+            }
+          ],
+          "207": [
+            {
+              "continuous_exclusion": 172,
+              "feasible": 2147,
+              "indeterminate": 1,
+              "stock_excluded": 224
+            },
+            {
+              "continuous_exclusion": 172,
+              "feasible": 594,
+              "integer_or_power_exclusion": 626,
+              "stock_excluded": 1152
+            }
+          ],
+          "208": [
+            {
+              "continuous_exclusion": 172,
+              "feasible": 2145,
+              "stock_excluded": 227
+            },
+            {
+              "continuous_exclusion": 172,
+              "feasible": 612,
+              "integer_or_power_exclusion": 727,
+              "stock_excluded": 1033
+            }
+          ],
+          "any_series": [
+            {
+              "excluded": 172,
+              "feasible": 2372
+            },
+            {
+              "excluded": 1915,
+              "feasible": 629
+            }
+          ]
+        },
+        "50Wh_2000W": {
+          "200": [
+            {
+              "continuous_exclusion": 49,
+              "feasible": 2495
+            },
+            {
+              "continuous_exclusion": 49,
+              "feasible": 2094,
+              "integer_or_power_exclusion": 20,
+              "stock_excluded": 381
+            }
+          ],
+          "201": [
+            {
+              "continuous_exclusion": 49,
+              "feasible": 2495
+            },
+            {
+              "continuous_exclusion": 49,
+              "feasible": 2134,
+              "integer_or_power_exclusion": 39,
+              "stock_excluded": 322
+            }
+          ],
+          "202": [
+            {
+              "continuous_exclusion": 49,
+              "feasible": 2495
+            },
+            {
+              "continuous_exclusion": 49,
+              "feasible": 2101,
+              "integer_or_power_exclusion": 30,
+              "stock_excluded": 364
+            }
+          ],
+          "203": [
+            {
+              "continuous_exclusion": 49,
+              "feasible": 2495
+            },
+            {
+              "continuous_exclusion": 49,
+              "feasible": 2047,
+              "integer_or_power_exclusion": 40,
+              "stock_excluded": 408
+            }
+          ],
+          "204": [
+            {
+              "continuous_exclusion": 49,
+              "feasible": 2495
+            },
+            {
+              "continuous_exclusion": 49,
+              "feasible": 2102,
+              "indeterminate": 1,
+              "integer_or_power_exclusion": 45,
+              "stock_excluded": 347
+            }
+          ],
+          "205": [
+            {
+              "continuous_exclusion": 49,
+              "feasible": 2495
+            },
+            {
+              "continuous_exclusion": 49,
+              "feasible": 2083,
+              "integer_or_power_exclusion": 55,
+              "stock_excluded": 357
+            }
+          ],
+          "206": [
+            {
+              "continuous_exclusion": 49,
+              "feasible": 2495
+            },
+            {
+              "continuous_exclusion": 49,
+              "feasible": 2017,
+              "indeterminate": 1,
+              "integer_or_power_exclusion": 51,
+              "stock_excluded": 426
+            }
+          ],
+          "207": [
+            {
+              "continuous_exclusion": 49,
+              "feasible": 2495
+            },
+            {
+              "continuous_exclusion": 49,
+              "feasible": 2036,
+              "indeterminate": 2,
+              "integer_or_power_exclusion": 37,
+              "stock_excluded": 420
+            }
+          ],
+          "208": [
+            {
+              "continuous_exclusion": 49,
+              "feasible": 2495
+            },
+            {
+              "continuous_exclusion": 49,
+              "feasible": 2040,
+              "integer_or_power_exclusion": 45,
+              "stock_excluded": 410
+            }
+          ],
+          "any_series": [
+            {
+              "excluded": 49,
+              "feasible": 2495
+            },
+            {
+              "excluded": 72,
+              "feasible": 2472
+            }
+          ]
+        }
+      }
+    },
+    "wider_band_subset_bounds": {
+      "20Wh_1000W": {
+        "0": {
+          "1": {
+            "first_witnessing_set": [
+              201
+            ],
+            "max_possible_cases": 2182,
+            "max_witnessed_cases": 2182
+          },
+          "2": {
+            "first_witnessing_set": [
+              200,
+              201
+            ],
+            "max_possible_cases": 2368,
+            "max_witnessed_cases": 2368
+          },
+          "3": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202
+            ],
+            "max_possible_cases": 2372,
+            "max_witnessed_cases": 2372
+          },
+          "4": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202,
+              203
+            ],
+            "max_possible_cases": 2372,
+            "max_witnessed_cases": 2372
+          },
+          "5": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202,
+              203,
+              204
+            ],
+            "max_possible_cases": 2372,
+            "max_witnessed_cases": 2372
+          },
+          "6": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "max_possible_cases": 2372,
+            "max_witnessed_cases": 2372
+          },
+          "7": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205,
+              206
+            ],
+            "max_possible_cases": 2372,
+            "max_witnessed_cases": 2372
+          },
+          "8": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207
+            ],
+            "max_possible_cases": 2372,
+            "max_witnessed_cases": 2372
+          },
+          "9": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "max_possible_cases": 2372,
+            "max_witnessed_cases": 2372
+          }
+        },
+        "1": {
+          "1": {
+            "first_witnessing_set": [
+              200
+            ],
+            "max_possible_cases": 624,
+            "max_witnessed_cases": 624
+          },
+          "2": {
+            "first_witnessing_set": [
+              201,
+              204
+            ],
+            "max_possible_cases": 629,
+            "max_witnessed_cases": 629
+          },
+          "3": {
+            "first_witnessing_set": [
+              200,
+              201,
+              204
+            ],
+            "max_possible_cases": 629,
+            "max_witnessed_cases": 629
+          },
+          "4": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202,
+              204
+            ],
+            "max_possible_cases": 629,
+            "max_witnessed_cases": 629
+          },
+          "5": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202,
+              203,
+              204
+            ],
+            "max_possible_cases": 629,
+            "max_witnessed_cases": 629
+          },
+          "6": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "max_possible_cases": 629,
+            "max_witnessed_cases": 629
+          },
+          "7": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205,
+              206
+            ],
+            "max_possible_cases": 629,
+            "max_witnessed_cases": 629
+          },
+          "8": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207
+            ],
+            "max_possible_cases": 629,
+            "max_witnessed_cases": 629
+          },
+          "9": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "max_possible_cases": 629,
+            "max_witnessed_cases": 629
+          }
+        }
+      },
+      "50Wh_2000W": {
+        "0": {
+          "1": {
+            "first_witnessing_set": [
+              200
+            ],
+            "max_possible_cases": 2495,
+            "max_witnessed_cases": 2495
+          },
+          "2": {
+            "first_witnessing_set": [
+              200,
+              201
+            ],
+            "max_possible_cases": 2495,
+            "max_witnessed_cases": 2495
+          },
+          "3": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202
+            ],
+            "max_possible_cases": 2495,
+            "max_witnessed_cases": 2495
+          },
+          "4": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202,
+              203
+            ],
+            "max_possible_cases": 2495,
+            "max_witnessed_cases": 2495
+          },
+          "5": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202,
+              203,
+              204
+            ],
+            "max_possible_cases": 2495,
+            "max_witnessed_cases": 2495
+          },
+          "6": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "max_possible_cases": 2495,
+            "max_witnessed_cases": 2495
+          },
+          "7": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205,
+              206
+            ],
+            "max_possible_cases": 2495,
+            "max_witnessed_cases": 2495
+          },
+          "8": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207
+            ],
+            "max_possible_cases": 2495,
+            "max_witnessed_cases": 2495
+          },
+          "9": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "max_possible_cases": 2495,
+            "max_witnessed_cases": 2495
+          }
+        },
+        "1": {
+          "1": {
+            "first_witnessing_set": [
+              201
+            ],
+            "max_possible_cases": 2134,
+            "max_witnessed_cases": 2134
+          },
+          "2": {
+            "first_witnessing_set": [
+              200,
+              201
+            ],
+            "max_possible_cases": 2431,
+            "max_witnessed_cases": 2431
+          },
+          "3": {
+            "first_witnessing_set": [
+              202,
+              203,
+              204
+            ],
+            "max_possible_cases": 2472,
+            "max_witnessed_cases": 2472
+          },
+          "4": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202,
+              204
+            ],
+            "max_possible_cases": 2472,
+            "max_witnessed_cases": 2472
+          },
+          "5": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202,
+              203,
+              204
+            ],
+            "max_possible_cases": 2472,
+            "max_witnessed_cases": 2472
+          },
+          "6": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205
+            ],
+            "max_possible_cases": 2472,
+            "max_witnessed_cases": 2472
+          },
+          "7": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205,
+              206
+            ],
+            "max_possible_cases": 2472,
+            "max_witnessed_cases": 2472
+          },
+          "8": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207
+            ],
+            "max_possible_cases": 2472,
+            "max_witnessed_cases": 2472
+          },
+          "9": {
+            "first_witnessing_set": [
+              200,
+              201,
+              202,
+              203,
+              204,
+              205,
+              206,
+              207,
+              208
+            ],
+            "max_possible_cases": 2472,
+            "max_witnessed_cases": 2472
+          }
+        }
+      }
+    }
+  },
+  "source_receipt_sha256": "c87b87f438bdbf50c4deed473fc417ec541731012c483f5aae376416665c5296",
+  "status": "PASS",
+  "study": "ae02/cell-trace-common-series/1.0.0",
+  "study_sha256": "d800c63aaa8edc896ae4701dea32e981e2523c81473dd95210e5c4c9d8dfd7d9"
+}

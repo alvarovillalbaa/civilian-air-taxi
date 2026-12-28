@@ -1,0 +1,86 @@
+{
+  "audit_revision": "ae02/cell-trace-buffer-resources-audit/1.0.2",
+  "audit_sha256": "b4a393b89cb29f3a29d82c8c15cc2e302bf27c35bc9c06d28d9827398fdff42c",
+  "checkout_head": "48e7fbd01370c4b0af3c45c50f07110d75351243",
+  "checks": {
+    "AE-02_unit_tests": 18,
+    "AE-02_verifier": "PASS",
+    "audit_counts": {
+      "eligible": 2544,
+      "independent_flow_cells": 284592,
+      "independent_resource_certificates": 246,
+      "independent_specimen_orders": 344,
+      "panels": 4048,
+      "resource_certificates": 15264,
+      "windows": 253
+    },
+    "byte_identical_replay": "a405fedeec231b55266f9f9362d9586c918ef645d7bb489927fee1c59050af1f",
+    "export_bytes": 33312689,
+    "export_files": 124,
+    "incorrect_pin_refusals": 3,
+    "isolation_probes_per_run": 5,
+    "successor_unit_tests": 6,
+    "workspace_unit_tests": 23
+  },
+  "date": "2026-11-28",
+  "evidence_scope": "Model resource requirements under measured fixed-current trace interpolation, fixed modeled ledger, authored loss and recharge assumptions. Equipment mass feedback, variable-current packs and aircraft operation are open.",
+  "files_sha256": {
+    "docs/results/2026/11-28/cell-trace-buffer-resources-findings.md": "4591c42f3c40fe0377cbd7e7d971ea1926b22913df7bd0f51e40dd53a5ecf502",
+    "successors/cell-trace-buffer-resources-audit-v1.0.2/README.md": "4390a513083496d89fc11d2444d20a9ee84f3eec1f3ffffa101e55d80070f016",
+    "successors/cell-trace-buffer-resources-audit-v1.0.2/audit_checked.py": "c903e08d2a8e6e092352393489299ddcd7ae219ae28c075ff885ce74e898a915",
+    "successors/cell-trace-buffer-resources-audit-v1.0.2/freeze.json": "b4a393b89cb29f3a29d82c8c15cc2e302bf27c35bc9c06d28d9827398fdff42c",
+    "successors/cell-trace-buffer-resources-audit-v1.0.2/protocol.json": "53447a606d25ea17351d08c14354db791f37b627455d9b2efe76e714cc193d68",
+    "successors/cell-trace-buffer-resources-audit-v1.0.2/tests/test_bound_order.py": "6592cf85a584039e65c1ec050631411935a19462189c65f586471ba18793c7f8",
+    "successors/cell-trace-buffer-resources-v1.0.1/README.md": "378b7ced624ce8d7fa52129971d0bb377726626b8cab5fb89166329cba95b9fa",
+    "successors/cell-trace-buffer-resources-v1.0.1/audit_corrected.py": "0d091f339c4aac47bf41b05a3c288c10ccfbfae604a30fe1548de2d4f74f38e2",
+    "successors/cell-trace-buffer-resources-v1.0.1/freeze.json": "161d8a83a944a12575bf9c4a01de3b22b260ed52e06561412e2076afc07a33a2",
+    "successors/cell-trace-buffer-resources-v1.0.1/protocol.json": "69da044a24c0a9ca807ee3b3802e8992fcaa5836265c7897ba7a9e017ac6336c",
+    "successors/cell-trace-buffer-resources-v1.0.1/results/audit-failure.json": "81ace5413affa2eb58ba886dd7550fc857c782fb615c0a6ac67c05fca54dcdf1",
+    "successors/cell-trace-buffer-resources-v1.0.1/results/audit.json": "2023ff7f2279afd962f9a98fc6064a518f6d9041ddd0978054f47bc8b698d8c7",
+    "successors/cell-trace-buffer-resources-v1.0.1/results/export-manifest.json": "2892d87d9c01ee66b8c3d540517f3dc77851665b771df579b241dec4e2cc7f84",
+    "successors/cell-trace-buffer-resources-v1.0.1/results/first-attempt.json": "8cb098916566ee8b082f1eddee384d5f7df708aa2850dcf9df53e6a341a07033",
+    "successors/cell-trace-buffer-resources-v1.0.1/results/study.json": "a405fedeec231b55266f9f9362d9586c918ef645d7bb489927fee1c59050af1f",
+    "successors/cell-trace-buffer-resources-v1.0.1/run_corrected.py": "5f28c09754b43b5f8e72b05501d6052ca945104fde20b3c1e51b498df3c28d6e",
+    "successors/cell-trace-buffer-resources-v1.0.1/tests/test_capture.py": "becc992e503b5c47d9e62fc969a4c288ad13615872d52bae51c98459230671fe",
+    "successors/cell-trace-buffer-resources-v1/README.md": "4ad03e9ab045d8b4b0a62093294be81873f202e0197031f570a192cec956f1f4",
+    "successors/cell-trace-buffer-resources-v1/audit_resources.py": "45c58c05bf5350455028347021faa5e17405ee87e86a8476c9f240361600178f",
+    "successors/cell-trace-buffer-resources-v1/freeze.json": "66ad495ba6a0eba6f7d5262b08ee186850bccd433c684636af656656d8a177a7",
+    "successors/cell-trace-buffer-resources-v1/protocol.json": "4e2292f0bdb1db490e4b2bc1f215cff742dc7393b05023a6bdcc02c33ab8266e",
+    "successors/cell-trace-buffer-resources-v1/results/capture-failure.json": "b98123c75d7da03d286be3c5b813f5b3ac4564024f9133182a9946fe0e98f02d",
+    "successors/cell-trace-buffer-resources-v1/results/first-attempt.json": "b370d765e58d2d873fb75ad8e94452461b2405ba5a639972bfd44c933908ecf6",
+    "successors/cell-trace-buffer-resources-v1/run_resources.py": "9c389db43bae318ad80722a41aa3b886c2286bd3ccb4af3420ba62254b8297cc",
+    "successors/cell-trace-buffer-resources-v1/tests/test_resources.py": "4a23149098d420b385cdd66b67c5a5d40cdb975504a3edbe300121699e6da3bc"
+  },
+  "freeze_sha256": "161d8a83a944a12575bf9c4a01de3b22b260ed52e06561412e2076afc07a33a2",
+  "primary": {
+    "highest_registered_target": {
+      "capacity_J": [
+        5146916,
+        5147065
+      ],
+      "discharge_W": [
+        71021,
+        71023
+      ],
+      "load_bp": 9060,
+      "parent_index": 876
+    },
+    "matched_capacity_comparisons": {
+      "same_storage_bracket_after_charge_limit": 5088,
+      "strict_capacity_increase_after_losses": 5088
+    },
+    "panel_status_counts": {
+      "eligible": 2544,
+      "failed_horizon": 492,
+      "no_parent_design": 1012
+    }
+  },
+  "prior_failures": {
+    "audit_sha256": "81ace5413affa2eb58ba886dd7550fc857c782fb615c0a6ac67c05fca54dcdf1",
+    "capture_sha256": "b98123c75d7da03d286be3c5b813f5b3ac4564024f9133182a9946fe0e98f02d"
+  },
+  "source_receipt_sha256": "5f5e525db01a99d0b085f8962895155a68365c5284d125347c32dba970202fb5",
+  "status": "PASS",
+  "study": "ae02/cell-trace-buffer-resources/1.0.1",
+  "study_sha256": "a405fedeec231b55266f9f9362d9586c918ef645d7bb489927fee1c59050af1f"
+}

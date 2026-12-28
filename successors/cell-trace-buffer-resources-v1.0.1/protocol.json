@@ -1,0 +1,6 @@
+{
+  "study": "ae02/cell-trace-buffer-resources/1.0.1",
+  "original_freeze_sha256": "66ad495ba6a0eba6f7d5262b08ee186850bccd433c684636af656656d8a177a7",
+  "original_first_attempt_sha256": "b370d765e58d2d873fb75ad8e94452461b2405ba5a639972bfd44c933908ecf6",
+  "deviation": "Initialize each result and arm dictionary before writing the frozen resource bounds. Reuse the original numerical kernel, inputs, targets, rounding and audit."
+}

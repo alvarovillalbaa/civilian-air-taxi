@@ -1,0 +1,16 @@
+{
+  "study": "ae02/cell-trace-energy-buffer/1.0.0",
+  "parent_receipt_sha256": "2d0633de99f26cccd3d1eb22a8e2aa393e1853de2cfd73dd9d8ead40f5eb5b77",
+  "cutoff_V": 3,
+  "prior_discharge_s": [0, 300],
+  "proof_grid_s": 10,
+  "temperature_C": [5, 25],
+  "chronology": "both",
+  "design_selection": "Each witness from the parent's zero-offset 3.0 V both arm, including its mass, current-rate label, and specimen choice",
+  "primary": "Across 253 windows, compare exact pointwise power support, continuous causal support with an initially empty ideal buffer, and total mission energy",
+  "joint_specimens": "Evaluate each required specimen independently and take the worst certificate across specimens and allowed hold orders",
+  "missing_design": "Keep the parent absence or a failed horizon as a separate status without a demand-fraction estimate",
+  "demand": "Constant power per archived hold; uniform multiplier between zero and one",
+  "source": "Exact product of affine recorded voltage and current, with the inherited voltage perturbation and active-cell mass factor",
+  "boundaries": "Preserve the first voltage-contact and optional 5 K surface-contact rule through the end of the mission"
+}
