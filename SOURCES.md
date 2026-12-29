@@ -2,11 +2,11 @@
 
 ## Study inputs
 
-The [original specification](docs/provenance/AE-02-civilian-air-taxi.md) records the proposed scope. Use the [current research unit](docs/research/civilian-air-taxi/README.md) to distinguish proposed questions from measured outcomes.
+The [original specification](docs/sources/AE-02-civilian-air-taxi.md) records the proposed scope. Use the [current research unit](docs/research/civilian-air-taxi/README.md) to distinguish proposed questions from measured outcomes.
 
-- [01-research-method.md](docs/provenance/01-research-method.md)
-- [02-interface-contracts.md](docs/provenance/02-interface-contracts.md)
-- [registry.json](docs/provenance/registry.json)
+- [01-research-method.md](docs/sources/01-research-method.md)
+- [02-interface-contracts.md](docs/sources/02-interface-contracts.md)
+- [registry.json](docs/sources/registry.json)
 
 ## Publication evidence
 

@@ -3,7 +3,7 @@
 Last updated: 2026-11-05
 
 All rows are research mappings. Source/status reference: dated source registry
-`../provenance/registry.json`, EASA VTOL hub accessed 2026-11-05. The exact hub document
+`../sources/registry.json`, EASA VTOL hub accessed 2026-11-05. The exact hub document
 set is frozen there; MOC-5 is proposed. No technical clause has been interpreted
 as satisfied, and the applicable certification basis remains unknown.
 

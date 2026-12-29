@@ -1,6 +1,6 @@
 # Passenger service under mission constraints references
 
-- [Study definition](docs/provenance/AE-02-civilian-air-taxi.md)
+- [Study definition](docs/sources/AE-02-civilian-air-taxi.md)
 - [Research questions](docs/research/civilian-air-taxi/README.md)
 - [docs/references/acceptance.md](docs/references/acceptance.md)
 - [docs/references/model.md](docs/references/model.md)
