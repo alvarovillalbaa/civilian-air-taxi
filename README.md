@@ -217,3 +217,5 @@ has its own dependencies, which this work does not install. No dependency,
 CI/CD, deployment, physical operation or operating-limit changes are included.
 Code/fixtures are private research artifacts; no public redistribution license
 is assigned. Third-party references retain their own rights.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
