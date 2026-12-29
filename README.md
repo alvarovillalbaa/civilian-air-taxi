@@ -4,6 +4,8 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Aerospace
 <!-- project-family:end -->
 
+For commands that read frozen paths, use the [archived replay procedure](docs/runbooks/frozen-replay.md). The [source register](SOURCES.md) locates the same inputs in the current layout.
+
 ## Field studies
 
 - [AE-02 · When does an urban air taxi lose service?](studies/AE-02/README.md)
@@ -199,7 +201,7 @@ PYTHONPATH=src python3.12 scripts/verify.py
 ```
 
 Read [model](docs/references/model.md), [requirement dossier](docs/references/requirements.md),
-[source spec](docs/sources/AE-02-civilian-air-taxi.md), [thesis](reports/thesis.md),
+[source spec](docs/provenance/AE-02-civilian-air-taxi.md), [thesis](reports/thesis.md),
 [acceptance](docs/references/acceptance.md) and [release status](docs/release-status.json).
 Inputs and code are digest-bound in immutable pilot/main freezes. Main uses
 disjoint parameter worlds and weather; no empirical data or fitted surrogate.

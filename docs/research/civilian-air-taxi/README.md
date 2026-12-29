@@ -7,7 +7,7 @@
 
 ## Hypotheses
 
-Working interpretation of the [study scope](../../../docs/sources/AE-02-civilian-air-taxi.md). The ordering of concepts may change as mass and energy margins narrow.
+Working interpretation of the [study scope](../../../docs/provenance/AE-02-civilian-air-taxi.md). The ordering of concepts may change as mass and energy margins narrow.
 
 ## Reasoning
 
