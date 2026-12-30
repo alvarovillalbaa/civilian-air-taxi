@@ -4,6 +4,8 @@
 > **Project family:** [Engineering Research](https://github.com/alvarovillalbaa#engineering-research) · **Area:** Aerospace
 <!-- project-family:end -->
 
+Use the [source register](SOURCES.md) for new work. Run `python3 -B successors/source-layout-v2/study.py replay` to check the [version 2 study](successors/source-layout-v2/README.md). Before running historical commands below, [stage the published layout](docs/runbooks/frozen-replay.md). Commands that need Git use the pinned revision in the guide.
+
 ## Field studies
 
 - [AE-02 · When does an urban air taxi lose service?](studies/AE-02/README.md)
@@ -199,7 +201,7 @@ PYTHONPATH=src python3.12 scripts/verify.py
 ```
 
 Read [model](docs/references/model.md), [requirement dossier](docs/references/requirements.md),
-[source spec](docs/sources/AE-02-civilian-air-taxi.md), [thesis](reports/thesis.md),
+[source spec](docs/provenance/AE-02-civilian-air-taxi.md), [thesis](reports/thesis.md),
 [acceptance](docs/references/acceptance.md) and [release status](docs/release-status.json).
 Inputs and code are digest-bound in immutable pilot/main freezes. Main uses
 disjoint parameter worlds and weather; no empirical data or fitted surrogate.
@@ -217,3 +219,5 @@ has its own dependencies, which this work does not install. No dependency,
 CI/CD, deployment, physical operation or operating-limit changes are included.
 Code/fixtures are private research artifacts; no public redistribution license
 is assigned. Third-party references retain their own rights.
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)

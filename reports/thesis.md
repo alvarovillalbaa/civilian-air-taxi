@@ -15,7 +15,7 @@ form a fully enumerated grid. Material allowables, rotor maps, cooling penalties
 maintenance provisions and component performance are hypothetical sensitivity
 inputs. The baseline passenger mixture is anchored to a dated EASA table, with
 explicitly authored mixture weights and checked-baggage assumptions. No empirical
-payload distribution is claimed. See the [source registry](../docs/sources/registry.json).
+payload distribution is claimed. See the [source registry](../docs/provenance/registry.json).
 
 The pilot contains six missions and 4,320 candidate evaluations. It exposed many
 infeasible long-route cases and could not estimate population variance. No model
