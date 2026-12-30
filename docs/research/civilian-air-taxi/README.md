@@ -7,7 +7,7 @@
 
 ## Hypotheses
 
-Working interpretation of the [study scope](../../../docs/sources/AE-02-civilian-air-taxi.md). The ordering of concepts may change as mass and energy margins narrow.
+Working interpretation of the [study scope](../../../docs/provenance/AE-02-civilian-air-taxi.md). The ordering of concepts may change as mass and energy margins narrow.
 
 ## Reasoning
 
@@ -20,3 +20,7 @@ Compare the same mission and uncertainty cases across concepts. Preserve each in
 ## Evidence and status
 
 See the [study record](../../../README.md) and [supporting references](../../../REFERENCES.md) for existing results. Hypothetical material and aircraft cards cannot establish flight feasibility. The next review should check the first question against the recorded assumptions before extending the comparison.
+
+## Reproducibility
+
+[Source layout v2](../../../successors/source-layout-v2/README.md) tests whether the publication can be recovered from this checkout. See the [replay procedure](../../runbooks/frozen-replay.md) before running historical commands.
